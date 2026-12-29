@@ -1,0 +1,86 @@
+[
+ {
+  "title": "Turning the bank's own approval system against it",
+  "steps": [
+   "Get into a server or an account that handles payments.",
+   "Change who is allowed to create and approve payments, or alter the records behind them.",
+   "Send many transfers that look properly approved.",
+   "Spread the money across hundreds of borrowed bank accounts and withdraw it as cash."
+  ],
+  "weak": "The system trusted its own records, so altered approvals passed every check.",
+  "cases": [
+   "Bank of Maharashtra",
+   "Two Mumbai lenders (NBFCs)"
+  ],
+  "sources": [
+   {
+    "name": "CERT-In advisory, 20 Nov 2026",
+    "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES02&VLCODE=CIAD-2026-0062"
+   }
+  ]
+ },
+ {
+  "title": "Coming in through a supplier",
+  "steps": [
+   "Break into a software company or vendor that serves the bank.",
+   "Use its trusted connection, or the customer data it holds.",
+   "Move money or copy records without touching the bank's main systems."
+  ],
+  "weak": "The bank's defences did not cover the supplier.",
+  "cases": [
+   "Jio Payments Bank",
+   "Crédit Mutuel Arkéa",
+   "AU Small Finance Bank",
+   "AMP Bank"
+  ]
+ },
+ {
+  "title": "Tricking an employee",
+  "steps": [
+   "Pose as a recruiter, the IT help desk or a trusted download.",
+   "Get the employee to run a file or give up a login.",
+   "Wait, sometimes for months, while moving towards more powerful accounts.",
+   "Act quickly once inside the systems that control money."
+  ],
+  "weak": "One person's laptop led to systems that could move money.",
+  "cases": [
+   "Binance",
+   "US hedge funds including Point72 and Citadel",
+   "Queensland Department of Justice"
+  ]
+ },
+ {
+  "title": "Flooding a service with traffic",
+  "steps": [
+   "Direct large numbers of automated requests at a website or app.",
+   "Overwhelm it, or force the bank to switch it off."
+  ],
+  "weak": "Usually no money or data is taken, but customers are locked out.",
+  "cases": [
+   "Indian Bank",
+   "National Australia Bank"
+  ]
+ },
+ {
+  "title": "Letting AI agents do the work",
+  "steps": [
+   "Connect ordinary AI models to an attack toolkit.",
+   "Have the agents scan many organisations at once for known weaknesses.",
+   "Let them adjust when an attempt is blocked.",
+   "Step in to steal data or money where they succeed."
+  ],
+  "weak": "The weaknesses were mostly familiar ones. AI let very few people try many targets quickly.",
+  "cases": [
+   "16 South Korean financial institutions",
+   "400+ Latin American financial firms",
+   "Seven Indian lenders (NBFCs)",
+   "Bangladesh banks"
+  ],
+  "sources": [
+   {
+    "name": "CERT-In advisory, 20 Nov 2026",
+    "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES02&VLCODE=CIAD-2026-0062"
+   }
+  ]
+ }
+]

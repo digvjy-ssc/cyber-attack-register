@@ -1,0 +1,16 @@
+[
+ {
+  "model": "DeepSeek V4.1-Flash",
+  "launched": "2026-09-10",
+  "reported": "2026-10-07",
+  "case": "South Korean banks",
+  "by": "CrowdStrike"
+ },
+ {
+  "model": "Grok 4.6",
+  "launched": "2026-08-12",
+  "reported": "2026-10-07",
+  "case": "South Korean banks",
+  "by": "CrowdStrike"
+ }
+]

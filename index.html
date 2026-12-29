@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Are cyber attacks rising as AI models advance?</title>
+<meta name="description" content="Cyber incidents at banks and public services in India and worldwide, month by month, beside AI model launches. Every entry links to its source.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='%23ffc629' d='M0 0h16v16H0z'/%3E%3Cpath fill='%2314204a' d='M3 9h4v4H3zM9 9h4v4H9zM9 3h4v4H9z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap">
+<a class="name" href="index.html">Cyber Attack Register</a>
+<h1 id="head">Are cyber attacks rising as AI models advance?</h1>
+<p class="lede" id="lede"></p>
+<p class="scan" id="scan"></p>
+</div></header>
+<main class="wrap">
+<section aria-labelledby="c">
+<h2 id="c">AI launches and attacks on one timeline</h2>
+<p class="note">Look down a month to compare. Tap it to list its incidents.</p>
+<ul class="key">
+<li><i class="ln"></i>2026</li><li><i class="ln old"></i>Same month a year earlier</li><li><i class="ring"></i>Month not complete</li>
+<li><i class="b finance"></i>Banking and finance</li><li><i class="b government"></i>Government</li><li><i class="b infrastructure"></i>Power, water, transport, telecom, health</li>
+<li><i class="b finance ai"></i>AI use reported</li><li id="autokey" hidden><i class="b auto"></i>Found automatically, not reviewed</li>
+</ul>
+<div class="chart" id="chart"></div>
+<p><button class="t" id="range" type="button" hidden>Show all months</button></p>
+<h3 class="gap">What the timeline shows</h3>
+<ul class="find" id="findings"></ul>
+<p class="note">Rising together does not prove that one caused the other. Claims come from the attackers and can be exaggerated. In the register, recent months had far more news coverage, so earlier months are likely undercounted.</p>
+<p class="src">Sources: <a href="https://www.matt.security/bank-hacks">Matt Security, banks and financial firms</a> <a href="https://cyberthreatintelligence.net/ransomware-statistics-2026">CyberThreatIntelligence.net, claims</a> <a href="https://ransomware.comparitech.com/">Comparitech, confirmed attacks</a> The two ransomware counts cover all industries worldwide. Figures run to 28 or 29 December 2026.</p>
+<details><summary>See the numbers as a table</summary><div class="scroll tight"><table><thead><tr><th>Month</th><th class="num">AI launches</th><th class="num">Bank attacks</th><th class="num">Claimed</th><th class="num">Confirmed</th><th class="num">India</th><th class="num">Asia-Pacific</th><th class="num">World</th></tr></thead><tbody id="table"></tbody></table></div></details>
+</section>
+<section aria-labelledby="p">
+<h2 id="p">Asia-Pacific, month by month</h2>
+<p id="apacsay" class="say"></p>
+<div class="chart" id="apacbars"></div>
+<h3 class="gap">Which countries</h3>
+<p class="note">Darker means more attacks. The first row shows AI model launches for comparison.</p>
+<table class="heat" id="heat"></table>
+<p class="note">These count every publicly known attack in all industries, India included. The source is still filling in earlier months, and countries where more attacks are made public will look worse. December is not complete.</p>
+<p class="src">Source: <a href="https://fmcybersecurity.com/en/insights/attacks/asia-pacific/">FM CyberSecurity</a> <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> Monthly totals added up here, so an attack that hit two countries counts twice.</p>
+<p><button class="t" id="apacsee" type="button">See Asia-Pacific incidents</button></p>
+</section>
+<section aria-labelledby="a">
+<h2 id="a">Where AI was actually reported in an attack</h2>
+<p class="note">This is stronger evidence than timing. Someone examined the attack and said AI was used, or suspected it.</p>
+<ul class="list" id="ailist"></ul>
+<h3 class="gap">How soon after launch a model turned up</h3>
+<p class="note">Only cases where investigators named the exact version. Both come from the South Korean bank attacks reported by CrowdStrike, so this is too few to call a pattern.</p>
+<div class="scroll"><table><thead><tr><th>Model</th><th>Launched</th><th>Reported in an attack</th><th class="num">Gap</th></tr></thead><tbody id="gaps"></tbody></table></div>
+</section>
+<section aria-labelledby="t">
+<h2 id="t">Types of attack</h2>
+<p class="note">Counted from the incidents listed below. Tap a type to see them.</p>
+<table class="bars"><thead><tr><th>Type</th><th class="num">All</th><th class="num">India</th><th class="num">Asia-Pacific</th></tr></thead><tbody id="types"></tbody></table>
+<h2 class="gap" id="m">How attackers got in</h2>
+<p class="note">Most organisations never say, which is a finding in itself.</p>
+<table class="bars"><thead><tr><th>Way in</th><th class="num">All</th><th class="num">India</th><th class="num">Asia-Pacific</th></tr></thead><tbody id="entries"></tbody></table>
+<h3 class="gap">Their methods, step by step</h3>
+<div id="patterns"></div>
+</section>
+<section id="incidents" aria-labelledby="i">
+<h2 id="i">Every incident</h2>
+<div class="filters">
+<label>Place<select id="place"><option value="">Everywhere</option><option value="india">India</option><option value="apac">Rest of Asia-Pacific</option><option value="world">Rest of the world</option></select></label>
+<label>Sector<select id="sector"><option value="">All sectors</option></select></label>
+<label>Type<select id="type"><option value="">All types</option></select></label>
+<label>Way in<select id="entry"><option value="">Any</option></select></label>
+<label>Status<select id="status"><option value="">Any status</option><option value="confirmed">Reported incident</option><option value="attempted">Attempt</option><option value="claimed">Unverified claim</option><option value="ai">AI use reported</option><option value="unreviewed">Not reviewed</option></select></label>
+<label>Search<input id="q" type="search" placeholder="Bank, agency or country"></label>
+</div>
+<div class="state"><strong id="count" role="status"></strong><button class="t" id="clear" type="button" hidden>Clear filters</button></div>
+<p class="note" id="launches"></p>
+<ul class="list" id="list"></ul>
+<button class="t" id="more" type="button" hidden></button>
+</section>
+<section aria-labelledby="o">
+<h2 id="o">What India's official count shows</h2>
+<p class="note">CERT-In, the national response team, counts every incident it handles, including automated scans and probes. That is why its totals run into lakhs while the list above holds only named cases.</p>
+<table><thead><tr><th>Year</th><th></th><th class="num">Incidents</th></tr></thead><tbody>
+<tr><th scope="row">2020</th><td class="g"><span class="bar" style="width:39.3%"></span></td><td class="num">11.58 lakh</td></tr>
+<tr><th scope="row">2021</th><td class="g"><span class="bar" style="width:47.6%"></span></td><td class="num">14.03 lakh</td></tr>
+<tr><th scope="row">2022</th><td class="g"><span class="bar" style="width:47.3%"></span></td><td class="num">13.91 lakh</td></tr>
+<tr><th scope="row">2023</th><td class="g"><span class="bar" style="width:54.1%"></span></td><td class="num">15.93 lakh</td></tr>
+<tr><th scope="row">2024</th><td class="g"><span class="bar" style="width:69.3%"></span></td><td class="num">20.41 lakh</td></tr>
+<tr><th scope="row">2025</th><td class="g"><span class="bar" style="width:100.0%"></span></td><td class="num">29.44 lakh</td></tr>
+<tr class=part><th scope="row">Jan–Jun 2026</th><td class="g"><span class="bar" style="width:36.5%"></span></td><td class="num">10.75 lakh</td></tr>
+</tbody></table>
+<p>Banking alone accounted for 5.70 lakh detections in 2025 and 3.49 lakh in the first half of 2026.</p>
+<p>Bank fraud of all kinds, not only cyber, rose 56% by value to ₹48,379 crore in 2025-26, while the number of cases fell to 10,085, according to the RBI.</p>
+<p class="src">Sources: <a href="https://eparlib.sansad.in/bitstream/123456789/2996228/1/AU4482_lw15QF.pdf">Lok Sabha answer, 2020–2024</a> <a href="https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jan/doc2026123764501.pdf">PIB, 2025</a> <a href="https://yourstory.com/2026/12/ai-driven-cyberattacks-cut-across-sectors-in-2026">YourStory, first half of 2026</a> <a href="https://www.outlookmoney.com/news/banking-and-healthcare-sectors-saw-over-97-lakh-cyber-incidents-parliament">Outlook Money, banking</a> RBI figures: The Times of India, Ahmedabad, 29 December 2026 (print)</p>
+</section>
+<section aria-labelledby="n">
+<h2 id="n">Latest headlines</h2>
+<p class="note">Collected by the daily scan. A headline here is not a confirmed incident.</p>
+<ul class="list news" id="news"></ul>
+<button class="t" id="morenews" type="button" hidden>Show more headlines</button>
+</section>
+</main>
+<footer><div class="wrap">
+<p>The register covers banks, financial firms, government bodies and essential services. It uses public reports only, so it misses attacks that were never disclosed. “Attempt” and “claim” labels follow what the organisation or press reported.</p>
+<p>Model launch dates come mainly from <a href="https://www.masaischool.com/blog/ai-model-releases-2026-timeline/">Masai School's 2026 timeline</a>. New launches are added from OpenRouter's public model list.</p>
+</div></footer>
+<div id="tip" hidden></div>
+<script src="common.js"></script><script src="app.js"></script>
+</body></html>

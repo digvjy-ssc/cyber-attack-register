@@ -1377,12 +1377,16 @@
   "country": "India",
   "sector": "finance",
   "status": "confirmed",
-  "summary": "The bank disclosed that 3,897 customer records had surfaced on the dark web.",
+  "summary": "Customer records surfaced on the dark web. The bank first counted 3,897, and the government told the Lok Sabha on 28 December that 4,280 customers were affected.",
   "aliases": [
    "State Bank of India",
    "SBI"
   ],
   "sources": [
+   {
+    "name": "Kashmir Life",
+    "url": "https://kashmirlife.net/sbi-data-breach-affected-4280-customers-centre-tells-lok-sabha-467660/"
+   },
    {
     "name": "Deccan Chronicle",
     "url": "https://www.deccanchronicle.com/nation/current-affairs/ai-driven-cyberattacks-cut-across-sectors-in-2026-govt-tightens-rules-2017802"

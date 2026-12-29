@@ -11,6 +11,7 @@ UA = {"User-Agent": "Mozilla/5.0 (compatible; attack-register/1.0)"}
 KEEP_NEWS_DAYS, MAX_NEWS, MAX_BYTES = 45, 400, 5_000_000
 MIN_PUBLISHERS = 2      # outlets that must name the same organisation before it is flagged
 SAME_INCIDENT_DAYS = 30 # later stories on one organisation count as the same incident
+REVIEWED_DAYS = 120     # follow-up stories on a reviewed incident can run for months
 
 def gnews(q, country):
     lang = "en-" + country
@@ -37,6 +38,8 @@ NOT_INCIDENT = re.compile(r"\b(how to|tips|explained|opinion|webinar|summit|conf
                           r"warns?|warning|advisory|urges?|prepares?|drill|exercise|launch(es|ed)?|appoints?|partners?|"
                           r"could|may|might|rumou?r|fake|denies|denied|no evidence|not hacked|year[- ]ender|list of|"
                           r"what we know|arrest(s|ed)?|years? ago|shares|stocks?)\b|\?", re.I)
+# One report that the organisation was not attacked is enough to hold back a flag.
+DENIAL = re.compile(r"no (cyber|breach|hack|data (breach|leak))|not (a |an )?(cyber|hack|breach)|den(y|ies|ied)|glitch|rules out|false", re.I)
 SECTOR = {
     "finance": re.compile(r"\bbank(s|ing)?\b|financ|insur|\bNBFCs?\b|payments?\b|securities|stock exchange|crypto|credit union|\bUPI\b", re.I),
     "government": re.compile(r"government|govt|ministry|department|\bcouncil\b|municipal|parliament|\bpolice\b|\bcourt\b|embassy|federal|\bagency\b", re.I),
@@ -51,7 +54,7 @@ def region_of(titles):
     """Asia-Pacific is tested first, so 'Pakistan bank loses Rs 5 crore' is not filed under India."""
     if any(APAC.search(t) for t in titles) and not any(re.search(r"\bindian?\b|\bRBI\b|CERT-In", t, re.I) for t in titles): return "apac"
     return "india" if any(INDIA.search(t) for t in titles) else "world"
-KNOWN = ["HDFC Bank", "ICICI Bank", "Canara Bank", "Union Bank of India", "Punjab National Bank", "IndusInd Bank", "Yes Bank",
+KNOWN = ["HDFC Bank", "CreditAccess Grameen", "ICICI Bank", "Canara Bank", "Union Bank of India", "Punjab National Bank", "IndusInd Bank", "Yes Bank",
          "IDFC First Bank", "Federal Bank", "UCO Bank", "Indian Overseas Bank", "IDBI Bank", "RBL Bank", "South Indian Bank",
          "Karnataka Bank", "Karur Vysya Bank", "City Union Bank", "Reserve Bank of India", "NPCI", "LIC", "AIIMS", "UIDAI", "IRCTC", "Indian Railways"]
 CAP = r"(?:[A-Z][\w&'.-]*)"
@@ -60,7 +63,7 @@ ORG = re.compile(rf"\b(?:(?:Bank|Ministry|Department|City|University|State Bank|
 # Words that Title Case headlines glue onto the front of a name.
 LEAD = set("""a an the after amid as at by on in of for from hackers hacker hackers' attackers cyberattack cyberattacks cyber attack attacks attacked hit hits
 hitting ransomware data breach breaches breached hacked hacks targets target targeting disrupts disrupted major massive latest new india indian india's indian's us uk
-incident security leak leaks against forces cripples big another suspected alleged crore rs why now and""".split())
+incident security leak leaks against forces cripples that believes confirms big another suspected alleged crore rs why now and""".split())
 GENERIC = {"central", "private", "public", "state", "local", "national", "several", "indian", "top", "major", "this", "your", "online", "internet",
            "mobile", "digital", "city", "government", "health", "largest", "international", "crypto", "investment", "cooperative", "co-operative"}
 
@@ -102,7 +105,8 @@ def org_of(title, known):
         if has(name, title): return name
     for m in ORG.finditer(title):
         words = m.group(0).split()
-        while words and words[0].lower().strip("',") in LEAD: words.pop(0)
+        cut = max((i + 1 for i, w in enumerate(words) if w.lower().strip("',") in LEAD), default=0)
+        words = words[cut:]
         if len(words) > 1 and words[0].lower() not in GENERIC: return " ".join(words)
     return None
 
@@ -124,14 +128,15 @@ def scan(items, incidents, auto, rejected, news, today):
     groups = {}
     for n in news:
         if NOT_INCIDENT.search(n["title"]): continue
-        org = org_of(n["title"], known)
-        if org: groups.setdefault(org.lower(), (org, []))[1].append(n)
+        # Headlines that join two stories with ";" are read one part at a time.
+        org = next((o for part in n["title"].split(";") if ATTACK.search(part) and (o := org_of(part, known))), None)
+        if org and not any(DENIAL.search(m["title"]) and has(org, m["title"]) and days(m["date"], n["date"]) <= 7 for m in news): groups.setdefault(org.lower(), (org, []))[1].append(n)
     for org, stories in groups.values():
         stories.sort(key=lambda n: n["date"])
         names = {org.lower()}
         if org in alias: names |= {a.lower() for a in alias[org].get("aliases", [])}
         past = [i["date"] for i in incidents if names & {a.lower() for a in i.get("aliases", [i["org"]])}]
-        stories = [s for s in stories if not any(days(s["date"], d) <= SAME_INCIDENT_DAYS for d in past)]
+        stories = [s for s in stories if not any(days(s["date"], d) <= REVIEWED_DAYS for d in past)]
         if not stories: continue
         hit = next((a for a in auto if a["org"].lower() == org.lower() and days(a["date"], stories[-1]["date"]) <= SAME_INCIDENT_DAYS), None)
         if hit:
@@ -150,7 +155,7 @@ def scan(items, incidents, auto, rejected, news, today):
                      "sources": [{"name": s["publisher"], "url": s["url"]} for s in stories[:6]]})
     # Drop flags that were rejected, or that a reviewer has since filed properly.
     def filed(a):
-        return any(a["org"].lower() in {x.lower() for x in i.get("aliases", [i["org"]])} and days(i["date"], a["date"]) <= SAME_INCIDENT_DAYS for i in incidents)
+        return any(a["org"].lower() in {x.lower() for x in i.get("aliases", [i["org"]])} and days(i["date"], a["date"]) <= REVIEWED_DAYS for i in incidents)
     auto = sorted([a for a in auto if a["id"] not in rejected and not filed(a)], key=lambda a: a["date"], reverse=True)
     return news, auto, len(fresh)
 

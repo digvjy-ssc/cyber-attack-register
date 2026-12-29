@@ -14,14 +14,21 @@ class T(unittest.TestCase):
         s = [n("Axis Bank cyber incident: forensic audit begins", p, "2027-01-05") for p in "AB"]; s[1]["title"] += " today"
         self.assertEqual(run(s, today="2027-01-06")[1], [])
     def test_new_attack_months_later_counts(self):
-        s = [n("Axis Bank hacked again", "A", "2027-06-01"), n("Axis Bank confirms data breach", "B", "2027-06-01")]
-        self.assertEqual(len(run(s, today="2027-06-02")[1]), 1)
+        s = [n("Axis Bank hacked again", "A", "2027-07-01"), n("Axis Bank confirms data breach", "B", "2027-07-01")]
+        self.assertEqual(len(run(s, today="2027-07-02")[1]), 1)
     def test_commentary_is_filed_but_not_flagged(self):
         news, a, _ = run([n("RBI warns HDFC Bank on cyberattack risk", "A"), n("Can HDFC Bank be hacked?", "B")])
         self.assertEqual((len(news), a), (2, []))
     def test_unknown_org_from_title_case(self):
         self.assertEqual(u.org_of("Hackers Hit Zenith Coastal Bank In Data Breach", []), "Zenith Coastal Bank")
         self.assertIsNone(u.org_of("Several Private Bank Customers Hacked", []))
+    def test_denial_holds_back_a_flag(self):
+        s = [n("HDFC Bank reports merchant app glitch; Maybank restricts web banking after cyberattack", "A"), n("HDFC Bank Cyber Incident: What Happened", "B"),
+             n("HDFC Bank hacked, say customers", "C"), n("HDFC Bank says no cyber attack after disruption", "D")]
+        self.assertEqual(run(s)[1], [])
+    def test_joined_headline_and_long_name(self):
+        self.assertEqual(run([n("HDFC Bank opens branches; Yes Bank hacked", p) if p == "A" else n("HDFC Bank opens branches; Yes Bank data breach", p) for p in "AB"])[1][0]["org"], "Yes Bank")
+        self.assertEqual(u.org_of("Orlando Health Believes Cyberattack That Disrupted Anniston Hospital Is Contained", []), "Anniston Hospital")
     def test_rejected_stays_out(self):
         s = [n("HDFC Bank hit by cyberattack", "A"), n("HDFC Bank hacked", "B")]
         iid = run(s)[1][0]["id"]; self.assertEqual(run(s, rej=[iid])[1], [])

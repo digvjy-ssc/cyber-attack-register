@@ -42,6 +42,35 @@
   "entry": "flaw"
  },
  {
+  "id": "2026-12-28-creditaccess-grameen",
+  "date": "2026-12-28",
+  "org": "CreditAccess Grameen",
+  "country": "India",
+  "sector": "finance",
+  "status": "confirmed",
+  "summary": "The microfinance lender told stock exchanges it had detected a security incident that day. It reported no financial impact on the company or its customers.",
+  "aliases": [
+   "CreditAccess Grameen"
+  ],
+  "sources": [
+   {
+    "name": "CNBC TV18 via TradingView",
+    "url": "https://tradingview.com/news/cnbctv:21617d34d094b:0"
+   },
+   {
+    "name": "Upstox",
+    "url": "https://upstox.com/news/market-news/stocks/credit-access-grameen-bandhan-bank-info-edge-report-cybersecurity-incidents-here-is-what-happened/article-205730/"
+   },
+   {
+    "name": "Business Upturn",
+    "url": "https://businessupturn.com/business/creditaccess-grameen-discloses-cyber-security-incident-with-no-financial-impact/"
+   }
+  ],
+  "region": "india",
+  "type": "undisclosed",
+  "entry": "unknown"
+ },
+ {
   "id": "2026-12-27-axis-bank",
   "date": "2026-12-27",
   "org": "Axis Bank",
@@ -116,6 +145,31 @@
   ],
   "region": "apac",
   "type": "theft",
+  "entry": "unknown"
+ },
+ {
+  "id": "2026-12-27-bank-of-cyprus",
+  "date": "2026-12-27",
+  "org": "Bank of Cyprus",
+  "country": "Cyprus",
+  "sector": "finance",
+  "status": "attempted",
+  "summary": "Online banking and apps were taken down for about a day after suspicious activity. The bank found no data leak or unauthorised payments, and linked it to a wider automated attack attempt.",
+  "aliases": [
+   "Bank of Cyprus"
+  ],
+  "sources": [
+   {
+    "name": "Cyprus Mail, 27 Dec",
+    "url": "https://cyprus-mail.com/2026/12/27/bank-of-cyprus-suspends-services-after-suspected-cyberattack"
+   },
+   {
+    "name": "Cyprus Mail, 28 Dec",
+    "url": "https://cyprus-mail.com/2026/12/28/bank-of-cyprus-restores-services-after-suspected-cyberattack"
+   }
+  ],
+  "region": "world",
+  "type": "undisclosed",
   "entry": "unknown"
  },
  {
@@ -575,6 +629,41 @@
   "region": "apac",
   "type": "data",
   "entry": "unknown"
+ },
+ {
+  "id": "2026-12-20-orlando-health",
+  "date": "2026-12-20",
+  "org": "Orlando Health",
+  "country": "United States",
+  "sector": "infrastructure",
+  "status": "confirmed",
+  "summary": "The hospital group took systems offline, which disrupted patient records at its hospitals, including one in Anniston, Alabama. It said on 26 December that it believed the attack was contained.",
+  "aliases": [
+   "Orlando Health",
+   "Anniston Hospital"
+  ],
+  "sources": [
+   {
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/"
+   },
+   {
+    "name": "ClickOrlando",
+    "url": "https://www.clickorlando.com/news/local/2026/12/26/orlando-health-says-cyberattack-contained/"
+   },
+   {
+    "name": "WEIS",
+    "url": "https://weisradio.com/2026/12/27/orlando-health-cyberattack-anniston-hospital/"
+   }
+  ],
+  "region": "world",
+  "type": "disrupt",
+  "entry": "unknown",
+  "ai": {
+   "tools": "ARTEX, an AI attack tool",
+   "role": "Carrying out the attack. No technical details have been given",
+   "by": "Orlando Health"
+  }
  },
  {
   "id": "2026-12-19-jio-payments-bank",

@@ -1,6 +1,6 @@
 # Cyber Attack Register
 
-A public page about cyber incidents at Indian banks and public services, beside the pace of AI. Other countries are there for comparison.
+A blog about cyber attacks on Indian banks and public services: how they were done, whether AI is behind them, and how to stop them. `data.html` holds the charts and the full list, with other countries for comparison.
 
 ## Put it online
 
@@ -48,3 +48,13 @@ Add a `case` block to an incident. Bank of Maharashtra is a finished example. Fi
 
     python3 tests/test_update.py
     python3 -m http.server
+
+## Write a new story
+
+1. Copy a file in `stories/`, for example `stories/jio-payments-bank.md`, and give it a short name. The name becomes the web address.
+2. Change the lines at the top (`title`, `dek`, `cover`, `caption`, `order`) and the text below. Lower `order` numbers come first on the front page.
+3. For a case, set `incident:` to an id from `data/incidents.json`. Sources, "Still unknown" and "What could have stopped it" are filled in from there. Add the id to `STORIES` in `common.js` so the lists link to the story.
+4. Save to `main`. The site rebuilds itself. To look first, run `python3 scripts/build.py` and open `index.html` through a local web server.
+
+`cover: count 111 15 aqua` draws 111 squares, 15 to a row. The other colours are `band` and `navy`. Add a 1200 by 630 picture named after the story in `covers/` for link previews.
+The checklist questions are in `data/checklist.json`.

@@ -1,0 +1,18 @@
+[
+{"group":"Ways in","items":[
+{"q":"Are your test systems fully cut off from live ones, with no shared passwords or keys?","why":"Press accounts of the seven-lender thefts describe forgotten test servers.","fix":"List every test system. Shut the ones nobody uses, and give the rest their own passwords and keys."},
+{"q":"Do you have a current list of everything you run that can be reached from the internet?","why":"The same accounts describe payment connections left open to the internet.","fix":"Make the list, remove what isn't needed, and set a deadline for fixing serious flaws."},
+{"q":"Can each supplier reach only what it needs, and can you cut it off at once?","why":"The complaint in the Jio Payments Bank case says attackers came in through a software vendor.","fix":"Trim each supplier's access. Write down who can switch it off, and practise doing it."}]},
+{"group":"Approvals","items":[
+{"q":"Is every payout checked against a record that the payment system itself cannot change?","why":"At Bank of Maharashtra, police say the approval steps were changed or bypassed inside the portal.","fix":"Compare payouts with approved loans or instructions held in a separate system."},
+{"q":"Does a new payee, a new user or a changed approval right need confirming outside the system?","why":"PayU told police that intruders registered new payee accounts on its server, then paid them.","fix":"Hold such changes until a second person confirms them by phone or in another system."},
+{"q":"Does the person entering the one-time password look at the payments first?","why":"Niyogin Fintech's complaint says a password was entered without the transactions being verified.","fix":"Show the number of payments, the total and the payees on the same screen as the password box."}]},
+{"group":"Speed","items":[
+{"q":"Would 100 transfers in a few minutes stop by themselves?","why":"Jio Payments Bank lost ₹3.63 crore in 111 transfers in 17 minutes.","fix":"Set limits on the number and total of payouts per minute and per hour, with an automatic stop."},
+{"q":"Do new payees have to wait before receiving a large sum?","why":"CERT-In warns of tiny test payments, such as ₹1, followed by large ones.","fix":"Add a waiting period for new payees, and hold any tiny payment that is followed by a large one."},
+{"q":"Is someone watching at weekends, at night and on holidays?","why":"The Jio Payments Bank theft happened on a Saturday afternoon.","fix":"Arrange cover for every hour of the week, with the power to stop payments."},
+{"q":"Do you match payouts to approved records on the same day?","why":"Niyogin's transfers were made on 9 and 12 November. They were found on 25 November.","fix":"Run the match several times a day, and automatically if you can."}]},
+{"group":"When it happens","items":[
+{"q":"Does everyone on duty know how to stop payments and whom to call?","why":"CERT-In expects a report within six hours. Money can be gone in minutes.","fix":"Put one page on the wall: how to stop payouts, your bank's fraud desk, 1930, and incident@cert-in.org.in."},
+{"q":"After an incident, would you assume the attacker is still inside?","why":"CERT-In says firms that had fixed the problem were attacked again.","fix":"Change every password and key, keep the logs, and have someone independent confirm the attacker is out."}]}
+]

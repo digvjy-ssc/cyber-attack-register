@@ -1,3 +1,4 @@
+import os
 import json, pathlib, re, sys, unittest
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent / "scripts"))
 import update as u
@@ -59,4 +60,20 @@ class T(unittest.TestCase):
             self.assertRegex(i["date"], r"^\d{4}-\d\d(-\d\d)?$"); self.assertIn(i["sector"], u.SECTOR)
             self.assertIn(i["status"], ("confirmed", "attempted", "claimed")); self.assertTrue(i["sources"]); self.assertIn("type", i); self.assertIn("entry", i); self.assertIn(i["region"], ("india", "apac", "world"))
             for s in i["sources"]: self.assertTrue(s["url"].startswith("https://"))
+class Stories(unittest.TestCase):
+    def test_every_story_builds_and_its_links_exist(self):
+        import re, sys, tempfile
+        root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+        sys.path.insert(0, os.path.join(root, "scripts"))
+        import build
+        with tempfile.TemporaryDirectory() as d:
+            ms = build.build(d); made = set(os.listdir(d))
+            for f in made:
+                page = open(os.path.join(d, f), encoding="utf-8").read()
+                self.assertNotIn("{{", page)
+                for u in re.findall(r'href="([a-z0-9-]+\.html)', page): self.assertIn(u, made, f)
+            for m in ms: self.assertTrue(os.path.exists(os.path.join(root, "covers", m["slug"] + ".png")), m["slug"])
+            js = open(os.path.join(root, "common.js"), encoding="utf-8").read()
+            for iid, slug in re.findall(r'"(20[\w-]+)": "([\w-]+)"', js): self.assertEqual({m["slug"]: m.get("incident") for m in ms}[slug], iid)
+
 if __name__ == "__main__": unittest.main()

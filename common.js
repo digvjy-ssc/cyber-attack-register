@@ -32,3 +32,8 @@ function strength(x) {
   return d.length === 1 ? "One source" : "";
 }
 const ISSUE = "https://github.com/digvjy-ssc/cyber-attack-register/issues/new?title=";
+// Incidents with a full story go there; the rest go to their own entry.
+const STORIES = { "2026-12-14-bank-of-maharashtra": "bank-of-maharashtra", "2026-12-19-jio-payments-bank": "jio-payments-bank", "2026-12-13-seven-indian-lenders-nbfcs": "seven-lenders", "2026-12-24-rajasthan-government-websites": "rajasthan-websites" };
+const storyUrl = (x) => STORIES[x.id] ? STORIES[x.id] + ".html" : "incident.html?id=" + encodeURIComponent(x.id);
+const isLocal = (mine) => { const names = mine.flatMap((x) => x.aliases || [x.org]).filter((s) => s.length > 3).map((s) => s.toLowerCase());
+  return (n) => /\bindia|\bRBI\b|CERT-In|\bSBI\b|\bBoI\b|₹|\bRs\b|\bcrore|\blakh|Lok Sabha|\bCBI\b|Delhi|Mumbai|Pune|Bengal|Rajasthan|Telangana|Hyderabad|Gurugram/i.test(n.title) || names.some((s) => n.title.toLowerCase().includes(s)); };

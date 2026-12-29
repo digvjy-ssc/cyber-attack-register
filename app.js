@@ -1,7 +1,7 @@
 "use strict";
 (async () => {
-  let inc, models, news, meta, trend, patterns, gaps, apac, chain, safety, acts;
-  try { [inc, models, news, meta, trend, patterns, gaps, apac, chain, safety, acts] = await Promise.all(["incidents", "models", "news", "meta", "trend", "patterns", "gaps", "apac", "chain", "safety", "response"].map(get)); }
+  let inc, models, news, meta, trend, gaps, apac, acts;
+  try { [inc, models, news, meta, trend, gaps, apac, acts] = await Promise.all(["incidents", "models", "news", "meta", "trend", "gaps", "apac", "response"].map(get)); }
   catch { $("#head").textContent = "The incident data did not load"; $("#lede").textContent = "Reload the page. If you opened this file from your computer, view it through a web server instead."; return; }
 
   const all = [...inc].sort((a, b) => (b.date + "-00").slice(0, 10).localeCompare((a.date + "-00").slice(0, 10)));
@@ -53,16 +53,13 @@
   $("#acts").append(...acts.map((x) => el("li", {}, el("span", { class: "when", text: nice(x.date) }), el("p", { text: x.text }), el("div", { class: "src" }, ...x.sources.map((s) => link(s.name, s.url))))));
 
   // India: money taken, and the cases worth reading
-  $("#money").append(...crore.map((x) => el("tr", {}, el("th", { scope: "row" }, x.case ? el("a", { href: "incident.html?id=" + encodeURIComponent(x.id), text: x.org }) : x.org, el("span", { class: "bar", style: `width:${(x.crore / crore[0].crore) * 100}%` })), el("td", { class: "num", text: "₹" + x.crore + " crore" }))));
+  $("#money").append(...crore.map((x) => el("tr", {}, el("th", { scope: "row" }, x.case ? el("a", { href: storyUrl(x), text: x.org }) : x.org, el("span", { class: "bar", style: `width:${(x.crore / crore[0].crore) * 100}%` })), el("td", { class: "num", text: "₹" + x.crore + " crore" }))));
   const cases = inc.filter((x) => x.case).sort((a, b) => (b.crore || 0) - (a.crore || 0));
-  for (const [id, f] of [["#cases", india], ["#casesworld", (x) => !india(x)]]) $(id).append(...cases.filter(f).map((x) => el("li", {}, el("a", { class: "read", href: "incident.html?id=" + encodeURIComponent(x.id), text: x.org }), el("span", { class: "when", text: x.country + ", " + nice(x.date) }), el("p", { text: x.case.what }))));
+  for (const [id, f] of [["#cases", india], ["#casesworld", (x) => !india(x)]]) $(id).append(...cases.filter(f).map((x) => el("li", {}, el("a", { class: "read", href: storyUrl(x), text: x.org }), el("span", { class: "when", text: x.country + ", " + nice(x.date) }), el("p", { text: x.case.what }))));
 
-  // The attack step by step, and what stops each step
-  $("#chain").append(...chain.map((s) => el("li", {}, el("h3", { text: s.stage }), el("p", { text: s.does }), el("dl", {}, el("dt", { text: "Warning sign" }), el("dd", { text: s.sign }), el("dt", { text: "What stops it" }), el("dd", { class: "stop", text: s.stop })))));
-  $("#safe").append(...safety.map((g) => el("div", { class: "who" }, el("h3", { text: g.who }), g.urgent && el("div", { class: "urgent" }, el("h4", { text: g.urgent.title }), el("ol", {}, ...g.urgent.items.map((t) => el("li", { text: t }))), el("p", { text: g.urgent.rule })), el("ul", {}, ...g.items.map((t) => el("li", { text: t }))), el("div", { class: "src" }, "Based on ", ...g.sources.map((s) => link(s.name, s.url))))));
   for (const g of gaps) $("#gaps").append(el("tr", {}, el("th", { scope: "row", text: g.model }), el("td", { text: nice(g.launched) }), el("td", { text: nice(g.reported) }), el("td", { class: "num", text: Math.round((Date.parse(g.reported) - Date.parse(g.launched)) / 864e5) + " days" })));
   $("#aiabroad").textContent = `See ${plural(aiInc.filter((x) => !india(x)).length, "case")} from other countries`;
-  for (const x of [...aiInc].sort((p, q) => q.date.localeCompare(p.date))) $(india(x) ? "#ailist" : "#aiworld").append(el("li", {}, el("h3", {}, x.case ? el("a", { href: "incident.html?id=" + encodeURIComponent(x.id), text: x.org }) : x.org), el("div", { class: "meta" }, el("span", { text: nice(x.date) }), el("span", { text: x.country })), el("p", { text: `${/^Not named/.test(x.ai.tools) ? "AI tool not named" : x.ai.tools}. ${x.ai.role}.` }), el("div", { class: "src" }, `According to ${x.ai.by}. `, ...x.sources.slice(0, 3).map((o) => link(o.name, o.url)))));
+  for (const x of [...aiInc].sort((p, q) => q.date.localeCompare(p.date))) $(india(x) ? "#ailist" : "#aiworld").append(el("li", {}, el("h3", {}, x.case ? el("a", { href: storyUrl(x), text: x.org }) : x.org), el("div", { class: "meta" }, el("span", { text: nice(x.date) }), el("span", { text: x.country })), el("p", { text: `${/^Not named/.test(x.ai.tools) ? "AI tool not named" : x.ai.tools}. ${x.ai.role}.` }), el("div", { class: "src" }, `According to ${x.ai.by}. `, ...x.sources.slice(0, 3).map((o) => link(o.name, o.url)))));
 
   // Chart
   let range = 12, sel = null;
@@ -137,10 +134,6 @@
       b.onclick = () => { reset(); $("#" + key).value = k; $("#place").value = "india"; draw(); list(); $("#incidents").scrollIntoView(); };
       return el("tr", { class: /disclosed/.test(names[k]) ? "none" : null }, el("th", { scope: "row" }, b, v > 0 && el("span", { class: "bar", style: `width:${(v / mx) * 100}%` })), el("td", { class: "num", text: v }), el("td", { class: "num", text: n(k, (x) => !india(x)) })); }));
   };
-  const byOrg = Object.fromEntries(inc.map((x) => [x.org, x]));
-  $("#patterns").append(...patterns.map((p) => el("details", {}, el("summary", { text: p.title }), el("ol", {}, ...p.steps.map((t) => el("li", { text: t }))), el("p", {}, el("strong", { text: "Why it worked: " }), p.weak), p.defence && el("p", {}, el("strong", { text: "What stops it: " }), p.defence),
-    el("p", {}, el("strong", { text: "Seen in: " }), p.cases.map((c) => c + (byOrg[c] ? ` (${nice(byOrg[c].date)})` : "")).join(", ") + "."), p.sources && el("p", { class: "src" }, ...p.sources.map((s) => link(s.name, s.url))))));
-
   // List
   const single = inc.filter((x) => strength(x) === "One source").length;
   $("#sourcing").textContent = `Of ${inc.length} incidents, ${single} rest on a single source and are labelled. Reports found only on blogs or tracker sites are left out.`;
@@ -160,7 +153,7 @@
     $("#list").replaceChildren(...xs.slice(0, limit).map((x) => el("li", {},
       el("span", { class: "when", text: nice(x.date) }), el("h3", { text: x.org }),
       el("div", { class: "meta" }, el("span", {}, el("i", { class: "b " + x.sector }), SECTORS[x.sector]), el("span", { text: x.country }), STATUS[x.status] && el("span", { text: STATUS[x.status] }), x.ai && el("span", { text: "AI use reported" }), strength(x) && el("span", { class: "weak", text: strength(x) })),
-      el("p", {}, x.summary, x.loss && el("span", { class: "loss", text: " Reported loss: " + x.loss + "." }), x.case && " ", x.case && el("a", { class: "read", href: "incident.html?id=" + encodeURIComponent(x.id), text: "How it happened" })),
+      el("p", {}, x.summary, x.loss && el("span", { class: "loss", text: " Reported loss: " + x.loss + "." }), x.case && " ", x.case && el("a", { class: "read", href: storyUrl(x), text: "How it happened" })),
       el("div", { class: "meta" }, el("span", { text: "Type: " + TYPES[x.type || "undisclosed"].toLowerCase() }), el("span", { text: "Way in: " + ENTRY[x.entry || "unknown"].toLowerCase() })),
       el("div", { class: "src" }, ...x.sources.map((o) => link(o.name, o.url))))));
     if (!xs.length) $("#list").append(el("li", { text: "No incidents match. Clear the filters to see all of them." }));
@@ -172,8 +165,7 @@
 
   // News
   let nl = 5, abroad = false;
-  const NAMES = inIndia.flatMap((x) => x.aliases || [x.org]).filter((s) => s.length > 3).map((s) => s.toLowerCase());
-  const local = (n) => /\bindia|\bRBI\b|CERT-In|\bSBI\b|\bBoI\b|₹|\bRs\b|\bcrore|\blakh|Lok Sabha|\bCBI\b|Delhi|Mumbai|Pune|Bengal|Rajasthan|Telangana|Hyderabad|Gurugram/i.test(n.title) || NAMES.some((s) => n.title.toLowerCase().includes(s));
+  const local = isLocal(inIndia);
   const wire = () => { const xs = news.filter((n) => abroad || local(n)); $("#n").textContent = abroad ? "Latest headlines, all countries" : "Latest headlines on India"; $("#worldnews").textContent = abroad ? "Show India only" : "Show other countries"; $("#news").replaceChildren(...xs.slice(0, nl).map((n) => el("li", {}, link(n.title, n.url), el("div", { class: "when", text: n.publisher + ", " + nice(n.date) })))); $("#morenews").hidden = xs.length <= nl; };
   $("#morenews").onclick = () => { nl += 20; wire(); };
   $("#worldnews").onclick = () => { abroad = !abroad; nl = 5; wire(); };

@@ -39,8 +39,9 @@ jobs:
       - name: Gather the site
         # The version tag makes browsers fetch new scripts and styles together with a new page.
         run: |
-          mkdir _site && cp -r *.html *.css *.js *.png data fonts _site/
-          sed -i -E "s/(src|href)=\"(common|app|case|style)\.(js|css)\"/\1=\"\2.\3?v=${GITHUB_SHA::8}\"/g" _site/*.html
+          python scripts/build.py
+          mkdir _site && cp -r *.html *.css *.js *.png data fonts covers _site/
+          sed -i -E "s/(src|href)=\"(common|app|case|home|check|style)\.(js|css)\"/\1=\"\2.\3?v=${GITHUB_SHA::8}\"/g" _site/*.html
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

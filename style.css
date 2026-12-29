@@ -87,7 +87,7 @@ footer{padding:2rem 0 3rem;border-top:1px solid var(--line);color:var(--soft);fo
 .heat .lr td{background:none;border-bottom:1px solid var(--soft);font-weight:600}.heat .lr th{border-bottom:1px solid var(--soft)}
 @media(min-width:44rem){.heat{font-size:.9375rem}.heat th:first-child{width:8rem}}
 .tight td,.tight th{min-width:4.2rem;padding-right:.4rem}
-nav{position:sticky;top:0;z-index:5;background:var(--page);border-bottom:1px solid var(--line)}nav .wrap{display:flex;gap:1.25rem;overflow-x:auto;scrollbar-width:none}nav a{font-weight:600;padding:.65rem 0;white-space:nowrap;text-decoration:none}nav a:hover{text-decoration:underline}
+nav[aria-label="On this page"]{position:sticky;top:0;z-index:5;background:var(--page);border-bottom:1px solid var(--line)}nav[aria-label="On this page"] .wrap{display:flex;gap:1.25rem;overflow-x:auto;scrollbar-width:none}nav a{font-weight:600;padding:.65rem 0;white-space:nowrap;text-decoration:none}nav a:hover{text-decoration:underline}
 .corr{margin-top:1rem}.corr caption{text-align:left;color:var(--soft);padding-bottom:.3rem}.strong{font-weight:700}.corr td.num,.corr th.num{padding-left:.8rem}
 .cases{list-style:none;padding:0;margin:1rem 0;display:grid;gap:0 2.5rem}.cases li{border-top:1px solid var(--line);padding:1rem 0}.cases a{font-size:1.1875rem;display:block}.cases p{margin:.3rem 0}
 .money td.num{white-space:nowrap}
@@ -104,3 +104,31 @@ section[id]{scroll-margin-top:3rem}
 .weak{color:var(--ink);font-weight:600}
 .scan+.scan{margin-top:.2rem}footer a{margin-right:1.1rem;display:inline-block;padding:.2rem 0}
 .heat .home th{font-weight:700}
+/* blog */
+.bar-top{background:var(--band);color:var(--on-band)}.bar-top .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.1rem 2rem;padding-top:.7rem;padding-bottom:.5rem}
+.bar-top :focus-visible{outline-color:var(--on-band)}
+.site{display:flex;gap:clamp(.7rem,3.2vw,1.25rem);overflow-x:auto;scrollbar-width:none;max-width:100%}.site a[aria-current]{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:.3em}
+.bar-top~header{padding-top:1.4rem;margin-top:-1px}.bar-top~header h1{margin-top:0}
+.home h1{max-width:14em}
+.stories{list-style:none;margin:0;padding:0;display:grid;gap:2.2rem 2rem}
+.stories a{text-decoration:none;display:block}.stories a:hover .t2{text-decoration:underline;text-decoration-thickness:2px}
+.stories p{margin:.35rem 0 0;max-width:38em}.art{display:block;overflow:hidden}.art svg,.story figure svg{display:block;width:100%;height:auto}
+.t2{display:block;font-weight:700;font-size:1.4375rem;line-height:1.15;letter-spacing:-.01em;margin-top:.8rem;text-wrap:balance}
+.lead .t2{font-size:clamp(1.75rem,4.4vw,2.75rem);line-height:1.06;font-weight:750}
+@media(min-width:44rem){.stories{grid-template-columns:repeat(2,1fr)}.more .stories{grid-template-columns:repeat(3,1fr)}.more .t2{font-size:1.1875rem}.more .stories li>p:not(.when){display:none}}
+@media(min-width:62rem){.stories.front{grid-template-columns:repeat(6,1fr)}.front li{grid-column:span 2}.front .lead{grid-column:span 4}.front .lead p{font-size:1.1875rem}}
+.two{display:grid;gap:2.5rem 3rem}@media(min-width:44rem){.two{grid-template-columns:1fr 1fr}}
+.lines{list-style:none;margin:.6rem 0;padding:0}.lines li{border-top:1px solid var(--line);padding:.7rem 0}.lines a{font-weight:600}.lines .when{display:block}
+.story .top,.story .text{max-width:41rem;margin:0 auto;padding:0 1.125rem}.story h1{margin:2.2rem 0 .7rem;font-size:clamp(2.125rem,7vw,3.5rem)}
+.dek{font-size:1.25rem;line-height:1.4;margin:0}.by{color:var(--soft);font-size:.9375rem;margin:1rem 0 0}
+.story figure{margin:1.6rem auto;max-width:62rem}.story figcaption{color:var(--soft);font-size:.9375rem;padding:.5rem 1.125rem 0;max-width:41rem;margin:0 auto}
+.story .text{font-size:1.1875rem;line-height:1.6}.story .text h2{margin:2.4rem 0 .5rem;line-height:1.2}.story .text p{margin:0 0 1.1rem}.story .chain p{margin:.25rem 0 .5rem}
+.facts{display:grid;grid-template-columns:1fr 1fr!important;gap:0 1.5rem!important;margin:0 0 1.8rem;border-bottom:1px solid var(--line)}.facts div{border-top:1px solid var(--line);padding:.7rem 0}.facts dt{font-weight:400!important;color:var(--soft);font-size:.9375rem;line-height:1.3}.facts dd{font-weight:700;line-height:1.3}
+.more{margin-top:3rem}.more h2{margin-bottom:1.1rem}
+.story .urgent{font-size:1.3125rem;padding:1.2rem 1.3rem}.story .urgent ol{margin:0}
+.story .chain dl{gap:.15rem 1rem}@media(max-width:43.99rem){.story .chain dl{grid-template-columns:1fr}}
+#check fieldset{border:0;border-top:1px solid var(--line);margin:0;padding:1.2rem 0;min-width:0}#check legend{float:left;width:100%;font-weight:700;font-size:1.25rem;line-height:1.3;padding:0 0 .3rem 2.4rem;position:relative}#check legend span{position:absolute;left:0}#check fieldset>*:not(legend){clear:both;margin-left:2.4rem}
+#check fieldset p{color:var(--soft);margin:0 0 .7rem 2.4rem;font-size:1.0625rem;line-height:1.45}#check .fix{display:none;color:var(--ink);background:var(--wash);padding:.7rem .9rem;margin-top:.9rem;margin-bottom:0}#check .open .fix{display:block}
+.opts{display:flex;flex-wrap:wrap;gap:.5rem}.opts label{display:flex;align-items:center;gap:.45rem;min-height:44px;padding:0 1rem;border:1px solid var(--soft);border-radius:4px;cursor:pointer;font-size:1.0625rem}.opts label:has(:checked){background:var(--ink);color:var(--page);border-color:var(--ink);font-weight:600}.opts input{accent-color:var(--band);width:1.05rem;height:1.05rem;margin:0;padding:0;min-height:0}.opts label:focus-within{outline:3px solid var(--finance);outline-offset:2px}
+.result{border-top:3px solid var(--ink);margin-top:1.5rem}.result h2{margin-top:1.2rem!important}
+@media print{.bar-top,figure,.more,footer,#print,#copy{display:none!important}:root{--ink:#000;--page:#fff;--soft:#333}.story .text{font-size:11pt;line-height:1.35}#check legend{font-size:12pt}#check fieldset{padding:.5rem 0;break-inside:avoid}#check .fix{display:block;background:none;padding:0;margin-top:.2rem}#check fieldset p{font-size:10pt;margin-bottom:.2rem}.opts label{min-height:0;border:0;padding:0 1rem 0 0}}

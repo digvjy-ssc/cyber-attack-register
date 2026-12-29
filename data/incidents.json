@@ -292,7 +292,7 @@
    }
   ],
   "region": "india",
-  "type": "theft",
+  "type": "undisclosed",
   "entry": "creds"
  },
  {
@@ -876,7 +876,7 @@
   "country": "India",
   "sector": "finance",
   "status": "confirmed",
-  "summary": "Attackers got around payment approvals on the bank's corporate portal and made 1,113 transfers to accounts at 57 banks.",
+  "summary": "Police say attackers got around payment approvals on the bank's corporate portal and made 1,113 transfers to accounts at 57 banks.",
   "loss": "₹92.54 crore",
   "aliases": [
    "Bank of Maharashtra",
@@ -1646,7 +1646,7 @@
    }
   ],
   "region": "india",
-  "type": "theft",
+  "type": "undisclosed",
   "entry": "unknown"
  },
  {

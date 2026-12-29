@@ -22,3 +22,14 @@ const get = async (n) => {
   if (!r.ok) throw new Error(n);
   return r.json();
 };
+const plural = (n, one) => `${n} ${one}${n === 1 ? "" : "s"}`;
+// Sites that collect or repeat reports. Useful for finding incidents, weaker as proof.
+const SECONDARY = new Set(["hellobanker.in", "secondtalent.com", "matt.security", "en.wikipedia.org", "scambaba.com", "therealanalytics.substack.com", "securityxp.com", "otecosystem.com", "cypherlab.in", "lapaasvoice.com", "thetechbag.com", "bharatsamachar.com", "accuknox.com", "meetcyber.net"]);
+const sites = (x) => new Set(x.sources.map((s) => new URL(s.url).hostname.replace(/^www\./, "")));
+function strength(x) {
+  if (x.auto) return "";
+  const d = [...sites(x)];
+  if (d.every((h) => SECONDARY.has(h))) return "Weak sourcing: trackers or blogs only";
+  return d.length === 1 ? "One source" : "";
+}
+const ISSUE = "https://github.com/digvjy-ssc/cyber-attack-register/issues/new?title=";

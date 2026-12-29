@@ -27,17 +27,20 @@
   const target = { "Attacks in India": (m) => V("india", m), "Attacks in Asia-Pacific": apacMonth, "Attacks on banks worldwide": (m) => V("banks", m) };
   const pace = { launches: (m) => nm(m, m), cap: (m) => V("cap", m), time: (m) => m };
   const score = (p, t, lag = 1) => corr(upto(pace[p], 1, 11 - lag), upto(target[t], 1 + lag, 11));
-  $("#lede").textContent = `Publicly known attacks in India averaged ${Math.round(n9 / 9)} a month until September 2026. The last three months brought ${q4}, more than the ${n9} in the nine months before. The rise closely follows how capable AI models have become, not how many are launched. That is a warning sign, not proof.`;
-  $("#scan").textContent = meta.lastScan ? "News last scanned " + new Date(meta.lastScan).toLocaleString("en-IN", { dateStyle: "medium", timeStyle: "short" }) : "The first daily news scan has not run yet";
+  const asOf = nice(trend.asOf);
+  $("#lede").textContent = `Publicly known attacks in India averaged ${Math.round(n9 / 9)} a month until September 2026, then ${q4} were recorded from October to ${nice(apac.asOf)}. The rise lines up with AI models becoming more capable, but almost as well with time simply passing. So AI may be part of the cause. This page cannot prove it.`;
+  $("#scan").textContent = (meta.lastScan ? "Headlines scanned " + new Date(meta.lastScan).toLocaleString("en-IN", { dateStyle: "medium", timeStyle: "short", timeZone: "Asia/Kolkata" }) + " IST. " : "") + `Monthly figures as of ${asOf}.` +
+    ((Date.now() - Date.parse(trend.asOf)) / 864e5 > 45 ? " They are overdue for an update." : "");
   const find = (h, p) => el("li", {}, el("strong", { text: h }), " " + p);
   const sign = (n) => (n < 0 ? "down " : "up ") + Math.abs(n) + "%";
   $("#findings").append(
     find("The number of launches is a poor guide.", `Against attacks in India it scores ${Math.abs(score("launches", "Attacks in India", 0)).toFixed(1)} in the same month and ${score("launches", "Attacks in India").toFixed(2)} a month later, where 1 is a perfect match. April had ${nm(4, 4)} launches and no rise followed.`),
     find("Capability is a much closer guide.", `The longest task AI can finish on its own went from about 6 hours in January to about 40 in September. Attacks in India a month later follow that at ${score("cap", "Attacks in India").toFixed(2)}.`),
-    find("But time alone scores almost as well.", `Simply counting the months gives ${score("time", "Attacks in India").toFixed(2)}. Anything that grew through 2026 would look linked to attacks, including better reporting. With only ten pairs of months, this cannot settle the question.`));
+    find("But time alone scores almost as well.", `Simply counting the months gives ${score("time", "Attacks in India").toFixed(2)}. Anything that grew through 2026 would look linked to attacks, including better reporting. With only ten pairs of months, this cannot settle the question.`),
+    find("India's official count does not show a rise yet.", "CERT-In handled 10.75 lakh incidents in January to June 2026, against 29.44 lakh in all of 2025. It has not published figures for the months when the jump happened."));
   for (const t of Object.keys(target)) $("#corr").append(el("tr", {}, el("th", { scope: "row", text: t }), ...["launches", "cap", "time"].map((p) => el("td", { class: "num" + (p === "cap" ? " strong" : ""), text: score(p, t).toFixed(2) }))));
   $("#wfindings").append(
-    find("Banks everywhere saw the same jump.", `Reports worldwide went from about ${early} a month until September to ${V("banks", 12)} so far in December.`),
+    find("Banks everywhere saw the same jump.", `Reports worldwide went from about ${early} a month until September to ${V("banks", 12)} in December, by ${asOf}.`),
     find("Ransomware tells two stories.", `Victims claimed by attackers were ${sign(pct("claimed", 7, 11))} on 2025 in July to November. Attacks confirmed by victims were ${sign(pct("confirmed", 1, 11))} over January to November, though confirmation often comes months later.`));
 
   // India: money taken, and the cases worth reading
@@ -49,7 +52,7 @@
   $("#chain").append(...chain.map((s) => el("li", {}, el("h3", { text: s.stage }), el("p", { text: s.does }), el("dl", {}, el("dt", { text: "Warning sign" }), el("dd", { text: s.sign }), el("dt", { text: "What stops it" }), el("dd", { class: "stop", text: s.stop })))));
   $("#safe").append(...safety.map((g) => el("div", { class: "who" }, el("h3", { text: g.who }), g.urgent && el("div", { class: "urgent" }, el("h4", { text: g.urgent.title }), el("ol", {}, ...g.urgent.items.map((t) => el("li", { text: t }))), el("p", { text: g.urgent.rule })), el("ul", {}, ...g.items.map((t) => el("li", { text: t }))), el("div", { class: "src" }, "Based on ", ...g.sources.map((s) => link(s.name, s.url))))));
   for (const g of gaps) $("#gaps").append(el("tr", {}, el("th", { scope: "row", text: g.model }), el("td", { text: nice(g.launched) }), el("td", { text: nice(g.reported) }), el("td", { class: "num", text: Math.round((Date.parse(g.reported) - Date.parse(g.launched)) / 864e5) + " days" })));
-  for (const x of [...aiInc].sort((p, q) => q.date.localeCompare(p.date))) $("#ailist").append(el("li", {}, el("span", { class: "when", text: nice(x.date) }), el("h3", { text: x.org }), el("p", { text: `AI used: ${x.ai.tools}.` }), el("p", { text: `What it did: ${x.ai.role}.` }), x.case && el("p", {}, el("a", { class: "read", href: "incident.html?id=" + encodeURIComponent(x.id), text: "How it happened" })), el("div", { class: "src" }, `According to ${x.ai.by}. `, ...x.sources.slice(0, 3).map((o) => link(o.name, o.url)))));
+  for (const x of [...aiInc].sort((p, q) => q.date.localeCompare(p.date))) $("#ailist").append(el("li", {}, el("h3", {}, x.case ? el("a", { href: "incident.html?id=" + encodeURIComponent(x.id), text: x.org }) : x.org), el("div", { class: "meta" }, el("span", { text: nice(x.date) }), el("span", { text: x.country })), el("p", { text: `${/^Not named/.test(x.ai.tools) ? "AI tool not named" : x.ai.tools}. ${x.ai.role}.` }), el("div", { class: "src" }, `According to ${x.ai.by}. `, ...x.sources.slice(0, 3).map((o) => link(o.name, o.url)))));
 
   // Chart
   let range = 12, sel = null;
@@ -60,7 +63,7 @@
   const tip = $("#tip");
   const place = (e) => { tip.style.left = Math.min(e.clientX + 12, innerWidth - tip.offsetWidth - 8) + "px"; tip.style.top = Math.max(e.clientY - tip.offsetHeight - 12, 8) + "px"; };
   const prev = (m) => +m.slice(0, 4) - 1 + m.slice(4);
-  const pick = (m, p) => { sel = sel === m && $("#place").value === p ? null : m; $("#place").value = p; limit = 12; draw(); list(); if (sel) $("#incidents").scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" }); };
+  const pick = (m, p) => { sel = sel === m && $("#place").value === p ? null : m; $("#place").value = p; limit = 8; draw(); list(); if (sel) $("#incidents").scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" }); };
   // A line lane: this year against the same month a year earlier. Hollow point = month not complete.
   function lineLane(k, title, ms, pl) {
     const d = trend[k].months, H = innerWidth < 700 ? 104 : 140, top = 20, W = $("#chart").clientWidth, cw = W / ms.length;
@@ -73,7 +76,7 @@
     ms.forEach((m, i) => { if (d[m] == null) return; const part = trend[k].partial.includes(m); add("circle", { cx: x(i), cy: y(d[m]), r: 4, class: part ? "p part" : "p" });
       if (m === hi || m === seen[0]) add("text", { x: Math.min(Math.max(x(i), 18), W - 18), y: y(d[m]) - 9, "text-anchor": "middle" }, fmt(d[m])); });
     const cols = el("div", { class: "cols" });
-    for (const m of ms) { const t = d[m] == null ? "no figure yet" : `${fmt(d[m])}${trend[k].partial.includes(m) ? (k === "cap" ? ", no newer figure" : " so far") : ""}` + (d[prev(m)] != null ? `, ${fmt(d[prev(m)])} a year earlier` : ""); const b = el("button", { type: "button", class: "col" + (sel === m ? " on" : ""), "aria-label": `${monthName(m)}: ${t}`, style: `height:${H}px` }); b.dataset.t = `${monthName(m)}: ${t}`; b.onclick = () => pick(m, pl); cols.append(b); }
+    for (const m of ms) { const t = d[m] == null ? "no figure yet" : `${fmt(d[m])}${trend[k].partial.includes(m) ? (k === "cap" ? ", no newer figure" : " by " + asOf) : ""}` + (d[prev(m)] != null ? `, ${fmt(d[prev(m)])} a year earlier` : ""); const b = el("button", { type: "button", tabindex: "-1", class: "col" + (sel === m ? " on" : ""), "aria-label": `${monthName(m)}: ${t}`, style: `height:${H}px` }); b.dataset.t = `${monthName(m)}: ${t}`; b.onclick = () => pick(m, pl); cols.append(b); }
     return el("div", { class: "lane" }, el("h3", { text: title }), el("div", { class: "plot" }, cols, s));
   }
   function draw() {
@@ -85,7 +88,7 @@
       const cols = el("div", { class: "cols" });
       for (const m of ms) {
         const xs = rows.filter((x) => mo(x) === m).sort((a, b) => (!!a.auto && !!a.sector) - (!!b.auto && !!b.sector) || order[a.sector] - order[b.sector]);
-        const b = el("button", { class: "col" + (sel === m ? " on" : ""), type: "button", "aria-pressed": String(sel === m), "aria-label": `${monthName(m)}: ${xs.length} ${noun}` });
+        const b = el("button", { tabindex: rows === models ? "-1" : null, class: "col" + (sel === m ? " on" : ""), type: "button", "aria-pressed": String(sel === m), "aria-label": `${monthName(m)}: ${xs.length} ${xs.length === 1 ? noun.replace("incidents", "incident").replace("launches", "launch") : noun}` });
         if (xs.length) b.append(el("span", { class: "n", text: xs.length }));
         const st = el("span", { class: "stack" });
         for (const x of xs) { const q = el("span", { class: "b " + (x.sector ? (x.auto ? "auto" : x.sector) : "model") + (x.ai ? " ai" : "") }); q.dataset.t = (x.org || x.name) + ", " + nice(x.date); st.append(q); }
@@ -122,25 +125,27 @@
       ...apac.countries.map((c) => el("tr", {}, el("th", { scope: "row", text: c.name }), ...c.months.map((v) => { const p = Math.round(Math.sqrt(v / big) * 100); return el("td", { class: p > 80 ? "hi" : null, style: `--p:${p}%`, text: v }); })))));
     $("#apacsee").onclick = () => { reset(); $("#place").value = "apac"; draw(); list(); $("#incidents").scrollIntoView(); };
     const q3 = tot.slice(0, 9).reduce((s, v) => s + v) / 9;
-    $("#apacsay").textContent = `The twelve countries averaged ${Math.round(q3)} publicly known attacks a month from January to September, then ${fmt(tot[9])}, ${fmt(tot[10])} and ${fmt(tot[11])} so far in December. Japan accounts for ${Math.round((apac.countries[0].months[11] / tot[11]) * 100)}% of December.`;
+    $("#apacsay").textContent = `The twelve countries averaged ${Math.round(q3)} publicly known attacks a month from January to September, then ${fmt(tot[9])} in October, ${fmt(tot[10])} in November and ${fmt(tot[11])} by ${nice(apac.asOf)}. Japan accounts for ${Math.round((apac.countries[0].months[11] / tot[11]) * 100)}% of December.`;
   }
 
   // Types and methods
   const bars = (id, key, names) => {
     const n = (k, f) => all.filter((x) => (x[key] || "unknown") === k && f(x)).length, ks = Object.keys(names).sort((p, q) => /disclosed/.test(names[p]) - /disclosed/.test(names[q]) || n(q, india) - n(p, india) || n(q, () => 1) - n(p, () => 1)), mx = Math.max(...ks.map((k) => n(k, india)));
-    $(id).replaceChildren(...ks.map((k) => { const v = n(k, india), b = el("button", { type: "button", class: "link", text: names[k], "aria-label": `${names[k]}: show ${v} incidents in India` });
+    $(id).replaceChildren(...ks.map((k) => { const v = n(k, india), b = el("button", { type: "button", class: "link", text: names[k], "aria-label": `${names[k]}: show ${plural(v, "incident")} in India` });
       b.onclick = () => { reset(); $("#" + key).value = k; $("#place").value = "india"; draw(); list(); $("#incidents").scrollIntoView(); };
       return el("tr", { class: /disclosed/.test(names[k]) ? "none" : null }, el("th", { scope: "row" }, b, el("span", { class: "bar", style: `width:${(v / mx) * 100}%` })), el("td", { class: "num", text: v }), el("td", { class: "num", text: n(k, asia) }), el("td", { class: "num", text: n(k, () => 1) })); }));
   };
   const byOrg = Object.fromEntries(inc.map((x) => [x.org, x]));
-  $("#patterns").append(...patterns.map((p, i) => el("details", { open: i === 0 }, el("summary", { text: p.title }), el("ol", {}, ...p.steps.map((t) => el("li", { text: t }))), el("p", {}, el("strong", { text: "Why it worked: " }), p.weak), p.defence && el("p", {}, el("strong", { text: "What stops it: " }), p.defence),
+  $("#patterns").append(...patterns.map((p) => el("details", {}, el("summary", { text: p.title }), el("ol", {}, ...p.steps.map((t) => el("li", { text: t }))), el("p", {}, el("strong", { text: "Why it worked: " }), p.weak), p.defence && el("p", {}, el("strong", { text: "What stops it: " }), p.defence),
     el("p", {}, el("strong", { text: "Seen in: " }), p.cases.map((c) => c + (byOrg[c] ? ` (${nice(byOrg[c].date)})` : "")).join(", ") + "."), p.sources && el("p", { class: "src" }, ...p.sources.map((s) => link(s.name, s.url))))));
 
   // List
-  let limit = 12;
+  const weak = inc.filter((x) => /^Weak/.test(strength(x))).length, single = inc.filter((x) => strength(x) === "One source").length;
+  $("#sourcing").textContent = `Of ${inc.length} filed incidents, ${weak} rest only on trackers or blogs and ${single} more on a single news or official source. Each is labelled.`;
+  let limit = 8;
   for (const [id, o] of [["sector", SECTORS], ["type", TYPES], ["entry", ENTRY]]) for (const [k, v] of Object.entries(o)) $("#" + id).append(el("option", { value: k, text: v }));
   const F = ["place", "sector", "type", "entry", "status", "q"];
-  const reset = () => { sel = null; limit = 12; for (const id of F) $("#" + id).value = ""; };
+  const reset = () => { sel = null; limit = 8; for (const id of F) $("#" + id).value = ""; };
   const plain = (s) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
   function list() {
     const p = $("#place").value, s = $("#sector").value, st = $("#status").value, ty = $("#type").value, en = $("#entry").value, q = plain($("#q").value.trim());
@@ -152,19 +157,19 @@
     $("#launches").textContent = ml.length ? "AI models launched that month: " + ml.map((m) => `${m.name} (${+m.date.slice(8)} ${MON[+m.date.slice(5, 7) - 1]})`).join(", ") + "." : "";
     $("#list").replaceChildren(...xs.slice(0, limit).map((x) => el("li", {},
       el("span", { class: "when", text: nice(x.date) }), el("h3", { text: x.org }),
-      el("div", { class: "meta" }, el("span", {}, el("i", { class: "b " + x.sector }), SECTORS[x.sector]), el("span", { text: x.country }), STATUS[x.status] && el("span", { text: STATUS[x.status] }), x.ai && el("span", { text: "AI use reported" })),
+      el("div", { class: "meta" }, el("span", {}, el("i", { class: "b " + x.sector }), SECTORS[x.sector]), el("span", { text: x.country }), STATUS[x.status] && el("span", { text: STATUS[x.status] }), x.ai && el("span", { text: "AI use reported" }), strength(x) && el("span", { class: "weak", text: strength(x) })),
       el("p", {}, x.summary, x.loss && el("span", { class: "loss", text: " Reported loss: " + x.loss + "." }), x.case && " ", x.case && el("a", { class: "read", href: "incident.html?id=" + encodeURIComponent(x.id), text: "How it happened" })),
       el("div", { class: "meta" }, el("span", { text: "Type: " + TYPES[x.type || "undisclosed"].toLowerCase() }), el("span", { text: "Way in: " + ENTRY[x.entry || "unknown"].toLowerCase() })),
       el("div", { class: "src" }, ...x.sources.map((o) => link(o.name, o.url))))));
     if (!xs.length) $("#list").append(el("li", { text: "No incidents match. Clear the filters to see all of them." }));
     $("#more").hidden = xs.length <= limit; $("#more").textContent = `Show ${Math.min(20, xs.length - limit)} more`;
   }
-  for (const id of F) $("#" + id).addEventListener("input", () => { limit = 12; list(); });
+  for (const id of F) $("#" + id).addEventListener("input", () => { limit = 8; list(); });
   $("#more").onclick = () => { limit += 20; list(); };
   $("#clear").onclick = () => { reset(); draw(); list(); };
 
   // News
-  let nl = 10;
+  let nl = 5;
   const wire = () => { $("#news").replaceChildren(...news.slice(0, nl).map((n) => el("li", {}, link(n.title, n.url), el("div", { class: "when", text: n.publisher + ", " + nice(n.date) })))); $("#morenews").hidden = news.length <= nl; };
   $("#morenews").onclick = () => { nl += 20; wire(); };
   $("#place").value = "india";

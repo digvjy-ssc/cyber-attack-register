@@ -26,7 +26,7 @@
 <p class="lost"><a href="#safety">Lost money? Tell your bank, then call 1930</a></p>
 <noscript><p>This page needs JavaScript to draw its charts and lists. The data is in the <a href="https://github.com/digvjy-ssc/cyber-attack-register/tree/main/data">public data folder</a>.</p></noscript>
 </div></header>
-<nav aria-label="On this page"><div class="wrap"><a href="#india">India</a><a href="#ai-cases">AI evidence</a><a href="#cases-in-depth">Cases</a><a href="#methods">Methods</a><a href="#safety">Stay safe</a><a href="#world">World</a><a href="#incidents">All</a></div></nav>
+<nav aria-label="On this page"><div class="wrap"><a href="#india">India</a><a href="#ai-cases">AI evidence</a><a href="#cases-in-depth">Cases</a><a href="#methods">Methods</a><a href="#safety">Stay safe</a><a href="#response">Response</a><a href="#world">India vs world</a><a href="#incidents">All</a></div></nav>
 <main class="wrap">
 <section id="india" aria-labelledby="c">
 <h2 id="c">India and the pace of AI</h2>
@@ -40,7 +40,6 @@
 <p><button class="t" id="range" type="button" hidden>Show all months</button></p>
 <h3 class="gap" id="link">Is there a real link?</h3>
 <ul class="find" id="findings"></ul>
-<table class="corr"><caption>How closely each one matches attacks a month later (1 is perfect, 0 is none)</caption><thead><tr><th>Attacks</th><th class="num">AI launches</th><th class="num">AI capability</th><th class="num">Time alone</th></tr></thead><tbody id="corr"></tbody></table>
 <p class="note">Capability is the longest task the best tested model finishes on its own about half the time. The tester, METR, says figures above 16 hours are unreliable, and nothing newer than September was available. The one-month delay was chosen after looking at the data, which flatters the match.</p>
 <p class="src">Sources: <a href="https://fmcybersecurity.com/en/insights/attacks/asia-pacific/">FM CyberSecurity, attacks in India</a> <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> <a href="https://en.wikipedia.org/wiki/METR">METR figures, via Wikipedia</a></p>
 <details><summary>See the numbers as a table</summary><div class="scroll tight"><table><thead><tr><th>Month</th><th class="num">AI launches</th><th class="num">AI hours</th><th class="num">India, all</th><th class="num">India, named</th><th class="num">Banks, world</th><th class="num">Claimed</th><th class="num">Confirmed</th><th class="num">Asia-Pacific</th><th class="num">World</th></tr></thead><tbody id="table"></tbody></table></div></details>
@@ -49,16 +48,20 @@
 <h2 id="a">Where AI was actually reported in an attack</h2>
 <p class="note">This is stronger evidence than timing. Someone examined the attack and said AI was used, or suspected it.</p>
 <ul class="list" id="ailist"></ul>
+<details><summary id="aiabroad"></summary>
+<ul class="list" id="aiworld"></ul>
 <h3 class="gap">How soon after launch a model turned up</h3>
 <p class="note">Only cases where investigators named the exact version. Both come from the South Korean bank attacks reported by CrowdStrike, so this is too few to call a pattern.</p>
 <div class="scroll"><table><thead><tr><th>Model</th><th>Launched</th><th>Reported in an attack</th><th class="num">Gap</th></tr></thead><tbody id="gaps"></tbody></table></div>
+</details>
 </section>
 <section id="cases-in-depth" aria-labelledby="d">
-<h2 id="d">What actually happened</h2>
+<h2 id="d">What actually happened in India</h2>
 <p class="note">Each case explains how it was done, the damage, what is still unknown and what could have stopped it.</p>
 <ul class="cases" id="cases"></ul>
+<details><summary>Cases abroad worth learning from</summary><ul class="cases" id="casesworld"></ul></details>
 <h3 class="gap">Money reported stolen in India</h3>
-<p class="note">Reported thefts since October 2026. Some of the lenders' cases may overlap, so don't add them up. Central Bank of India reported the transfers to police but told stock exchanges it was a technical glitch.</p>
+<p class="note">Reported thefts since August 2026. Some of the lenders' cases may overlap, so don't add them up. Central Bank of India reported the transfers to police but told stock exchanges it was a technical glitch.</p>
 <table class="bars money"><tbody id="money"></tbody></table>
 </section>
 <section id="methods" aria-labelledby="m">
@@ -74,12 +77,12 @@
 <div id="safe"></div>
 </section>
 <section aria-labelledby="t">
-<h2 id="t">Types of attack</h2>
+<h2 id="t">Types of attack in India</h2>
 <p class="note">Bars show India. Tap a type to see those incidents.</p>
-<table class="bars"><thead><tr><th>Type</th><th class="num">India</th><th class="num">Asia-Pacific</th><th class="num">All</th></tr></thead><tbody id="types"></tbody></table>
+<table class="bars"><thead><tr><th>Type</th><th class="num">India</th><th class="num">Elsewhere</th></tr></thead><tbody id="types"></tbody></table>
 <h3 class="gap">How attackers got in</h3>
 <p class="note">In most cases, no method has been made public.</p>
-<table class="bars"><thead><tr><th>Way in</th><th class="num">India</th><th class="num">Asia-Pacific</th><th class="num">All</th></tr></thead><tbody id="entries"></tbody></table>
+<table class="bars"><thead><tr><th>Way in</th><th class="num">India</th><th class="num">Elsewhere</th></tr></thead><tbody id="entries"></tbody></table>
 <h3 class="gap">India's official count</h3>
 <p class="note">CERT-In, the national response team, counts every incident it handles, including automated scans and probes. That is why its totals run into lakhs while the list above holds only named cases.</p>
 <table><thead><tr><th>Year</th><th>Share of the highest year</th><th class="num">Incidents</th></tr></thead><tbody>
@@ -95,26 +98,31 @@
 <p>Bank fraud of all kinds, not only cyber, rose 56% by value to ₹48,379 crore in 2025-26, while the number of cases fell to 10,085, according to the RBI.</p>
 <p class="src">Sources: <a href="https://eparlib.sansad.in/bitstream/123456789/2996228/1/AU4482_lw15QF.pdf">Lok Sabha answer, 2020–2024</a> <a href="https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jan/doc2026123764501.pdf">PIB, 2025</a> <a href="https://yourstory.com/2026/12/ai-driven-cyberattacks-cut-across-sectors-in-2026">YourStory, first half of 2026</a> <a href="https://www.outlookmoney.com/news/banking-and-healthcare-sectors-saw-over-97-lakh-cyber-incidents-parliament">Outlook Money, banking</a> RBI figures: The Times of India, Ahmedabad, 29 December 2026 (print)</p>
 </section>
+<section id="response" aria-labelledby="r">
+<h2 id="r">What India has done so far</h2>
+<ul class="list" id="acts"></ul>
+</section>
 <section id="world" aria-labelledby="w">
-<h2 id="w">The rest of the world</h2>
+<h2 id="w">India compared with the world</h2>
+<p class="note">Other countries are here to test what is seen in India, not as a list of their own.</p>
+<table class="corr"><caption>Attacks a month, before and after the jump</caption><thead><tr><th>Place</th><th class="num">Jan to Sep</th><th class="num">Oct to Dec</th><th class="num">Rise</th></tr></thead><tbody id="rise"></tbody></table>
+<ul class="find" id="wfindings"></ul>
+<h3 class="gap">Does AI's pace fit other places better?</h3>
+<table class="corr"><caption>How closely each one matches attacks a month later (1 is perfect, 0 is none)</caption><thead><tr><th>Attacks</th><th class="num">AI launches</th><th class="num">AI capability</th><th class="num">Time alone</th></tr></thead><tbody id="corr"></tbody></table>
+<h3 class="gap">India beside its neighbours</h3>
+<p class="note">Darker means more attacks. The first row shows AI model launches.</p>
+<table class="heat" id="heat"></table>
+<p class="note">These count every publicly known attack in all industries. The source is still filling in earlier months, and countries where more attacks are made public will look worse. December runs to the 28th.</p>
+<p class="src">Source: <a href="https://fmcybersecurity.com/en/insights/attacks/asia-pacific/">FM CyberSecurity</a> <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> Monthly totals added up here, so an attack that hit two countries counts twice.</p>
+<details><summary>See the monthly charts for the world</summary>
 <ul class="key"><li><i class="ln"></i>2026</li><li><i class="ln old"></i>Same month a year earlier, where known</li><li><i class="ring"></i>Month not complete</li></ul>
 <div class="chart" id="wchart"></div>
-<ul class="find" id="wfindings"></ul>
 <p class="src">Sources: <a href="https://www.matt.security/bank-hacks">Matt Security, banks and financial firms</a> <a href="https://cyberthreatintelligence.net/ransomware-statistics-2026">CyberThreatIntelligence.net, claims</a> <a href="https://ransomware.comparitech.com/">Comparitech, confirmed attacks</a> The two ransomware counts cover all industries worldwide. Figures run to 28 or 29 December 2026.</p>
-</section>
-<section aria-labelledby="p">
-<h2 id="p">Asia-Pacific, month by month</h2>
-<p id="apacsay" class="say"></p>
-<div class="chart" id="apacbars"></div>
-<h3 class="gap">Which countries</h3>
-<p class="note">Darker means more attacks. The first row shows AI model launches for comparison.</p>
-<table class="heat" id="heat"></table>
-<p class="note">These count every publicly known attack in all industries, India included. The source is still filling in earlier months, and countries where more attacks are made public will look worse. December runs to the 28th.</p>
-<p class="src">Source: <a href="https://fmcybersecurity.com/en/insights/attacks/asia-pacific/">FM CyberSecurity</a> <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> Monthly totals added up here, so an attack that hit two countries counts twice.</p>
-<p><button class="t" id="apacsee" type="button">See Asia-Pacific incidents</button></p>
+</details>
 </section>
 <section id="incidents" aria-labelledby="i">
 <h2 id="i">Every incident</h2>
+<p class="note">Showing India first. Change Place to compare with other countries.</p>
 <div class="filters">
 <label>Place<select id="place"><option value="">Everywhere</option><option value="india">India</option><option value="apac">Rest of Asia-Pacific</option><option value="world">Rest of the world</option></select></label>
 <label>Sector<select id="sector"><option value="">All sectors</option></select></label>
@@ -130,10 +138,10 @@
 <button class="t" id="more" type="button" hidden></button>
 </section>
 <section aria-labelledby="n">
-<h2 id="n">Latest headlines</h2>
+<h2 id="n">Latest headlines on India</h2>
 <p class="note">Collected by the daily scan. A headline here is not a confirmed incident.</p>
 <ul class="list news" id="news"></ul>
-<button class="t" id="morenews" type="button" hidden>Show more headlines</button>
+<button class="t" id="morenews" type="button" hidden>Show more headlines</button> <button class="t" id="worldnews" type="button">Show other countries</button>
 </section>
 </main>
 <footer><div class="wrap">

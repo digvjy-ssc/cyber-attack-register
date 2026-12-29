@@ -103,3 +103,4 @@ section[id]{scroll-margin-top:3rem}
 .lost{margin:1.1rem 0 0}.lost a{display:inline-block;background:var(--on-band);color:var(--band);font-weight:700;text-decoration:none;padding:.6rem .9rem;border-radius:4px}.lost a:hover{text-decoration:underline}
 .weak{color:var(--ink);font-weight:600}
 .scan+.scan{margin-top:.2rem}footer a{margin-right:1.1rem;display:inline-block;padding:.2rem 0}
+.heat .home th{font-weight:700}

@@ -1,6 +1,6 @@
 # Cyber Attack Register
 
-A public page that counts cyber incidents at banks and public services in India and worldwide, beside AI model launches.
+A public page about cyber incidents at Indian banks and public services, beside the pace of AI. Other countries are there for comparison.
 
 ## Put it online
 
@@ -35,6 +35,7 @@ This lists organisations that two or more outlets named. If one is real, add it 
 - `data/apac.json`: attacks by country and month, from FM CyberSecurity (CC BY 4.0, keep the credit on the page)
 - `data/gaps.json`: models that investigators named in an attack, with launch and report dates
 - `data/patterns.json`, `data/chain.json` and `data/safety.json`: methods and safety advice
+- `response.json` holds what the RBI, CERT-In and the government have done
 - `trend.json` also holds `india` (attacks in India) and `cap` (longest task AI can do, from METR)
 
 The findings under the timeline compare 2026 with 2025. Rewrite that part of `app.js` when you want them to cover 2027.

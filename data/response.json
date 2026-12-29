@@ -1,0 +1,56 @@
+[
+ {
+  "date": "2026-12-28",
+  "text": "The Finance Ministry held an emergency meeting with regulators and lenders and asked banks to review their response plans. The RBI has moved from 5 to 10 security advisories a month to 5 to 10 a week.",
+  "sources": [
+   {
+    "name": "ANI via Punjab Kesari",
+    "url": "https://english.punjabkesari.com/business/ten-indian-lenders-report-cyber-incidents-in-fortnight-bandhan-bank-boi-and-axis-bank-say-operations-unaffected"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-20",
+  "text": "The RBI warned banks about 22 software flaws that attackers were already using.",
+  "sources": [
+   {
+    "name": "The Tech Outlook",
+    "url": "https://www.thetechoutlook.com/news/security/following-the-bank-of-maharashtra-breach-rbi-steps-up-cybersecurity-oversight-of-banks-and-other-regulated-entities/"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-11",
+  "text": "The CBI searched nine states and arrested three people over a theft of more than ₹26 crore that it called AI-enabled. It did not name the company or explain how AI was used.",
+  "sources": [
+   {
+    "name": "Inc42",
+    "url": "https://inc42.com/buzz/cbi-nabs-three-over-%E2%82%B926-cr-hack-at-a-fintech-platform/"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-20",
+  "text": "CERT-In warned that payment thefts had spread beyond banks to suppliers and payout platforms.",
+  "sources": [
+   {
+    "name": "CERT-In",
+    "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES02&VLCODE=CIAD-2026-0062"
+   },
+   {
+    "name": "Khaleej Times",
+    "url": "https://www.khaleejtimes.com/world/asia/india-cyber-agency-warns-of-unauthorised-payment-transactions"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-04",
+  "text": "CERT-In described CRAFTY FALCON, an AI-assisted group attacking financial firms.",
+  "sources": [
+   {
+    "name": "CERT-In",
+    "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES02&VLCODE=CIAD-2026-0058"
+   }
+  ]
+ }
+]

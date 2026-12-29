@@ -2012,5 +2012,165 @@
   "region": "world",
   "type": "control",
   "entry": "unknown"
+ },
+ {
+  "id": "2026-11-09-payu-payments",
+  "date": "2026-11-09",
+  "org": "PayU Payments",
+  "country": "India",
+  "sector": "finance",
+  "status": "confirmed",
+  "summary": "The payment company told Gurugram police that outsiders got into its cloud server, registered new payee accounts and moved the money to them. The date is that of the complaint. Police have arrested people accused of supplying the bank accounts.",
+  "aliases": [
+   "PayU"
+  ],
+  "sources": [
+   {
+    "name": "PTI via ThePrint",
+    "url": "https://theprint.in/india/two-more-arrested-for-providing-bank-accounts-in-rs-25-67-crore-cyber-fraud/3131376/"
+   },
+   {
+    "name": "The Pioneer",
+    "url": "https://dailypioneer.com/india/two-held-in-punjabs-ludhiana-for-breaching-payus-cloud-servers-siphoning-over-rs-25-crore-gurugram-police"
+   },
+   {
+    "name": "UNI",
+    "url": "https://www.uniindia.com/north-india/security-haryana-cyber-fraud-arrest/250094"
+   }
+  ],
+  "region": "india",
+  "type": "theft",
+  "entry": "unknown",
+  "loss": "₹25.67 crore",
+  "crore": 25.67
+ },
+ {
+  "id": "2026-11-09-niyogin-fintech",
+  "date": "2026-11-09",
+  "org": "Niyogin Fintech",
+  "country": "India",
+  "sector": "finance",
+  "status": "confirmed",
+  "summary": "The company reported 21 unauthorised transfers from its bank account on 9 and 12 November, found only on 25 November. Its complaint says a one-time password was entered without the payments being checked. It says no customer loss was identified.",
+  "aliases": [
+   "Niyogin"
+  ],
+  "sources": [
+   {
+    "name": "Free Press Journal",
+    "url": "https://www.freepressjournal.in/mumbai/cyber-fraudsters-hack-fintech-firms-network-divert-523-crore-through-21-fake-transactions"
+   },
+   {
+    "name": "Zerodha, company updates",
+    "url": "https://zerodha.com/markets/stocks/BSE/NIYOGIN/"
+   },
+   {
+    "name": "Multibagg, on the exchange filing",
+    "url": "https://www.multibagg.ai/market-pulse/articles/niyogin-fintech-cyber-fraud-report-cmx90yuqr00222kqaerf8xjdk"
+   }
+  ],
+  "region": "india",
+  "type": "theft",
+  "entry": "process",
+  "loss": "₹5.23 crore",
+  "crore": 5.23
+ },
+ {
+  "id": "2026-10-28-mirae-asset-financial-services",
+  "date": "2026-10-28",
+  "org": "Mirae Asset Financial Services",
+  "country": "India",
+  "sector": "finance",
+  "status": "confirmed",
+  "summary": "Navi Mumbai police are investigating a complaint that the lender's automatic loan system was misused to create 583 fake loan accounts and pay out 438 loans in four hours.",
+  "aliases": [
+   "Mirae Asset"
+  ],
+  "sources": [
+   {
+    "name": "Newsband",
+    "url": "https://www.newsband.in/article_detail/cyber-crooks-steal-rs-892-crore-from-finance-firm-in-four-hours"
+   },
+   {
+    "name": "The420",
+    "url": "https://the420.in/mirae-asset-finance-loan-cyber-fraud/"
+   }
+  ],
+  "region": "india",
+  "type": "theft",
+  "entry": "process",
+  "loss": "₹8.92 crore",
+  "crore": 8.92
+ },
+ {
+  "id": "2026-10-19-hyderabad-lender-not-named",
+  "date": "2026-10-19",
+  "org": "Hyderabad lender, not named",
+  "country": "India",
+  "sector": "finance",
+  "status": "confirmed",
+  "summary": "The lender told Telangana's cyber police that outsiders reached its payment connection and made 183 transfers to 52 accounts in 87 minutes. Police had blocked about ₹40 lakh.",
+  "aliases": [
+   "Hyderabad NBFC"
+  ],
+  "sources": [
+   {
+    "name": "Siasat Daily",
+    "url": "https://www.siasat.com/hyderabad-nbfc-loses-rs-3-3-crore-in-87-minute-cyberattack-3562826/amp/"
+   }
+  ],
+  "region": "india",
+  "type": "theft",
+  "entry": "process",
+  "loss": "₹3.3 crore",
+  "crore": 3.3
+ },
+ {
+  "id": "2026-08-21-hero-fincorp",
+  "date": "2026-08-21",
+  "org": "Hero FinCorp",
+  "country": "India",
+  "sector": "finance",
+  "status": "confirmed",
+  "summary": "Delhi Police say 317 unauthorised transfers left the lender's corporate bank account in one day. Much of the money was turned into cryptocurrency and sent abroad. Five people were arrested and about ₹1.7 crore was put on hold.",
+  "aliases": [
+   "Hero FinCorp"
+  ],
+  "sources": [
+   {
+    "name": "ThePrint",
+    "url": "https://theprint.in/india/an-nbfc-317-transactions-rs-12-84-cr-gone-delhi-police-uncovers-cyber-scam-with-china-dubai-links/3045108/"
+   }
+  ],
+  "region": "india",
+  "type": "theft",
+  "entry": "unknown",
+  "loss": "₹12.84 crore",
+  "crore": 12.84
+ },
+ {
+  "id": "2026-09-09-west-bengal-state-data-centre",
+  "date": "2026-09-09",
+  "org": "West Bengal State Data Centre",
+  "country": "India",
+  "sector": "government",
+  "status": "claimed",
+  "summary": "Unnamed government sources told a news agency that malware ran on the state's servers from 9 to 13 September and that a large amount of data was stolen. No official statement was found.",
+  "aliases": [
+   "West Bengal State Data Centre"
+  ],
+  "sources": [
+   {
+    "name": "UNI",
+    "url": "https://www.uniindia.com/east-india/crime-wb-cyberattack-govt-services/189123"
+   },
+   {
+    "name": "VARINDIA",
+    "url": "https://www.varindia.com/news/bengal-data-centre-hit-by-major-cyberattack"
+   }
+  ],
+  "region": "india",
+  "type": "data",
+  "entry": "unknown"
  }
 ]

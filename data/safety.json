@@ -1,0 +1,69 @@
+[
+ {
+  "who": "You and your family",
+  "items": [
+   "Turn on SMS and email alerts for every payment, and read them.",
+   "Lower your daily transfer limits, and switch off services you don't use.",
+   "Never share an OTP, PIN or password. Don't install an app from a link or a caller.",
+   "If your bank's app is down, wait or visit a branch. Don't call numbers or open links sent to you.",
+   "Keep your phone number and email up to date with the bank."
+  ],
+  "urgent": {
+   "title": "If money leaves your account",
+   "items": [
+    "Tell your bank straight away.",
+    "Call 1930 or report at cybercrime.gov.in.",
+    "Save messages, screenshots and complaint numbers."
+   ],
+   "rule": "From 1 January 2027, if an outside breach caused the loss, you owe nothing if you report it within five calendar days to both the bank and 1930 or the portal. For earlier transactions the limit is three working days. These RBI directions cover commercial banks. Small finance, payments and regional rural banks are not covered by them, so ask yours."
+  },
+  "sources": [
+   {
+    "name": "RBI directions, 24 June 2026",
+    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13543"
+   },
+   {
+    "name": "CERT-In advisory, 20 Nov 2026",
+    "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES02&VLCODE=CIAD-2026-0062"
+   }
+  ]
+ },
+ {
+  "who": "Banks and lenders",
+  "items": [
+   "Keep test systems fully apart from live ones, with no shared passwords or keys.",
+   "Check every payout on your own servers against an approved record.",
+   "Require a second, independent approval for new payees and changed permissions.",
+   "Limit payment speed, add a waiting period for new payees, and hold “₹1, then a large sum” patterns.",
+   "Watch 24 hours a day, with more staff at weekends and holidays.",
+   "After an incident, assume the attacker is still inside until proven otherwise. CERT-In says firms that had fixed the problem were attacked again.",
+   "Report to CERT-In within six hours."
+  ],
+  "sources": [
+   {
+    "name": "CERT-In advisory, 4 Nov 2026",
+    "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES02&VLCODE=CIAD-2026-0058"
+   },
+   {
+    "name": "CERT-In advisory, 20 Nov 2026",
+    "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES02&VLCODE=CIAD-2026-0062"
+   }
+  ]
+ },
+ {
+  "who": "Government offices and suppliers",
+  "items": [
+   "List every supplier system that can change a payment or see sensitive data, and remove access it doesn't need.",
+   "Check payment instructions against a record the supplier cannot edit.",
+   "Keep each client's systems separate, so one break-in cannot reach the others.",
+   "Agree in advance how to suspend payments and who must be told.",
+   "Keep offline backups and practise restoring them."
+  ],
+  "sources": [
+   {
+    "name": "CERT-In advisory, 20 Nov 2026",
+    "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES02&VLCODE=CIAD-2026-0062"
+   }
+  ]
+ }
+]

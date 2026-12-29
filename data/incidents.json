@@ -356,6 +356,57 @@
   "entry": "unknown"
  },
  {
+  "id": "2026-12-24-rajasthan-government-websites",
+  "date": "2026-12-24",
+  "org": "Rajasthan government websites",
+  "country": "India",
+  "sector": "government",
+  "status": "attempted",
+  "region": "india",
+  "type": "ransom",
+  "entry": "unknown",
+  "summary": "More than 100 state websites were taken offline after early signs of a suspected ransomware attack were found at the state data centre.",
+  "aliases": [
+   "Rajasthan government",
+   "Bhamashah State Data Centre"
+  ],
+  "sources": [
+   {
+    "name": "MediaNama",
+    "url": "https://www.medianama.com/2026/12/223-rajasthan-government-websites-ransomware-threat-farmers/"
+   },
+   {
+    "name": "The Week",
+    "url": "https://www.theweek.in/news/sci-tech/2026/12/26/rajasthan-government-websites-offline-microsoft.html"
+   },
+   {
+    "name": "Free Press Journal",
+    "url": "https://www.freepressjournal.in/india/rajasthan-cyberattack-over-100-govt-portals-hit-by-disruption-amid-suspected-ransomware-attack-property-registration-affected"
+   }
+  ],
+  "case": {
+   "asOf": "2026-12-28",
+   "what": "On 24 December 2026 the security team at Rajasthan's state data centre found early signs of a suspected ransomware attack on Microsoft-based systems. It shut down more than 100 government websites before the attack could spread.",
+   "how": [
+    "Only early signs have been described. No entry point has been made public."
+   ],
+   "impact": [
+    "District sites, property registration and e-filing services were unavailable for days.",
+    "Reports say services used by about 30 lakh farmers were affected.",
+    "Officials say the early shutdown prevented data loss."
+   ],
+   "unknown": [
+    "Who was behind it and how they got in.",
+    "Whether any data was copied."
+   ],
+   "defence": [
+    "Keep backups offline, so files can be restored without paying.",
+    "Divide networks so one infected system cannot reach a hundred websites.",
+    "Practise the shutdown. Acting early appears to have limited the damage here."
+   ]
+  }
+ },
+ {
   "id": "2026-12-23-indian-bank",
   "date": "2026-12-23",
   "org": "Indian Bank",
@@ -532,12 +583,24 @@
   "country": "India",
   "sector": "finance",
   "status": "confirmed",
-  "summary": "110 unauthorised transfers, allegedly after a break-in at an outside software provider.",
-  "loss": "₹3.6 crore",
+  "summary": "111 transfers left in 17 minutes, allegedly after a break-in at an outside software provider that handled payouts for the bank's agents.",
+  "loss": "₹3.63 crore",
   "aliases": [
    "Jio Payments Bank"
   ],
   "sources": [
+   {
+    "name": "Elets BFSI",
+    "url": "https://bfsi.eletsonline.com/jio-payments-bank-cyber-fraud/"
+   },
+   {
+    "name": "VARINDIA",
+    "url": "https://www.varindia.com/news/Jio-Payments-Bank%E2%80%99s-%E2%82%B93.63-Crore-Heist-in-17-Minutes"
+   },
+   {
+    "name": "Inshorts",
+    "url": "https://inshorts.com/en/news/jio-payments-bank-loses--3-6-crore-as-cyberattack-hits-vendor-1798367326222"
+   },
    {
     "name": "Bharat Samachar",
     "url": "https://bharatsamachar.com/corporate-india/bank-cyber-incidents-india-december-2026/"
@@ -545,7 +608,47 @@
   ],
   "region": "india",
   "type": "theft",
-  "entry": "supplier"
+  "entry": "supplier",
+  "crore": 3.63,
+  "case": {
+   "asOf": "2026-12-28",
+   "what": "On Saturday 19 December 2026, ₹3.63 crore left Jio Payments Bank in 111 instant transfers between 2:48 pm and 3:05 pm. That is about one transfer every nine seconds.",
+   "how": [
+    "The police complaint says attackers broke into a software vendor, not the bank's own core system.",
+    "The vendor handled transactions for the bank's agents, known as business correspondents.",
+    "Money was taken from virtual accounts set up for those agents' withdrawals and commissions, and sent to accounts at other banks."
+   ],
+   "impact": [
+    "₹3.63 crore was taken.",
+    "Police had frozen about ₹68 lakh in borrowed bank accounts by 27 December.",
+    "A police case has been registered."
+   ],
+   "timeline": [
+    [
+     "19 Dec, 2:48 pm",
+     "The first unauthorised transfer goes out."
+    ],
+    [
+     "3:05 pm",
+     "The last one goes out. The bank's fraud team had spotted the activity and tried to stop it."
+    ],
+    [
+     "27 Dec",
+     "The theft becomes widely reported."
+    ]
+   ],
+   "unknown": [
+    "How the attackers entered the vendor's system.",
+    "Who carried it out.",
+    "Whether AI was used. No report says so."
+   ],
+   "defence": [
+    "Limit how much, and how fast, a vendor connection can pay out.",
+    "Stop transfers automatically when the pattern is abnormal. People cannot react within 17 minutes.",
+    "Watch weekends and holidays as closely as working days. This was a Saturday.",
+    "Check vendor access regularly and be able to cut it off at once."
+   ]
+  }
  },
  {
   "id": "2026-12-19-bank-of-india-kenya",
@@ -750,11 +853,18 @@
      "27–28 Dec",
      "Police make four arrests."
     ]
+   ],
+   "defence": [
+    "Check every payment against a second record that the payment portal cannot change.",
+    "Hold any change to who can create or approve payments until someone confirms it outside the portal.",
+    "Slow down or stop a burst of first-time transfers to new accounts.",
+    "Companies: keep payment alerts switched on. One customer's alert exposed this theft."
    ]
   },
   "region": "india",
   "type": "theft",
-  "entry": "process"
+  "entry": "process",
+  "crore": 92.54
  },
  {
   "id": "2026-12-14-kotak-mahindra-bank",
@@ -832,11 +942,44 @@
    {
     "name": "Millennium Post",
     "url": "https://www.millenniumpost.in/delhi/police-bust-rs-84-crore-cyber-fraud-racket-686810"
+   },
+   {
+    "name": "MeetCyber",
+    "url": "https://meetcyber.net/police-say-an-ai-attack-kit-helped-drain-84-crore-from-7-nbfcs-ad77add8ef44"
+   },
+   {
+    "name": "Delhi News Live",
+    "url": "https://www.delhinewslive.com/crime/delhi-police-ifso-nbfc-cyber-fraud-rs-84-crore-41-arrested/"
    }
   ],
   "region": "india",
   "type": "theft",
-  "entry": "flaw"
+  "entry": "flaw",
+  "crore": 84,
+  "case": {
+   "asOf": "2026-12-14",
+   "what": "Delhi Police said organised gangs took about ₹84 crore from seven non-banking lenders through 1,753 unauthorised transfers. They announced 41 arrests on 13 December 2026.",
+   "how": [
+    "Police say the gangs used AI-assisted bots to find and use weaknesses in lenders' and banks' systems.",
+    "Press accounts of the police findings describe payment connections left open to the internet and forgotten test servers.",
+    "One gang is said to have run fake job interviews.",
+    "The money went through borrowed bank accounts, then cash, cryptocurrency and hawala, with some sent abroad."
+   ],
+   "impact": [
+    "About ₹84 crore was taken and about ₹27 crore frozen.",
+    "41 people were arrested, two of them bank employees. The accusations have not been tested in court."
+   ],
+   "unknown": [
+    "Exactly what the AI tools did in each case. Police named AI in the break-in tools, not in every theft.",
+    "How many other lenders were affected."
+   ],
+   "defence": [
+    "Find and shut old test servers, and never let them share passwords or keys with live systems.",
+    "Compare payouts with approved loans as they happen. Some lenders reportedly checked only the next day.",
+    "Hold small test payments followed by large ones to a new account.",
+    "Limit what any one employee can approve."
+   ]
+  }
  },
  {
   "id": "2026-12-12-tasmanian-government",
@@ -1147,7 +1290,8 @@
   ],
   "region": "india",
   "type": "theft",
-  "entry": "unknown"
+  "entry": "unknown",
+  "crore": 7.8
  },
  {
   "id": "2026-12-india-meteorological-department",
@@ -1343,7 +1487,53 @@
   ],
   "region": "world",
   "type": "theft",
-  "entry": "social"
+  "entry": "social",
+  "case": {
+   "asOf": "2026-12-28",
+   "what": "On 29 October 2026 attackers took about $6.34 billion from Binance's online wallets in under four hours. It is the largest crypto theft on record.",
+   "how": [
+    "In June an engineer installed a tampered software package. Binance caught it, but the attackers had learned who did what.",
+    "In September a fake job interview led another engineer to run a malicious coding test on a work laptop.",
+    "On 20 October the attackers misused an internal AI tool to reach two wallet engineers' computers.",
+    "On 29 October a long-lived access key found on a laptop let them ask the wallet system to sign transfers, and it did."
+   ],
+   "impact": [
+    "About $2.85 billion was frozen or intercepted.",
+    "Binance says it covered customers' losses from company funds.",
+    "The FBI attributes the attack to North Korea."
+   ],
+   "timeline": [
+    [
+     "June",
+     "Tampered software is found on an engineer's laptop."
+    ],
+    [
+     "September",
+     "The fake job interview."
+    ],
+    [
+     "20 Oct",
+     "The internal AI tool is misused."
+    ],
+    [
+     "29 Oct",
+     "The wallets are drained."
+    ],
+    [
+     "1 Nov",
+     "Withdrawals begin to reopen."
+    ]
+   ],
+   "unknown": [
+    "Exactly how the internal AI tool was misused. Binance has not said."
+   ],
+   "defence": [
+    "Run interview tasks and outside code only in a throwaway environment.",
+    "Treat internal AI tools like powerful staff accounts, with narrow access and full logs.",
+    "Use access keys that expire quickly.",
+    "Make the signing system refuse any transfer that does not match an approved withdrawal."
+   ]
+  }
  },
  {
   "id": "2026-10-26-central-bank-of-india",
@@ -1471,7 +1661,8 @@
   ],
   "region": "india",
   "type": "theft",
-  "entry": "process"
+  "entry": "process",
+  "crore": 18.4
  },
  {
   "id": "2026-10-16-south-korean-financial-institutions",
@@ -1497,11 +1688,39 @@
    {
     "name": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/news/security/hacker-used-artex-ai-and-claude-agents-to-target-south-korean-banks/"
+   },
+   {
+    "name": "Cloud Security Alliance research note",
+    "url": "https://labs.cloudsecurityalliance.org/wp-content/uploads/2026/10/CSA_research_note_artex_ai_agent_korean_bank_attacks_20261012-csa-styled.pdf"
    }
   ],
   "region": "apac",
   "type": "data",
-  "entry": "unknown"
+  "entry": "unknown",
+  "case": {
+   "asOf": "2026-10-12",
+   "what": "From late September to early October 2026, one attacker used AI tools to break into several South Korean financial firms. Investigators found the attacker's own AI session records, which makes this one of the clearest documented cases.",
+   "how": [
+    "The attacker ran ARTEX, an open-source AI tool made for security testing, through Claude Code sessions.",
+    "DeepSeek V4.1-Flash was the main model. GLM-5.3 and Grok 4.6 were used in other sessions.",
+    "Reported entry points were a loan-status service used by brokers at one bank and a staff mobile work system at another.",
+    "The attacker also asked AI for help selling the stolen data."
+   ],
+   "impact": [
+    "Personal data was stolen. Counts differ between about 65,000 and 100,000 people.",
+    "Regulators warned customers about follow-up scams, and the government called for immediate security measures."
+   ],
+   "unknown": [
+    "Whether the AI found new flaws or used known ones.",
+    "The attacker's identity. CrowdStrike has moderate confidence that it was one Chinese speaker working for money.",
+    "The total number of firms affected."
+   ],
+   "defence": [
+    "Put strong sign-in checks on partner and staff work systems, not only customer apps.",
+    "Alert on fast, methodical scanning, which is how AI tools behave.",
+    "Block servers from contacting AI services they have no reason to use."
+   ]
+  }
  },
  {
   "id": "2026-10-daishin-securities-mirae-asset-and-bithumb",

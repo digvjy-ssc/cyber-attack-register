@@ -17,7 +17,8 @@
     "name": "CERT-In advisory, 20 Nov 2026",
     "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES02&VLCODE=CIAD-2026-0062"
    }
-  ]
+  ],
+  "defence": "Check payments against a record the attacker cannot edit."
  },
  {
   "title": "Coming in through a supplier",
@@ -32,7 +33,8 @@
    "Crédit Mutuel Arkéa",
    "AU Small Finance Bank",
    "AMP Bank"
-  ]
+  ],
+  "defence": "Treat supplier access like your own front door: limited, logged and quick to shut."
  },
  {
   "title": "Tricking an employee",
@@ -47,7 +49,8 @@
    "Binance",
    "US hedge funds including Point72 and Citadel",
    "Queensland Department of Justice"
-  ]
+  ],
+  "defence": "Verify callers through a known number. Never run interview or outside code on a work computer."
  },
  {
   "title": "Flooding a service with traffic",
@@ -59,7 +62,8 @@
   "cases": [
    "Indian Bank",
    "National Australia Bank"
-  ]
+  ],
+  "defence": "Filter traffic before it reaches the bank, and keep a second channel open for customers."
  },
  {
   "title": "Letting AI agents do the work",
@@ -81,6 +85,7 @@
     "name": "CERT-In advisory, 20 Nov 2026",
     "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES02&VLCODE=CIAD-2026-0062"
    }
-  ]
+  ],
+  "defence": "Fix known weaknesses quickly. AI attackers mostly use old ones, only faster."
  }
 ]

@@ -1,7 +1,7 @@
 "use strict";
 (async () => {
-  let inc, auto, models, news, meta, trend, patterns, gaps, apac;
-  try { [inc, auto, models, news, meta, trend, patterns, gaps, apac] = await Promise.all(["incidents", "auto", "models", "news", "meta", "trend", "patterns", "gaps", "apac"].map(get)); }
+  let inc, auto, models, news, meta, trend, patterns, gaps, apac, chain, safety;
+  try { [inc, auto, models, news, meta, trend, patterns, gaps, apac, chain, safety] = await Promise.all(["incidents", "auto", "models", "news", "meta", "trend", "patterns", "gaps", "apac", "chain", "safety"].map(get)); }
   catch { $("#head").textContent = "The incident data did not load"; $("#lede").textContent = "Reload the page. If you opened this file from your computer, view it through a web server instead."; return; }
 
   const all = [...inc, ...auto].sort((a, b) => (b.date + "-00").slice(0, 10).localeCompare((a.date + "-00").slice(0, 10)));
@@ -16,28 +16,53 @@
   const nm = (a, b) => models.filter((m) => m.date.startsWith("2026") && +m.date.slice(5, 7) >= a && +m.date.slice(5, 7) <= b).length;
   const aiInc = inc.filter((x) => x.ai);
   const fmt = (n) => n.toLocaleString("en-IN");
-  const B = trend.banks.months, early = Math.round(["01", "02", "03", "04", "05", "06", "07", "08", "09"].reduce((s, m) => s + B["2026-" + m], 0) / 9);
-  $("#lede").textContent = `Reported attacks on banks and financial firms are rising fast: about ${early} a month until September 2026, then ${B["2026-10"]}, ${B["2026-11"]} and ${B["2026-12"]} so far in December. The rise followed the year's busiest month for AI launches, but timing alone does not prove the cause. AI use has been reported or suspected in ${aiInc.length} of the ${inc.length} incidents listed here.`;
+  const V = (k, m) => trend[k].months["2026-" + String(m).padStart(2, "0")];
+  const N = trend.india.months, n9 = T("india", 2026, 1, 9), q4 = V("india", 10) + V("india", 11) + V("india", 12);
+  const early = Math.round(T("banks", 2026, 1, 9) / 9);
+  const inIndia = inc.filter(india), crore = inIndia.filter((x) => x.crore).sort((a, b) => b.crore - a.crore);
+  // Correlation of a monthly AI measure with attacks one month later (January to November, so ten pairs).
+  const corr = (x, y) => { const n = x.length, mx = x.reduce((p, q) => p + q) / n, my = y.reduce((p, q) => p + q) / n; let a = 0, b = 0, c = 0; x.forEach((v, i) => { a += (v - mx) * (y[i] - my); b += (v - mx) ** 2; c += (y[i] - my) ** 2; }); return a / Math.sqrt(b * c); };
+  const upto = (f, a, b) => Array.from({ length: b - a + 1 }, (_, i) => f(a + i));
+  const apacMonth = (m) => apac.countries.reduce((s, c) => s + c.months[m - 1], 0);
+  const target = { "Attacks in India": (m) => V("india", m), "Attacks in Asia-Pacific": apacMonth, "Attacks on banks worldwide": (m) => V("banks", m) };
+  const pace = { launches: (m) => nm(m, m), cap: (m) => V("cap", m), time: (m) => m };
+  const score = (p, t, lag = 1) => corr(upto(pace[p], 1, 11 - lag), upto(target[t], 1 + lag, 11));
+  $("#lede").textContent = `Publicly known attacks in India averaged ${Math.round(n9 / 9)} a month until September 2026. The last three months brought ${q4}, more than the ${n9} in the nine months before. The rise closely follows how capable AI models have become, not how many are launched. That is a warning sign, not proof.`;
   $("#scan").textContent = meta.lastScan ? "News last scanned " + new Date(meta.lastScan).toLocaleString("en-IN", { dateStyle: "medium", timeStyle: "short" }) : "The first daily news scan has not run yet";
   const find = (h, p) => el("li", {}, el("strong", { text: h }), " " + p);
   const sign = (n) => (n < 0 ? "down " : "up ") + Math.abs(n) + "%";
   $("#findings").append(
-    find("Attacks on banks took off in October.", `Worldwide reports went from about ${early} a month to ${B["2026-12"]} so far in December. Part of this may be banks disclosing more.`),
-    find("It came right after a rush of AI launches.", `September had ${nm(9, 9)}, the most of any month. But April had ${nm(4, 4)} and no rise followed, so launches alone do not explain it.`),
+    find("The number of launches is a poor guide.", `Against attacks in India it scores ${Math.abs(score("launches", "Attacks in India", 0)).toFixed(1)} in the same month and ${score("launches", "Attacks in India").toFixed(2)} a month later, where 1 is a perfect match. April had ${nm(4, 4)} launches and no rise followed.`),
+    find("Capability is a much closer guide.", `The longest task AI can finish on its own went from about 6 hours in January to about 40 in September. Attacks in India a month later follow that at ${score("cap", "Attacks in India").toFixed(2)}.`),
+    find("But time alone scores almost as well.", `Simply counting the months gives ${score("time", "Attacks in India").toFixed(2)}. Anything that grew through 2026 would look linked to attacks, including better reporting. With only ten pairs of months, this cannot settle the question.`));
+  for (const t of Object.keys(target)) $("#corr").append(el("tr", {}, el("th", { scope: "row", text: t }), ...["launches", "cap", "time"].map((p) => el("td", { class: "num" + (p === "cap" ? " strong" : ""), text: score(p, t).toFixed(2) }))));
+  $("#wfindings").append(
+    find("Banks everywhere saw the same jump.", `Reports worldwide went from about ${early} a month until September to ${V("banks", 12)} so far in December.`),
     find("Ransomware tells two stories.", `Victims claimed by attackers were ${sign(pct("claimed", 7, 11))} on 2025 in July to November. Attacks confirmed by victims were ${sign(pct("confirmed", 1, 11))} over January to November, though confirmation often comes months later.`));
+
+  // India: money taken, and the cases worth reading
+  $("#money").append(...crore.map((x) => el("tr", {}, el("th", { scope: "row" }, x.case ? el("a", { href: "incident.html?id=" + encodeURIComponent(x.id), text: x.org }) : x.org, el("span", { class: "bar", style: `width:${(x.crore / crore[0].crore) * 100}%` })), el("td", { class: "num", text: "₹" + x.crore + " crore" }))));
+  const cases = inc.filter((x) => x.case).sort((a, b) => india(b) - india(a) || (b.crore || 0) - (a.crore || 0));
+  $("#cases").append(...cases.map((x) => el("li", {}, el("a", { class: "read", href: "incident.html?id=" + encodeURIComponent(x.id), text: x.org }), el("span", { class: "when", text: x.country + ", " + nice(x.date) }), el("p", { text: x.case.what }))));
+
+  // The attack step by step, and what stops each step
+  $("#chain").append(...chain.map((s) => el("li", {}, el("h3", { text: s.stage }), el("p", { text: s.does }), el("dl", {}, el("dt", { text: "Warning sign" }), el("dd", { text: s.sign }), el("dt", { text: "What stops it" }), el("dd", { class: "stop", text: s.stop })))));
+  $("#safe").append(...safety.map((g) => el("div", { class: "who" }, el("h3", { text: g.who }), g.urgent && el("div", { class: "urgent" }, el("h4", { text: g.urgent.title }), el("ol", {}, ...g.urgent.items.map((t) => el("li", { text: t }))), el("p", { text: g.urgent.rule })), el("ul", {}, ...g.items.map((t) => el("li", { text: t }))), el("div", { class: "src" }, "Based on ", ...g.sources.map((s) => link(s.name, s.url))))));
   for (const g of gaps) $("#gaps").append(el("tr", {}, el("th", { scope: "row", text: g.model }), el("td", { text: nice(g.launched) }), el("td", { text: nice(g.reported) }), el("td", { class: "num", text: Math.round((Date.parse(g.reported) - Date.parse(g.launched)) / 864e5) + " days" })));
-  for (const x of [...aiInc].sort((p, q) => q.date.localeCompare(p.date))) $("#ailist").append(el("li", {}, el("span", { class: "when", text: nice(x.date) }), el("h3", { text: x.org }), el("p", { text: `AI used: ${x.ai.tools}.` }), el("p", { text: `What it did: ${x.ai.role}.` }), el("div", { class: "src" }, `According to ${x.ai.by}. `, ...x.sources.slice(0, 3).map((o) => link(o.name, o.url)))));
+  for (const x of [...aiInc].sort((p, q) => q.date.localeCompare(p.date))) $("#ailist").append(el("li", {}, el("span", { class: "when", text: nice(x.date) }), el("h3", { text: x.org }), el("p", { text: `AI used: ${x.ai.tools}.` }), el("p", { text: `What it did: ${x.ai.role}.` }), x.case && el("p", {}, el("a", { class: "read", href: "incident.html?id=" + encodeURIComponent(x.id), text: "How it happened" })), el("div", { class: "src" }, `According to ${x.ai.by}. `, ...x.sources.slice(0, 3).map((o) => link(o.name, o.url)))));
 
   // Chart
   let range = 12, sel = null;
   const order = { finance: 0, government: 1, infrastructure: 2 };
-  const lanes = [["AI model launches", models, "AI model launches"], ["Attacks in this register: India", all.filter(india), "incidents in India"], ["Attacks in this register: rest of Asia-Pacific", all.filter(asia), "incidents in the rest of Asia-Pacific"], ["Attacks in this register: rest of the world", all.filter((x) => !india(x) && !asia(x)), "incidents elsewhere"]];
+  const charts = [
+    { id: "#chart", place: "india", lanes: [["AI model launches", models, "AI model launches"], ["Longest task AI can finish alone, in hours", "cap"], ["Publicly known attacks in India, all industries", "india"], ["Named attacks on Indian banks and public services", all.filter(india), "incidents in India"]] },
+    { id: "#wchart", place: "", lanes: [["Attacks reported by banks and financial firms, worldwide", "banks"], ["Ransomware victims claimed by attackers", "claimed"], ["Ransomware attacks confirmed by victims", "confirmed"], ["Named attacks: rest of Asia-Pacific", all.filter(asia), "incidents in the rest of Asia-Pacific"], ["Named attacks: rest of the world", all.filter((x) => !india(x) && !asia(x)), "incidents elsewhere"]] }];
   const tip = $("#tip");
   const place = (e) => { tip.style.left = Math.min(e.clientX + 12, innerWidth - tip.offsetWidth - 8) + "px"; tip.style.top = Math.max(e.clientY - tip.offsetHeight - 12, 8) + "px"; };
   const prev = (m) => +m.slice(0, 4) - 1 + m.slice(4);
-  const pick = (m) => { sel = sel === m ? null : m; draw(); list(); if (sel) $("#incidents").scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" }); };
+  const pick = (m, p) => { sel = sel === m && $("#place").value === p ? null : m; $("#place").value = p; limit = 12; draw(); list(); if (sel) $("#incidents").scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" }); };
   // A line lane: this year against the same month a year earlier. Hollow point = month not complete.
-  function lineLane(k, title, ms) {
+  function lineLane(k, title, ms, pl) {
     const d = trend[k].months, H = innerWidth < 700 ? 104 : 140, top = 20, W = $("#chart").clientWidth, cw = W / ms.length;
     const mx = Math.max(...ms.flatMap((m) => [d[m] || 0, d[prev(m)] || 0])), y = (v) => H - 4 - (v / mx) * (H - top - 4), x = (i) => (i + 0.5) * cw;
     const NS = "http://www.w3.org/2000/svg", s = document.createElementNS(NS, "svg"); s.setAttribute("aria-hidden", "true"); s.setAttribute("width", W); s.setAttribute("height", H);
@@ -48,12 +73,15 @@
     ms.forEach((m, i) => { if (d[m] == null) return; const part = trend[k].partial.includes(m); add("circle", { cx: x(i), cy: y(d[m]), r: 4, class: part ? "p part" : "p" });
       if (m === hi || m === seen[0]) add("text", { x: Math.min(Math.max(x(i), 18), W - 18), y: y(d[m]) - 9, "text-anchor": "middle" }, fmt(d[m])); });
     const cols = el("div", { class: "cols" });
-    for (const m of ms) { const t = d[m] == null ? "no figure yet" : `${fmt(d[m])}${trend[k].partial.includes(m) ? " so far" : ""}` + (d[prev(m)] != null ? `, ${fmt(d[prev(m)])} a year earlier` : ""); const b = el("button", { type: "button", class: "col" + (sel === m ? " on" : ""), "aria-label": `${monthName(m)}: ${t}`, style: `height:${H}px` }); b.dataset.t = `${monthName(m)}: ${t}`; b.onclick = () => pick(m); cols.append(b); }
+    for (const m of ms) { const t = d[m] == null ? "no figure yet" : `${fmt(d[m])}${trend[k].partial.includes(m) ? (k === "cap" ? ", no newer figure" : " so far") : ""}` + (d[prev(m)] != null ? `, ${fmt(d[prev(m)])} a year earlier` : ""); const b = el("button", { type: "button", class: "col" + (sel === m ? " on" : ""), "aria-label": `${monthName(m)}: ${t}`, style: `height:${H}px` }); b.dataset.t = `${monthName(m)}: ${t}`; b.onclick = () => pick(m, pl); cols.append(b); }
     return el("div", { class: "lane" }, el("h3", { text: title }), el("div", { class: "plot" }, cols, s));
   }
   function draw() {
-    const ms = range ? months.slice(-range) : months, c = $("#chart"); c.replaceChildren(); c.style.setProperty("--n", ms.length);
-    for (const [name, rows, noun] of lanes) {
+    const ms = range ? months.slice(-range) : months;
+    for (const ch of charts) {
+    const c = $(ch.id); c.replaceChildren(); c.style.setProperty("--n", ms.length);
+    for (const [name, rows, noun] of ch.lanes) {
+      if (typeof rows === "string") { c.append(lineLane(rows, name, ms, ch.place)); continue; }
       const cols = el("div", { class: "cols" });
       for (const m of ms) {
         const xs = rows.filter((x) => mo(x) === m).sort((a, b) => (!!a.auto && !!a.sector) - (!!b.auto && !!b.sector) || order[a.sector] - order[b.sector]);
@@ -61,19 +89,22 @@
         if (xs.length) b.append(el("span", { class: "n", text: xs.length }));
         const st = el("span", { class: "stack" });
         for (const x of xs) { const q = el("span", { class: "b " + (x.sector ? (x.auto ? "auto" : x.sector) : "model") + (x.ai ? " ai" : "") }); q.dataset.t = (x.org || x.name) + ", " + nice(x.date); st.append(q); }
-        b.append(st); b.onclick = () => pick(m);
+        b.append(st); b.onclick = () => pick(m, ch.place);
         cols.append(b);
       }
       c.append(el("div", { class: "lane" }, el("h3", { text: name }), cols));
-      if (rows === models) c.append(lineLane("banks", "Attacks reported by banks and financial firms, worldwide", ms), lineLane("claimed", "Ransomware victims claimed by attackers", ms), lineLane("confirmed", "Ransomware attacks confirmed by victims", ms));
     }
     const ax = el("div", { class: "cols months", "aria-hidden": "true" });
     ms.forEach((m, i) => { const s = el("span", { text: MON[+m.slice(5) - 1] }); if (!i || m.endsWith("-01")) s.append(el("b", { text: m.slice(0, 4) })); ax.append(s); });
     c.append(ax);
-    $("#table").replaceChildren(...ms.map((m) => el("tr", {}, el("th", { scope: "row", text: monthName(m) }), ...[models.filter((x) => mo(x) === m).length, ...["banks", "claimed", "confirmed"].map((k) => (trend[k].months[m] == null ? "" : fmt(trend[k].months[m]))), ...lanes.slice(1).map(([, r]) => r.filter((x) => mo(x) === m).length)].map((v) => el("td", { class: "num", text: v })))));
+    }
+    const f = (k, m) => (trend[k].months[m] == null ? "" : fmt(trend[k].months[m])), n = (g, m) => all.filter((x) => g(x) && mo(x) === m).length;
+    $("#table").replaceChildren(...ms.map((m) => el("tr", {}, el("th", { scope: "row", text: monthName(m) }), ...[models.filter((x) => mo(x) === m).length, f("cap", m), f("india", m), n(india, m), f("banks", m), f("claimed", m), f("confirmed", m), n(asia, m), n((x) => !india(x) && !asia(x), m)].map((v) => el("td", { class: "num", text: v })))));
   }
-  $("#chart").addEventListener("pointermove", (e) => { const t = e.pointerType === "mouse" && e.target.dataset.t; tip.hidden = !t; if (t) { tip.textContent = t; place(e); } });
-  $("#chart").addEventListener("pointerleave", () => (tip.hidden = true));
+  for (const ch of charts) {
+    $(ch.id).addEventListener("pointermove", (e) => { const t = e.pointerType === "mouse" && e.target.dataset.t; tip.hidden = !t; if (t) { tip.textContent = t; place(e); } });
+    $(ch.id).addEventListener("pointerleave", () => (tip.hidden = true));
+  }
   if (months.length > 12) { const r = $("#range"); r.hidden = false; r.onclick = () => { range = range ? 0 : 12; r.textContent = range ? "Show all months" : "Show last 12 months"; draw(); }; }
   $("#autokey").hidden = !auto.length;
 
@@ -96,13 +127,13 @@
 
   // Types and methods
   const bars = (id, key, names) => {
-    const n = (k, f) => all.filter((x) => (x[key] || "unknown") === k && f(x)).length, ks = Object.keys(names).sort((p, q) => /disclosed/.test(names[p]) - /disclosed/.test(names[q]) || n(q, () => 1) - n(p, () => 1)), mx = Math.max(...ks.map((k) => n(k, () => 1)));
-    $(id).replaceChildren(...ks.map((k) => { const v = n(k, () => 1), b = el("button", { type: "button", class: "link", text: names[k], "aria-label": `${names[k]}: show ${v} incidents` });
-      b.onclick = () => { reset(); $("#" + key).value = k; draw(); list(); $("#incidents").scrollIntoView(); };
-      return el("tr", { class: /disclosed/.test(names[k]) ? "none" : null }, el("th", { scope: "row" }, b, el("span", { class: "bar", style: `width:${(v / mx) * 100}%` })), el("td", { class: "num", text: v }), el("td", { class: "num", text: n(k, india) }), el("td", { class: "num", text: n(k, asia) })); }));
+    const n = (k, f) => all.filter((x) => (x[key] || "unknown") === k && f(x)).length, ks = Object.keys(names).sort((p, q) => /disclosed/.test(names[p]) - /disclosed/.test(names[q]) || n(q, india) - n(p, india) || n(q, () => 1) - n(p, () => 1)), mx = Math.max(...ks.map((k) => n(k, india)));
+    $(id).replaceChildren(...ks.map((k) => { const v = n(k, india), b = el("button", { type: "button", class: "link", text: names[k], "aria-label": `${names[k]}: show ${v} incidents in India` });
+      b.onclick = () => { reset(); $("#" + key).value = k; $("#place").value = "india"; draw(); list(); $("#incidents").scrollIntoView(); };
+      return el("tr", { class: /disclosed/.test(names[k]) ? "none" : null }, el("th", { scope: "row" }, b, el("span", { class: "bar", style: `width:${(v / mx) * 100}%` })), el("td", { class: "num", text: v }), el("td", { class: "num", text: n(k, asia) }), el("td", { class: "num", text: n(k, () => 1) })); }));
   };
   const byOrg = Object.fromEntries(inc.map((x) => [x.org, x]));
-  $("#patterns").append(...patterns.map((p, i) => el("details", { open: i === 0 }, el("summary", { text: p.title }), el("ol", {}, ...p.steps.map((t) => el("li", { text: t }))), el("p", {}, el("strong", { text: "Why it worked: " }), p.weak),
+  $("#patterns").append(...patterns.map((p, i) => el("details", { open: i === 0 }, el("summary", { text: p.title }), el("ol", {}, ...p.steps.map((t) => el("li", { text: t }))), el("p", {}, el("strong", { text: "Why it worked: " }), p.weak), p.defence && el("p", {}, el("strong", { text: "What stops it: " }), p.defence),
     el("p", {}, el("strong", { text: "Seen in: " }), p.cases.map((c) => c + (byOrg[c] ? ` (${nice(byOrg[c].date)})` : "")).join(", ") + "."), p.sources && el("p", { class: "src" }, ...p.sources.map((s) => link(s.name, s.url))))));
 
   // List
@@ -136,5 +167,6 @@
   let nl = 10;
   const wire = () => { $("#news").replaceChildren(...news.slice(0, nl).map((n) => el("li", {}, link(n.title, n.url), el("div", { class: "when", text: n.publisher + ", " + nice(n.date) })))); $("#morenews").hidden = news.length <= nl; };
   $("#morenews").onclick = () => { nl += 20; wire(); };
+  $("#place").value = "india";
   draw(); bars("#types", "type", TYPES); bars("#entries", "entry", ENTRY); list(); wire();
 })();

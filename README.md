@@ -34,13 +34,14 @@ Stories about one organisation within 30 days count as one incident. The scanner
 - `data/trend.json`: the claimed and confirmed ransomware counts, and the bank attack count, from the sites named in it
 - `data/apac.json`: attacks by country and month, from FM CyberSecurity (CC BY 4.0, keep the credit on the page)
 - `data/gaps.json`: models that investigators named in an attack, with launch and report dates
-- `data/patterns.json`: the step-by-step methods
+- `data/patterns.json`, `data/chain.json` and `data/safety.json`: methods and safety advice
+- `trend.json` also holds `india` (attacks in India) and `cap` (longest task AI can do, from METR)
 
 The findings under the timeline compare 2026 with 2025. Rewrite that part of `app.js` when you want them to cover 2027.
 
 ## Add a detailed explanation
 
-Add a `case` block to an incident. Bank of Maharashtra is a finished example. Fields: `asOf`, `what`, `how`, `impact`, `timeline`, `unknown`. The "How it happened" link then appears by itself.
+Add a `case` block to an incident. Bank of Maharashtra is a finished example. Fields: `asOf`, `what`, `how`, `impact`, `timeline`, `unknown`, `defence`. Add `crore` to an incident to show it in the India money table. The "How it happened" link then appears by itself.
 
 ## Try it on a computer
 

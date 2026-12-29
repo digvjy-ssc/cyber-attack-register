@@ -1,0 +1,38 @@
+[
+ {
+  "stage": "Look for a way in",
+  "does": "Scan the bank, its test systems and its suppliers for something left open. AI tools now do this around the clock.",
+  "sign": "Fast, methodical probing, often at night, at weekends or on holidays.",
+  "stop": "Shut old test systems. Fix internet-facing software quickly. Keep watch 24 hours a day."
+ },
+ {
+  "stage": "Move to the live system",
+  "does": "Use passwords or keys shared between test and live systems, or a supplier's trusted connection.",
+  "sign": "A test system or supplier account suddenly reaching live data.",
+  "stop": "Share no keys between test and live. Use keys that expire quickly. Give suppliers the least access they need."
+ },
+ {
+  "stage": "Take control of approvals",
+  "does": "Create users, change who can approve payments, or send requests from an altered copy of the app.",
+  "sign": "New users, new permissions or changed payee details that nobody asked for.",
+  "stop": "Confirm such changes outside the system. Check every request on the bank's own servers."
+ },
+ {
+  "stage": "Test with a tiny payment",
+  "does": "Send ₹1 to see whether the route works.",
+  "sign": "A very small transfer to a new account, then large ones.",
+  "stop": "Hold that pattern automatically. Add a waiting period for new payees."
+ },
+ {
+  "stage": "Drain the money fast",
+  "does": "Send hundreds of transfers. Jio Payments Bank lost ₹3.63 crore in 17 minutes.",
+  "sign": "Many first-time transfers within minutes.",
+  "stop": "Limit speed and amount, and stop payments automatically. Match every payout to an approved record."
+ },
+ {
+  "stage": "Cash out",
+  "does": "Pass the money through borrowed “mule” accounts, then cash or cryptocurrency.",
+  "sign": "New or quiet accounts receiving large sums and emptying at once.",
+  "stop": "Report to 1930 at once so accounts can be frozen. Banks can screen for mule accounts with tools such as MuleHunter.ai."
+ }
+]

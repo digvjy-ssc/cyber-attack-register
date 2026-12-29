@@ -59,7 +59,7 @@ KNOWN = ["HDFC Bank", "CreditAccess Grameen", "ICICI Bank", "Canara Bank", "Unio
          "Karnataka Bank", "Karur Vysya Bank", "City Union Bank", "Reserve Bank of India", "NPCI", "LIC", "AIIMS", "UIDAI", "IRCTC", "Indian Railways"]
 CAP = r"(?:[A-Z][\w&'.-]*)"
 ORG = re.compile(rf"\b(?:(?:Bank|Ministry|Department|City|University|State Bank|Port) of (?:the )?{CAP}(?: {CAP})?"
-                 rf"|(?:{CAP} ){{1,3}}(?:Bank|Bancorp|Securities|Insurance|Finance|Ministry|Department|Council|Railways?|Metro|Airport|Hospital|Telecom|Airlines|Exchange|Authority|County))\b")
+                 rf"|(?:{CAP} ){{1,3}}(?:Bank|Bancorp|Securities|Insurance|Finance|Ministry|Department|Council|Railways?|Metro|Airport|Hospital|Telecom|Airlines|Exchange|Authority|County)(?! of\b))\b")
 # Words that Title Case headlines glue onto the front of a name.
 LEAD = set("""a an the after amid as at by on in of for from hackers hacker hackers' attackers cyberattack cyberattacks cyber attack attacks attacked hit hits
 hitting ransomware data breach breaches breached hacked hacks targets target targeting disrupts disrupted major massive latest new india indian india's indian's us uk

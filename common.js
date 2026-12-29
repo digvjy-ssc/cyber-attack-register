@@ -1,6 +1,6 @@
 "use strict";
 const SECTORS = { finance: "Banking and finance", government: "Government", infrastructure: "Power, water, transport, telecom, health" };
-const STATUS = { confirmed: "", attempted: "Attempt reported", claimed: "Claim, not verified", unreviewed: "Found automatically, not reviewed" };
+const STATUS = { confirmed: "", attempted: "Attempt reported", claimed: "Claim, not verified" };
 const TYPES = { theft: "Money theft", data: "Data theft or leak", disrupt: "Service disruption", ransom: "Ransomware", spy: "Espionage", control: "Equipment tampering", undisclosed: "Not disclosed" };
 const ENTRY = { process: "Abusing payment systems", supplier: "Through a supplier", creds: "Stolen logins", social: "Tricking staff", flaw: "Software flaw or exposed system", flood: "Flooding with traffic", unknown: "Not disclosed" };
 const MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
@@ -27,7 +27,6 @@ const plural = (n, one) => `${n} ${one}${n === 1 ? "" : "s"}`;
 const SECONDARY = new Set(["hellobanker.in", "secondtalent.com", "matt.security", "en.wikipedia.org", "scambaba.com", "therealanalytics.substack.com", "securityxp.com", "otecosystem.com", "cypherlab.in", "lapaasvoice.com", "thetechbag.com", "bharatsamachar.com", "accuknox.com", "meetcyber.net"]);
 const sites = (x) => new Set(x.sources.map((s) => new URL(s.url).hostname.replace(/^www\./, "")));
 function strength(x) {
-  if (x.auto) return "";
   const d = [...sites(x)];
   if (d.every((h) => SECONDARY.has(h))) return "Weak sourcing: trackers or blogs only";
   return d.length === 1 ? "One source" : "";

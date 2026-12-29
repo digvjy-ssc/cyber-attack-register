@@ -2,6 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Are cyber attacks on India rising as AI advances?</title>
 <meta name="description" content="How attacks on Indian banks and public services compare with the pace of AI, how they were done, and how to stay safe. Every entry links to its source.">
@@ -32,7 +34,7 @@
 <ul class="key">
 <li><i class="ring"></i>Month not complete, or no newer figure</li>
 <li><i class="b finance"></i>Banking and finance</li><li><i class="b government"></i>Government</li><li><i class="b infrastructure"></i>Power, water, transport, telecom, health</li>
-<li><i class="b finance ai"></i>AI use reported</li><li id="autokey" hidden><i class="b auto"></i>Found automatically, not reviewed</li>
+<li><i class="b finance ai"></i>AI use reported</li>
 </ul>
 <div class="chart" id="chart"></div>
 <p><button class="t" id="range" type="button" hidden>Show all months</button></p>
@@ -55,8 +57,8 @@
 <h2 id="d">What actually happened</h2>
 <p class="note">Each case explains how it was done, the damage, what is still unknown and what could have stopped it.</p>
 <ul class="cases" id="cases"></ul>
-<h3 class="gap">Money taken in India</h3>
-<p class="note">Reported thefts since October 2026. Some of the lenders' cases may overlap, so don't add them up.</p>
+<h3 class="gap">Money reported stolen in India</h3>
+<p class="note">Reported thefts since October 2026. Some of the lenders' cases may overlap, so don't add them up. Central Bank of India reported the transfers to police but told stock exchanges it was a technical glitch.</p>
 <table class="bars money"><tbody id="money"></tbody></table>
 </section>
 <section id="methods" aria-labelledby="m">
@@ -76,7 +78,7 @@
 <p class="note">Bars show India. Tap a type to see those incidents.</p>
 <table class="bars"><thead><tr><th>Type</th><th class="num">India</th><th class="num">Asia-Pacific</th><th class="num">All</th></tr></thead><tbody id="types"></tbody></table>
 <h3 class="gap">How attackers got in</h3>
-<p class="note">Most organisations never say, which makes it harder for others to protect themselves.</p>
+<p class="note">In most cases, no method has been made public.</p>
 <table class="bars"><thead><tr><th>Way in</th><th class="num">India</th><th class="num">Asia-Pacific</th><th class="num">All</th></tr></thead><tbody id="entries"></tbody></table>
 <h3 class="gap">India's official count</h3>
 <p class="note">CERT-In, the national response team, counts every incident it handles, including automated scans and probes. That is why its totals run into lakhs while the list above holds only named cases.</p>
@@ -118,7 +120,7 @@
 <label>Sector<select id="sector"><option value="">All sectors</option></select></label>
 <label>Type<select id="type"><option value="">All types</option></select></label>
 <label>Way in<select id="entry"><option value="">Any</option></select></label>
-<label>Status<select id="status"><option value="">Any status</option><option value="confirmed">Reported incident</option><option value="attempted">Attempt</option><option value="claimed">Unverified claim</option><option value="ai">AI use reported</option><option value="unreviewed">Not reviewed</option></select></label>
+<label>Status<select id="status"><option value="">Any status</option><option value="confirmed">Reported incident</option><option value="attempted">Attempt</option><option value="claimed">Unverified claim</option><option value="ai">AI use reported</option></select></label>
 <label>Search<input id="q" type="search" placeholder="Bank, agency or country"></label>
 </div>
 <div class="state"><strong id="count" role="status"></strong><button class="t" id="clear" type="button" hidden>Clear filters</button></div>

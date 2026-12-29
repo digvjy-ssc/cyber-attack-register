@@ -1,10 +1,10 @@
 "use strict";
 (async () => {
-  let inc, auto, models, news, meta, trend, patterns, gaps, apac, chain, safety;
-  try { [inc, auto, models, news, meta, trend, patterns, gaps, apac, chain, safety] = await Promise.all(["incidents", "auto", "models", "news", "meta", "trend", "patterns", "gaps", "apac", "chain", "safety"].map(get)); }
+  let inc, models, news, meta, trend, patterns, gaps, apac, chain, safety;
+  try { [inc, models, news, meta, trend, patterns, gaps, apac, chain, safety] = await Promise.all(["incidents", "models", "news", "meta", "trend", "patterns", "gaps", "apac", "chain", "safety"].map(get)); }
   catch { $("#head").textContent = "The incident data did not load"; $("#lede").textContent = "Reload the page. If you opened this file from your computer, view it through a web server instead."; return; }
 
-  const all = [...inc, ...auto].sort((a, b) => (b.date + "-00").slice(0, 10).localeCompare((a.date + "-00").slice(0, 10)));
+  const all = [...inc].sort((a, b) => (b.date + "-00").slice(0, 10).localeCompare((a.date + "-00").slice(0, 10)));
   const mo = (x) => x.date.slice(0, 7), india = (x) => x.region === "india", asia = (x) => x.region === "apac";
   const next = (m) => { let [y, n] = m.split("-").map(Number); if (++n > 12) { n = 1; y++; } return y + "-" + String(n).padStart(2, "0"); };
   const months = []; const last = [...all, ...models].map(mo).sort().pop();
@@ -40,7 +40,7 @@
     find("India's official count does not show a rise yet.", "CERT-In handled 10.75 lakh incidents in January to June 2026, against 29.44 lakh in all of 2025. It has not published figures for the months when the jump happened."));
   for (const t of Object.keys(target)) $("#corr").append(el("tr", {}, el("th", { scope: "row", text: t }), ...["launches", "cap", "time"].map((p) => el("td", { class: "num" + (p === "cap" ? " strong" : ""), text: score(p, t).toFixed(2) }))));
   $("#wfindings").append(
-    find("Banks everywhere saw the same jump.", `Reports worldwide went from about ${early} a month until September to ${V("banks", 12)} in December, by ${asOf}.`),
+    find("Banks worldwide show the same jump.", `Reports worldwide went from about ${early} a month until September to ${V("banks", 12)} in December, by ${asOf}.`),
     find("Ransomware tells two stories.", `Victims claimed by attackers were ${sign(pct("claimed", 7, 11))} on 2025 in July to November. Attacks confirmed by victims were ${sign(pct("confirmed", 1, 11))} over January to November, though confirmation often comes months later.`));
 
   // India: money taken, and the cases worth reading
@@ -87,11 +87,11 @@
       if (typeof rows === "string") { c.append(lineLane(rows, name, ms, ch.place)); continue; }
       const cols = el("div", { class: "cols" });
       for (const m of ms) {
-        const xs = rows.filter((x) => mo(x) === m).sort((a, b) => (!!a.auto && !!a.sector) - (!!b.auto && !!b.sector) || order[a.sector] - order[b.sector]);
+        const xs = rows.filter((x) => mo(x) === m).sort((a, b) => order[a.sector] - order[b.sector]);
         const b = el("button", { tabindex: rows === models ? "-1" : null, class: "col" + (sel === m ? " on" : ""), type: "button", "aria-pressed": String(sel === m), "aria-label": `${monthName(m)}: ${xs.length} ${xs.length === 1 ? noun.replace("incidents", "incident").replace("launches", "launch") : noun}` });
         if (xs.length) b.append(el("span", { class: "n", text: xs.length }));
         const st = el("span", { class: "stack" });
-        for (const x of xs) { const q = el("span", { class: "b " + (x.sector ? (x.auto ? "auto" : x.sector) : "model") + (x.ai ? " ai" : "") }); q.dataset.t = (x.org || x.name) + ", " + nice(x.date); st.append(q); }
+        for (const x of xs) { const q = el("span", { class: "b " + (x.sector ? x.sector : "model") + (x.ai ? " ai" : "") }); q.dataset.t = (x.org || x.name) + ", " + nice(x.date); st.append(q); }
         b.append(st); b.onclick = () => pick(m, ch.place);
         cols.append(b);
       }
@@ -109,7 +109,6 @@
     $(ch.id).addEventListener("pointerleave", () => (tip.hidden = true));
   }
   if (months.length > 12) { const r = $("#range"); r.hidden = false; r.onclick = () => { range = range ? 0 : 12; r.textContent = range ? "Show all months" : "Show last 12 months"; draw(); }; }
-  $("#autokey").hidden = !auto.length;
 
   let rw = innerWidth; addEventListener("resize", () => { if (innerWidth !== rw) { rw = innerWidth; draw(); } });
 
@@ -133,15 +132,15 @@
     const n = (k, f) => all.filter((x) => (x[key] || "unknown") === k && f(x)).length, ks = Object.keys(names).sort((p, q) => /disclosed/.test(names[p]) - /disclosed/.test(names[q]) || n(q, india) - n(p, india) || n(q, () => 1) - n(p, () => 1)), mx = Math.max(...ks.map((k) => n(k, india)));
     $(id).replaceChildren(...ks.map((k) => { const v = n(k, india), b = el("button", { type: "button", class: "link", text: names[k], "aria-label": `${names[k]}: show ${plural(v, "incident")} in India` });
       b.onclick = () => { reset(); $("#" + key).value = k; $("#place").value = "india"; draw(); list(); $("#incidents").scrollIntoView(); };
-      return el("tr", { class: /disclosed/.test(names[k]) ? "none" : null }, el("th", { scope: "row" }, b, el("span", { class: "bar", style: `width:${(v / mx) * 100}%` })), el("td", { class: "num", text: v }), el("td", { class: "num", text: n(k, asia) }), el("td", { class: "num", text: n(k, () => 1) })); }));
+      return el("tr", { class: /disclosed/.test(names[k]) ? "none" : null }, el("th", { scope: "row" }, b, v > 0 && el("span", { class: "bar", style: `width:${(v / mx) * 100}%` })), el("td", { class: "num", text: v }), el("td", { class: "num", text: n(k, asia) }), el("td", { class: "num", text: n(k, () => 1) })); }));
   };
   const byOrg = Object.fromEntries(inc.map((x) => [x.org, x]));
   $("#patterns").append(...patterns.map((p) => el("details", {}, el("summary", { text: p.title }), el("ol", {}, ...p.steps.map((t) => el("li", { text: t }))), el("p", {}, el("strong", { text: "Why it worked: " }), p.weak), p.defence && el("p", {}, el("strong", { text: "What stops it: " }), p.defence),
     el("p", {}, el("strong", { text: "Seen in: " }), p.cases.map((c) => c + (byOrg[c] ? ` (${nice(byOrg[c].date)})` : "")).join(", ") + "."), p.sources && el("p", { class: "src" }, ...p.sources.map((s) => link(s.name, s.url))))));
 
   // List
-  const weak = inc.filter((x) => /^Weak/.test(strength(x))).length, single = inc.filter((x) => strength(x) === "One source").length;
-  $("#sourcing").textContent = `Of ${inc.length} filed incidents, ${weak} rest only on trackers or blogs and ${single} more on a single news or official source. Each is labelled.`;
+  const single = inc.filter((x) => strength(x) === "One source").length;
+  $("#sourcing").textContent = `Of ${inc.length} incidents, ${single} rest on a single source and are labelled. Reports found only on blogs or tracker sites are left out.`;
   let limit = 8;
   for (const [id, o] of [["sector", SECTORS], ["type", TYPES], ["entry", ENTRY]]) for (const [k, v] of Object.entries(o)) $("#" + id).append(el("option", { value: k, text: v }));
   const F = ["place", "sector", "type", "entry", "status", "q"];

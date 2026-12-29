@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""Daily scan. Reads public news feeds, files headlines, and flags possible new incidents.
+"""Daily scan. Reads public news feeds and files headlines.
+
+It never publishes an organisation as attacked. To list possible new incidents for review, run:
+    python scripts/update.py --flags
 
 Standard library only. Reviewed incidents (data/incidents.json) are never changed here.
 """
@@ -160,6 +163,15 @@ def scan(items, incidents, auto, rejected, news, today):
     auto = sorted([a for a in auto if a["id"] not in rejected and not filed(a)], key=lambda a: a["date"], reverse=True)
     return news, auto, len(fresh)
 
+def publishable(news, known):
+    """Leave out headlines that call something an attack after the organisation has denied it."""
+    out = []
+    for n in news:
+        org = next((k for k in sorted(known, key=len, reverse=True) if has(k, n["title"])), None)
+        denied = org and any(DENIAL.search(m["title"]) and has(org, m["title"]) and days(m["date"], n["date"]) <= 7 for m in news)
+        if not denied or DENIAL.search(n["title"]): out.append(n)
+    return out
+
 LABS = {"openai": "OpenAI", "anthropic": "Anthropic", "google": "Google", "meta-llama": "Meta", "meta": "Meta", "deepseek": "DeepSeek",
         "mistralai": "Mistral", "x-ai": "xAI", "qwen": "Alibaba"}
 def norm(s): return re.sub(r"[^a-z0-9]", "", s.lower())
@@ -185,11 +197,19 @@ def main():
         try: items += parse(fetch(url)); ok += 1
         except Exception as e: print(f"feed failed: {url[:90]}: {e}", file=sys.stderr)
     if not ok: sys.exit("Every feed failed. Nothing was changed.")
-    news, auto, n = scan(items, load("incidents.json"), load("auto.json"), set(load("rejected.json")), load("news.json"), now.date().isoformat())
-    save("news.json", news); save("auto.json", auto)
+    incidents = load("incidents.json")
+    news, _, n = scan(items, incidents, [], set(), load("news.json"), now.date().isoformat())
+    reported = {a for i in incidents for a in i.get("aliases", [i["org"]])}
+    save("news.json", publishable(news, set(KNOWN) - reported))
     try: save("models.json", add_models(json.loads(fetch("https://openrouter.ai/api/v1/models")), load("models.json")))
     except Exception as e: print(f"model list failed: {e}", file=sys.stderr)
     save("meta.json", {"lastScan": now.isoformat(timespec="minutes"), "feedsOk": ok, "feedsTotal": len(FEEDS)})
-    print(f"{ok}/{len(FEEDS)} feeds, {n} new headlines, {len(auto)} unreviewed incidents")
+    print(f"{ok}/{len(FEEDS)} feeds, {n} new headlines")
 
-if __name__ == "__main__": main()
+def flags():
+    news = load("news.json")
+    _, found, _ = scan([], load("incidents.json"), [], set(load("rejected.json")), news, max(n["date"] for n in news))
+    for a in found: print(a["id"], a["org"], "|", a["summary"], "|", ", ".join(s["name"] for s in a["sources"]))
+    print(len(found), "to review")
+
+if __name__ == "__main__": flags() if "--flags" in sys.argv else main()

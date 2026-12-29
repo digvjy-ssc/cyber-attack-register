@@ -32,6 +32,9 @@ class T(unittest.TestCase):
     def test_bank_of_names(self):
         for h in ("Bank of Cyprus suspends web banking after suspected cyberattack", "Bank of Cyprus Suspends Web Banking Over Suspected Cyberattack", "Cyberattack Hits Bank of Valletta"):
             self.assertIn(u.org_of(h, []), ("Bank of Cyprus", "Bank of Valletta"), h)
+    def test_denied_headline_is_not_published(self):
+        ns = [n("HDFC Bank Cyber Incident: What Happened", "A"), n("HDFC Bank says no cyber attack after disruption", "B"), n("Yes Bank hacked", "C")]
+        self.assertEqual([x["publisher"] for x in u.publishable(ns, u.KNOWN)], ["B", "C"])
     def test_rejected_stays_out(self):
         s = [n("HDFC Bank hit by cyberattack", "A"), n("HDFC Bank hacked", "B")]
         iid = run(s)[1][0]["id"]; self.assertEqual(run(s, rej=[iid])[1], [])

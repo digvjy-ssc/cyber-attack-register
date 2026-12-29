@@ -10,7 +10,7 @@
   "weak": "The system trusted its own records, so altered approvals passed every check.",
   "cases": [
    "Bank of Maharashtra",
-   "Two Mumbai lenders (NBFCs)"
+   "Seven Indian lenders (NBFCs)"
   ],
   "sources": [
    {
@@ -31,8 +31,7 @@
   "cases": [
    "Jio Payments Bank",
    "Crédit Mutuel Arkéa",
-   "AU Small Finance Bank",
-   "AMP Bank"
+   "AU Small Finance Bank"
   ],
   "defence": "Treat supplier access like your own front door: limited, logged and quick to shut."
  },
@@ -47,8 +46,7 @@
   "weak": "One person's laptop led to systems that could move money.",
   "cases": [
    "Binance",
-   "US hedge funds including Point72 and Citadel",
-   "Queensland Department of Justice"
+   "US hedge funds including Point72 and Citadel"
   ],
   "defence": "Verify callers through a known number. Never run interview or outside code on a work computer."
  },

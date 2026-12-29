@@ -6,40 +6,23 @@
   "country": "India",
   "sector": "finance",
   "status": "confirmed",
-  "summary": "The bank informed both stock exchanges of a security incident.",
+  "summary": "The bank told both stock exchanges it had detected a security incident. It said digital banking and payments continued without interruption.",
   "aliases": [
    "Bandhan Bank"
   ],
   "sources": [
    {
-    "name": "Newstrack",
-    "url": "https://english.newstrack.com/tech-automobile/cyber-attacks-hit-9-indian-banks-in-december-bandhan-bank-incident-raises-fresh-concerns-658647"
+    "name": "CNBC TV18 via TradingView",
+    "url": "https://tradingview.com/news/cnbctv:21617d34d094b:0"
+   },
+   {
+    "name": "Upstox",
+    "url": "https://upstox.com/news/market-news/stocks/credit-access-grameen-bandhan-bank-info-edge-report-cybersecurity-incidents-here-is-what-happened/article-205730/"
    }
   ],
   "region": "india",
   "type": "undisclosed",
   "entry": "unknown"
- },
- {
-  "id": "2026-12-28-kyobo-securities",
-  "date": "2026-12-28",
-  "org": "Kyobo Securities",
-  "country": "South Korea",
-  "sector": "finance",
-  "status": "confirmed",
-  "summary": "A lookup page that needed no login exposed data on 857 customers and 135 staff.",
-  "aliases": [
-   "Kyobo Securities"
-  ],
-  "sources": [
-   {
-    "name": "Matt Security bank incident list",
-    "url": "https://www.matt.security/bank-hacks"
-   }
-  ],
-  "region": "apac",
-  "type": "data",
-  "entry": "flaw"
  },
  {
   "id": "2026-12-28-creditaccess-grameen",
@@ -135,12 +118,8 @@
   ],
   "sources": [
    {
-    "name": "Matt Security bank incident list",
-    "url": "https://www.matt.security/bank-hacks"
-   },
-   {
-    "name": "Second Talent bank attack tracker",
-    "url": "https://www.secondtalent.com/tools/bank-cyber-attack-tracker/"
+    "name": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeHRMQ2ozenh5WG91X19OYk8wdmlGWUgyckpiWUhtU2JTMkhDOTBnOUJUOF9pM1U4cXN2UEVqcjI3YlBhSTNFUUVYTnZadnZHX25zYVpuTVdCZFcyWjlNT1VxV2FDT3FncUZBVjNFd3BYRTIzSVpzWXFidC1WWUtuSHdTLTkwWThpQlhzS1BXcjRGS09wZ1huM3F5dFlVZnJvaWk2NGNHMTFMdjVFWDl6R2plaFR5bWoyeGZqRzc2MA?oc=5"
    }
   ],
   "region": "apac",
@@ -380,8 +359,16 @@
   ],
   "sources": [
    {
-    "name": "Second Talent bank attack tracker",
-    "url": "https://www.secondtalent.com/tools/bank-cyber-attack-tracker/"
+    "name": "The Star",
+    "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/27/national-bank-of-cambodia-caps-cross-bank-qr-transfers-at-us500-per-transaction"
+   },
+   {
+    "name": "The Nation",
+    "url": "https://www.nationthailand.com/business/banking-finance/40075049"
+   },
+   {
+    "name": "Khaosod English",
+    "url": "https://khaosodenglish.com/tech/2026/12/25/cyberattacks-hit-cambodian-banks-as-nbc-caps-transfers-at-500"
    }
   ],
   "region": "apac",
@@ -401,8 +388,12 @@
   ],
   "sources": [
    {
-    "name": "Matt Security bank incident list",
-    "url": "https://www.matt.security/bank-hacks"
+    "name": "The Korea Times",
+    "url": "https://koreatimes.co.kr/business/20261224/personal-info-of-nearly-60000-loan-brokers-leaked"
+   },
+   {
+    "name": "Herald Business",
+    "url": "https://mbiz.heraldcorp.com/article/10979595"
    }
   ],
   "region": "apac",
@@ -492,19 +483,19 @@
   "country": "India",
   "sector": "finance",
   "status": "attempted",
-  "summary": "The bank reported an attempted attack and said early checks found no loss or disruption.",
+  "summary": "The bank reported an attempted attack and said early checks found no financial loss. Online services were halted for a time.",
   "aliases": [
    "Punjab & Sind Bank",
    "Punjab and Sind Bank"
   ],
   "sources": [
    {
-    "name": "Sunday Guardian",
-    "url": "https://sundayguardianlive.com/india/bank-cyberattack-alert-bank-of-india-suspends-digital-services-csb-bank-reports-unauthorised-transactions-9254-crore-fraud-and-suspicious-logins-what-is-happening-inside-indias-banking-system-340722/"
+    "name": "Outlook Money",
+    "url": "https://www.outlookmoney.com/news/punjab-sind-bank-detects-attempted-cyber-security-incident-discloses-details-to-stock-exchanges"
    },
    {
-    "name": "Outlook Money",
-    "url": "https://www.outlookmoney.com/banking/cyberattacks-hit-sbi-bank-of-india-and-six-other-banks-is-your-bank-among-them"
+    "name": "Sunday Guardian",
+    "url": "https://sundayguardianlive.com/india/bank-cyberattack-alert-bank-of-india-suspends-digital-services-csb-bank-reports-unauthorised-transactions-9254-crore-fraud-and-suspicious-logins-what-is-happening-inside-indias-banking-system-340722/"
    }
   ],
   "region": "india",
@@ -512,29 +503,8 @@
   "entry": "unknown"
  },
  {
-  "id": "2026-12-21-cathay-united-bank",
-  "date": "2026-12-21",
-  "org": "Cathay United Bank",
-  "country": "Taiwan",
-  "sector": "finance",
-  "status": "attempted",
-  "summary": "The bank saw unusual attempts to reach its online banking and AI assistant, and says all of them failed.",
-  "aliases": [
-   "Cathay United Bank"
-  ],
-  "sources": [
-   {
-    "name": "Second Talent bank attack tracker",
-    "url": "https://www.secondtalent.com/tools/bank-cyber-attack-tracker/"
-   }
-  ],
-  "region": "apac",
-  "type": "undisclosed",
-  "entry": "unknown"
- },
- {
-  "id": "2026-12-21-caixa-geral-de-dep-sitos",
-  "date": "2026-12-21",
+  "id": "2026-12-20-caixa-geral-de-dep-sitos",
+  "date": "2026-12-20",
   "org": "Caixa Geral de Depósitos",
   "country": "Portugal",
   "sector": "finance",
@@ -545,33 +515,12 @@
   ],
   "sources": [
    {
-    "name": "Hello Banker running list",
-    "url": "https://hellobanker.in/list-of-cyber-attacks-on-banks-in-26-27/"
-   }
-  ],
-  "region": "world",
-  "type": "undisclosed",
-  "entry": "unknown"
- },
- {
-  "id": "2026-12-21-bank-of-india-uganda",
-  "date": "2026-12-21",
-  "org": "Bank of India, Uganda",
-  "country": "Uganda",
-  "sector": "finance",
-  "status": "attempted",
-  "summary": "Mobile banking was suspended after attempts at unauthorised access.",
-  "aliases": [
-   "Bank of India Uganda"
-  ],
-  "sources": [
-   {
-    "name": "Hello Banker running list",
-    "url": "https://hellobanker.in/list-of-cyber-attacks-on-banks-in-26-27/"
+    "name": "Gulf News",
+    "url": "https://gulfnews.com/amp/story/business%2Fbanking%2Fportugals-largest-bank-hit-by-cyberattack-disrupting-digital-banking-for-26-million-customers-1.500794616"
    },
    {
-    "name": "SecurityXP",
-    "url": "https://securityxp.com/articles/bank-cyber-attacks-india-digital-banking-2027/"
+    "name": "The Paypers",
+    "url": "https://thepaypers.com/fraud-and-fincrime/news/caixa-geral-de-depositos-suspends-app-after-cyberattack"
    }
   ],
   "region": "world",
@@ -597,37 +546,20 @@
   ],
   "sources": [
    {
-    "name": "Second Talent bank attack tracker",
-    "url": "https://www.secondtalent.com/tools/bank-cyber-attack-tracker/"
+    "name": "The Daily Star via Asia News Network",
+    "url": "https://asianews.network/ai-driven-cyberattacks-pound-digital-banking-in-bangladesh/"
    },
    {
-    "name": "Hello Banker running list",
-    "url": "https://hellobanker.in/list-of-cyber-attacks-on-banks-in-26-27/"
+    "name": "bdnews24",
+    "url": "https://bdnews24.com/business/cs6uvih2fa"
+   },
+   {
+    "name": "PTI via ThePrint",
+    "url": "https://theprint.in/world/bangladeshs-central-bank-initiates-probe-into-cyber-attacks-sends-teams-to-12-banks/3133757/"
    }
   ],
   "region": "apac",
   "type": "disrupt",
-  "entry": "unknown"
- },
- {
-  "id": "2026-12-20-bpi-vybe-wallet",
-  "date": "2026-12-20",
-  "org": "BPI VYBE wallet",
-  "country": "Philippines",
-  "sector": "finance",
-  "status": "claimed",
-  "summary": "The bank took its e-wallet offline after a possible breach of some customer information.",
-  "aliases": [
-   "VYBE"
-  ],
-  "sources": [
-   {
-    "name": "Matt Security bank incident list",
-    "url": "https://www.matt.security/bank-hacks"
-   }
-  ],
-  "region": "apac",
-  "type": "data",
   "entry": "unknown"
  },
  {
@@ -740,73 +672,6 @@
   }
  },
  {
-  "id": "2026-12-19-bank-of-india-kenya",
-  "date": "2026-12-19",
-  "org": "Bank of India, Kenya",
-  "country": "Kenya",
-  "sector": "finance",
-  "status": "attempted",
-  "summary": "The Kenyan mobile app was suspended after an unauthorised access attempt.",
-  "aliases": [
-   "Bank of India Kenya"
-  ],
-  "sources": [
-   {
-    "name": "Hello Banker running list",
-    "url": "https://hellobanker.in/list-of-cyber-attacks-on-banks-in-26-27/"
-   },
-   {
-    "name": "SecurityXP",
-    "url": "https://securityxp.com/articles/bank-cyber-attacks-india-digital-banking-2027/"
-   }
-  ],
-  "region": "world",
-  "type": "undisclosed",
-  "entry": "unknown"
- },
- {
-  "id": "2026-12-18-amp-bank",
-  "date": "2026-12-18",
-  "org": "AMP Bank",
-  "country": "Australia",
-  "sector": "finance",
-  "status": "confirmed",
-  "summary": "An incident at a mortgage technology supplier exposed home-loan records of about 4,950 people.",
-  "aliases": [
-   "AMP Bank"
-  ],
-  "sources": [
-   {
-    "name": "Hello Banker running list",
-    "url": "https://hellobanker.in/list-of-cyber-attacks-on-banks-in-26-27/"
-   }
-  ],
-  "region": "apac",
-  "type": "data",
-  "entry": "supplier"
- },
- {
-  "id": "2026-12-18-sbi-neobanking-systems-and-13-banks",
-  "date": "2026-12-18",
-  "org": "SBI NeoBanking Systems and 13 banks",
-  "country": "Japan",
-  "sector": "finance",
-  "status": "confirmed",
-  "summary": "The company behind 13 Japanese banks' apps was breached. The apps were halted and names, birth dates and account numbers leaked.",
-  "aliases": [
-   "SBI NeoBanking"
-  ],
-  "sources": [
-   {
-    "name": "Second Talent bank attack tracker",
-    "url": "https://www.secondtalent.com/tools/bank-cyber-attack-tracker/"
-   }
-  ],
-  "region": "apac",
-  "type": "data",
-  "entry": "supplier"
- },
- {
   "id": "2026-12-17-woori-bank",
   "date": "2026-12-17",
   "org": "Woori Bank",
@@ -819,55 +684,22 @@
   ],
   "sources": [
    {
-    "name": "Second Talent bank attack tracker",
-    "url": "https://www.secondtalent.com/tools/bank-cyber-attack-tracker/"
+    "name": "SBS News",
+    "url": "https://news.sbs.co.kr/english/endPagePrintPopup.do?news_id=N1008897900"
+   },
+   {
+    "name": "Herald Business",
+    "url": "https://mbiz.heraldcorp.com/article/10972834"
    }
   ],
   "region": "apac",
   "type": "data",
-  "entry": "unknown"
- },
- {
-  "id": "2026-12-17-sc-first-bank",
-  "date": "2026-12-17",
-  "org": "SC First Bank",
-  "country": "South Korea",
-  "sector": "finance",
-  "status": "confirmed",
-  "summary": "An attacker collected customer IDs and account numbers through a lookup service, then tried transfers that all failed.",
-  "aliases": [
-   "SC First Bank"
-  ],
-  "sources": [
-   {
-    "name": "Second Talent bank attack tracker",
-    "url": "https://www.secondtalent.com/tools/bank-cyber-attack-tracker/"
-   }
-  ],
-  "region": "apac",
-  "type": "data",
-  "entry": "unknown"
- },
- {
-  "id": "2026-12-15-legal-aid-nsw",
-  "date": "2026-12-15",
-  "org": "Legal Aid NSW",
-  "country": "Australia",
-  "sector": "government",
-  "status": "confirmed",
-  "summary": "A caller posing as the IT help desk got into the agency's systems.",
-  "aliases": [
-   "Legal Aid NSW"
-  ],
-  "sources": [
-   {
-    "name": "Wikipedia: 2026 Australian cyberattacks",
-    "url": "https://en.wikipedia.org/wiki/2026_Australian_cyberattacks"
-   }
-  ],
-  "region": "apac",
-  "type": "undisclosed",
-  "entry": "social"
+  "entry": "unknown",
+  "ai": {
+   "tools": "Not named",
+   "role": "Suspected of being used in the attack",
+   "by": "Herald Business, South Korea"
+  }
  },
  {
   "id": "2026-12-14-bank-of-maharashtra",
@@ -884,25 +716,25 @@
   ],
   "sources": [
    {
-    "name": "PTI via Rediff, 20 Dec",
-    "url": "https://www.rediff.com/news/report/bank-of-maharashtra-fraud-otp-maker-checker-system-tampered/20261220.htm"
+    "name": "Free Press Journal",
+    "url": "https://www.freepressjournal.in/pune/fake-identities-mule-accounts-used-in-bank-of-maharashtra-cyber-fraud-heres-all-you-need-to-know"
    },
    {
-    "name": "PTI via Rediff, 28 Dec",
-    "url": "https://www.rediff.com/news/report/bank-of-maharashtra-cyber-fraud-four-arrested-in-pune/20261228.htm"
+    "name": "ThePrint",
+    "url": "https://theprint.in/india/three-held-in-share-market-scam-probe-unearths-link-to-bank-of-maharashtra-cyber-fraud/3138844/"
+   },
+   {
+    "name": "Gujarat Samachar",
+    "url": "https://english.gujaratsamachar.com/news/mumbai/1113-transactions-57-banks-how-cybercriminals-siphoned-off-rs-9254-crore-from-bank-of-maharashtra-76472850491"
    },
    {
     "name": "TechBag analysis",
     "url": "https://www.thetechbag.com/blog/bank-of-maharashtra-92-crore-theft-mahapay-1113-transfers"
-   },
-   {
-    "name": "Outlook Money",
-    "url": "https://www.outlookmoney.com/banking/cyberattacks-hit-sbi-bank-of-india-and-six-other-banks-is-your-bank-among-them"
    }
   ],
   "case": {
-   "asOf": "2026-12-28",
-   "what": "Between 14 and 17 December 2026, 1,113 transfers moved ₹92.54 crore out of corporate accounts at Bank of Maharashtra into accounts at 57 other banks. Most of it, ₹86.14 crore, belonged to a state road scheme. The cricket board BCCI lost ₹3.92 crore.",
+   "asOf": "2026-12-29",
+   "what": "Between 14 and 17 December 2026, 1,113 transfers moved ₹92.54 crore out of corporate accounts at Bank of Maharashtra into accounts at 57 other banks. Most of it, ₹86.14 crore, belonged to a state road scheme. About ₹3.92 crore belonged to the cricket board BCCI.",
    "how": [
     "Police say the approval steps on MahaPay, the bank's corporate payment portal, were changed or bypassed. Normally one employee creates a payment, a second approves it, and a one-time password confirms it.",
     "The bank's complaint, as reported in the press, says intruders reached the server database, altered corporate users and their permissions, and used a bogus user account.",
@@ -911,7 +743,7 @@
    ],
    "impact": [
     "The state government and BCCI say their money was returned in full. Reports say the bank is covering this from its own funds.",
-    "Police say ₹51 crore was withdrawn as cash. About ₹22 crore had been recovered by 28 December.",
+    "Police and press figures differ. Cash withdrawn is put at ₹45–51 crore, and money frozen or recovered at ₹18–22 crore.",
     "The bank told stock exchanges it did not expect a material impact.",
     "Four people had been arrested by 28 December."
    ],
@@ -982,25 +814,29 @@
   "entry": "unknown"
  },
  {
-  "id": "2026-12-14-austin-health",
-  "date": "2026-12-14",
-  "org": "Austin Health",
-  "country": "Australia",
-  "sector": "infrastructure",
+  "id": "2026-12-13-sc-first-bank",
+  "date": "2026-12-13",
+  "org": "SC First Bank",
+  "country": "South Korea",
+  "sector": "finance",
   "status": "confirmed",
-  "summary": "Staff at the hospital group were deceived by someone posing as IT support.",
+  "summary": "An attempt on an online banking service exposed credit information of 236 customers. The bank says it told each of them.",
   "aliases": [
-   "Austin Health"
+   "SC First Bank"
   ],
   "sources": [
    {
-    "name": "Wikipedia: 2026 Australian cyberattacks",
-    "url": "https://en.wikipedia.org/wiki/2026_Australian_cyberattacks"
+    "name": "SBS News",
+    "url": "https://news.sbs.co.kr/english/endPagePrintPopup.do?news_id=N1008897900"
+   },
+   {
+    "name": "Herald Business",
+    "url": "https://mbiz.heraldcorp.com/article/10972834"
    }
   ],
   "region": "apac",
-  "type": "undisclosed",
-  "entry": "social"
+  "type": "data",
+  "entry": "unknown"
  },
  {
   "id": "2026-12-13-seven-indian-lenders-nbfcs",
@@ -1071,200 +907,30 @@
   }
  },
  {
-  "id": "2026-12-12-tasmanian-government",
-  "date": "2026-12-12",
-  "org": "Tasmanian Government",
-  "country": "Australia",
-  "sector": "government",
-  "status": "confirmed",
-  "summary": "An internal system was attacked. The government said no personal data was compromised.",
-  "aliases": [
-   "Tasmanian Government"
-  ],
-  "sources": [
-   {
-    "name": "Wikipedia: 2026 Australian cyberattacks",
-    "url": "https://en.wikipedia.org/wiki/2026_Australian_cyberattacks"
-   }
-  ],
-  "region": "apac",
-  "type": "undisclosed",
-  "entry": "unknown"
- },
- {
-  "id": "2026-12-12-energy-queensland",
-  "date": "2026-12-12",
-  "org": "Energy Queensland",
-  "country": "Australia",
-  "sector": "infrastructure",
-  "status": "confirmed",
-  "summary": "A home-meter platform was taken offline after unauthorised access.",
-  "aliases": [
-   "Energy Queensland",
-   "EnergyQueensland"
-  ],
-  "sources": [
-   {
-    "name": "Wikipedia: 2026 Australian cyberattacks",
-    "url": "https://en.wikipedia.org/wiki/2026_Australian_cyberattacks"
-   }
-  ],
-  "region": "apac",
-  "type": "undisclosed",
-  "entry": "unknown"
- },
- {
-  "id": "2026-12-11-bank-kalsel",
-  "date": "2026-12-11",
-  "org": "Bank Kalsel",
-  "country": "Indonesia",
-  "sector": "finance",
-  "status": "confirmed",
-  "summary": "About Rp3.6 billion of the bank's own money was moved in around 71 transactions. An audit is under way.",
-  "loss": "Rp3.6 billion",
-  "aliases": [
-   "Bank Kalsel"
-  ],
-  "sources": [
-   {
-    "name": "Matt Security bank incident list",
-    "url": "https://www.matt.security/bank-hacks"
-   },
-   {
-    "name": "Second Talent bank attack tracker",
-    "url": "https://www.secondtalent.com/tools/bank-cyber-attack-tracker/"
-   }
-  ],
-  "region": "apac",
-  "type": "theft",
-  "entry": "unknown"
- },
- {
-  "id": "2026-12-10-bpi-direct-banko",
-  "date": "2026-12-10",
-  "org": "BPI Direct BanKo",
-  "country": "Philippines",
-  "sector": "finance",
-  "status": "confirmed",
-  "summary": "Customers reported transfers they had not made. The bank blamed weaknesses at an outside provider and restored the balances.",
-  "aliases": [
-   "BanKo"
-  ],
-  "sources": [
-   {
-    "name": "Matt Security bank incident list",
-    "url": "https://www.matt.security/bank-hacks"
-   }
-  ],
-  "region": "apac",
-  "type": "theft",
-  "entry": "supplier"
- },
- {
-  "id": "2026-12-10-national-tax-agency",
-  "date": "2026-12-10",
-  "org": "National Tax Agency",
-  "country": "Japan",
-  "sector": "government",
-  "status": "confirmed",
-  "summary": "Six websites were stopped after suspicious communications were detected.",
-  "aliases": [
-   "National Tax Agency"
-  ],
-  "sources": [
-   {
-    "name": "Scambaba breach list",
-    "url": "https://scambaba.com/breaches/2026/december/"
-   }
-  ],
-  "region": "apac",
-  "type": "undisclosed",
-  "entry": "unknown"
- },
- {
   "id": "2026-12-09-national-australia-bank",
   "date": "2026-12-09",
   "org": "National Australia Bank",
   "country": "Australia",
   "sector": "finance",
   "status": "confirmed",
-  "summary": "A traffic flood disrupted internet banking and the app. No data loss was reported.",
+  "summary": "A traffic flood disrupted internet banking and the app for hours. The bank said no customer accounts or data were compromised.",
   "aliases": [
    "National Australia Bank",
    "NAB"
   ],
   "sources": [
    {
-    "name": "Hello Banker running list",
-    "url": "https://hellobanker.in/list-of-cyber-attacks-on-banks-in-26-27/"
+    "name": "The Nightly",
+    "url": "https://thenightly.com.au/politics/australia/nab-online-services-restored-after-cyber-attack-disrupted-website-app-for-hours-c-23277965"
+   },
+   {
+    "name": "NAB",
+    "url": "https://www.nab.com.au/news/technology-ai/five--ways-to-protect-your-money-and-information"
    }
   ],
   "region": "apac",
   "type": "disrupt",
   "entry": "flood"
- },
- {
-  "id": "2026-12-09-hsbc",
-  "date": "2026-12-09",
-  "org": "HSBC",
-  "country": "United States",
-  "sector": "finance",
-  "status": "claimed",
-  "summary": "An extortion group claimed about 593,000 US loan-application records. The bank was investigating and no breach was confirmed.",
-  "aliases": [
-   "HSBC"
-  ],
-  "sources": [
-   {
-    "name": "Hello Banker running list",
-    "url": "https://hellobanker.in/list-of-cyber-attacks-on-banks-in-26-27/"
-   }
-  ],
-  "region": "world",
-  "type": "data",
-  "entry": "unknown"
- },
- {
-  "id": "2026-12-09-queensland-department-of-justice",
-  "date": "2026-12-09",
-  "org": "Queensland Department of Justice",
-  "country": "Australia",
-  "sector": "government",
-  "status": "confirmed",
-  "summary": "A Teams call impersonating IT staff exposed about 11,200 documents.",
-  "aliases": [
-   "Queensland Department of Justice"
-  ],
-  "sources": [
-   {
-    "name": "Wikipedia: 2026 Australian cyberattacks",
-    "url": "https://en.wikipedia.org/wiki/2026_Australian_cyberattacks"
-   }
-  ],
-  "region": "apac",
-  "type": "data",
-  "entry": "social"
- },
- {
-  "id": "2026-12-09-regional-australia-bank",
-  "date": "2026-12-09",
-  "org": "Regional Australia Bank",
-  "country": "Australia",
-  "sector": "finance",
-  "status": "confirmed",
-  "summary": "Contact, account and transaction details may have been accessed.",
-  "aliases": [
-   "Regional Australia Bank"
-  ],
-  "sources": [
-   {
-    "name": "Wikipedia: 2026 Australian cyberattacks",
-    "url": "https://en.wikipedia.org/wiki/2026_Australian_cyberattacks"
-   }
-  ],
-  "region": "apac",
-  "type": "data",
-  "entry": "unknown"
  },
  {
   "id": "2026-12-08-australia-post",
@@ -1292,95 +958,56 @@
   "entry": "unknown"
  },
  {
+  "id": "2026-12-07-bank-kalsel",
+  "date": "2026-12-07",
+  "org": "Bank Kalsel",
+  "country": "Indonesia",
+  "sector": "finance",
+  "status": "confirmed",
+  "summary": "Unusual transactions led the bank to limit transfers and QR payments. Reports put the loss at about Rp3.6 billion.",
+  "loss": "Rp3.6 billion",
+  "aliases": [
+   "Bank Kalsel"
+  ],
+  "sources": [
+   {
+    "name": "CNBC Indonesia",
+    "url": "https://www.cnbcindonesia.com/market/20261222153627-17-796399/maling-digital-makin-ganas-ini-daftar-bank-yang-jadi-korban-di-2026"
+   },
+   {
+    "name": "Suara",
+    "url": "https://www.suara.com/bisnis/2026/12/24/134745/bank-jadi-incaran-hacker-seberapa-aman-duit-nasabah-di-indonesia?page=all"
+   }
+  ],
+  "region": "apac",
+  "type": "theft",
+  "entry": "unknown"
+ },
+ {
   "id": "2026-12-07-bank-of-khyber",
   "date": "2026-12-07",
   "org": "Bank of Khyber",
   "country": "Pakistan",
   "sector": "finance",
   "status": "confirmed",
-  "summary": "The app and internet banking were shut after an attack. A suspect has been arrested.",
-  "loss": "Rs 320 million (Pakistani rupees)",
+  "summary": "The bank shut its app and internet banking after an attack. Estimates of the theft vary, and one man has been arrested.",
+  "loss": "reported between Rs150 million and Rs320 million (Pakistani rupees)",
   "aliases": [
    "Bank of Khyber"
   ],
   "sources": [
    {
-    "name": "Second Talent bank attack tracker",
-    "url": "https://www.secondtalent.com/tools/bank-cyber-attack-tracker/"
+    "name": "Dawn",
+    "url": "https://www.dawn.com/news/2051486"
    },
    {
-    "name": "Matt Security bank incident list",
-    "url": "https://www.matt.security/bank-hacks"
+    "name": "Daily Pakistan",
+    "url": "https://en.dailypakistan.com.pk/21-Dec-2026/bank-of-khyber-customers-enter-third-week-without-access-to-digital-banking"
    }
   ],
   "region": "apac",
   "type": "theft",
   "entry": "unknown"
- },
- {
-  "id": "2026-12-02-st-vincent-s-hospital-melbourne",
-  "date": "2026-12-02",
-  "org": "St Vincent's Hospital Melbourne",
-  "country": "Australia",
-  "sector": "infrastructure",
-  "status": "confirmed",
-  "summary": "The hospital identified an incident that it believes was contained to one site.",
-  "aliases": [
-   "St Vincent's Hospital"
-  ],
-  "sources": [
-   {
-    "name": "Wikipedia: 2026 Australian cyberattacks",
-    "url": "https://en.wikipedia.org/wiki/2026_Australian_cyberattacks"
-   }
-  ],
-  "region": "apac",
-  "type": "undisclosed",
-  "entry": "unknown"
- },
- {
-  "id": "2026-12-01-bred-banque-populaire",
-  "date": "2026-12-01",
-  "org": "BRED Banque Populaire",
-  "country": "France",
-  "sector": "finance",
-  "status": "confirmed",
-  "summary": "Customer identity details and some account numbers were exposed. The app and online portal were shut for a time.",
-  "aliases": [
-   "BRED"
-  ],
-  "sources": [
-   {
-    "name": "Hello Banker running list",
-    "url": "https://hellobanker.in/list-of-cyber-attacks-on-banks-in-26-27/"
-   }
-  ],
-  "region": "world",
-  "type": "data",
-  "entry": "unknown"
- },
- {
-  "id": "2026-12-spandana-sphoorty-financial",
-  "date": "2026-12",
-  "org": "Spandana Sphoorty Financial",
-  "country": "India",
-  "sector": "finance",
-  "status": "confirmed",
-  "summary": "Unauthorised transfers from the microlender, with suspected use of mule accounts.",
-  "loss": "₹7.8 crore",
-  "aliases": [
-   "Spandana"
-  ],
-  "sources": [
-   {
-    "name": "Hello Banker running list",
-    "url": "https://hellobanker.in/list-of-cyber-attacks-on-banks-in-26-27/"
-   }
-  ],
-  "region": "india",
-  "type": "theft",
-  "entry": "unknown",
-  "crore": 7.8
  },
  {
   "id": "2026-12-india-meteorological-department",
@@ -1409,78 +1036,40 @@
   "entry": "unknown"
  },
  {
-  "id": "2026-11-26-standard-chartered",
-  "date": "2026-11-26",
-  "org": "Standard Chartered",
-  "country": "Asia and Africa",
-  "sector": "finance",
-  "status": "attempted",
-  "summary": "The bank paused mobile and online banking in several markets, India among them, after unusual activity tied to attempted attacks.",
-  "aliases": [
-   "Standard Chartered"
-  ],
-  "sources": [
-   {
-    "name": "Hello Banker running list",
-    "url": "https://hellobanker.in/list-of-cyber-attacks-on-banks-in-26-27/"
-   }
-  ],
-  "region": "world",
-  "type": "undisclosed",
-  "entry": "unknown"
- },
- {
-  "id": "2026-11-25-international-bancshares-ibc-bank",
-  "date": "2026-11-25",
-  "org": "International Bancshares (IBC Bank)",
-  "country": "United States",
-  "sector": "finance",
-  "status": "confirmed",
-  "summary": "An attacker entered an offsite cloud account and stole sensitive customer information.",
-  "aliases": [
-   "International Bancshares",
-   "IBC Bank"
-  ],
-  "sources": [
-   {
-    "name": "Hello Banker running list",
-    "url": "https://hellobanker.in/list-of-cyber-attacks-on-banks-in-26-27/"
-   }
-  ],
-  "region": "world",
-  "type": "data",
-  "entry": "unknown"
- },
- {
-  "id": "2026-11-07-au-small-finance-bank",
-  "date": "2026-11-07",
-  "org": "AU Small Finance Bank",
+  "id": "2026-11-01-spandana-sphoorty-financial",
+  "date": "2026-11-01",
+  "org": "Spandana Sphoorty Financial",
   "country": "India",
   "sector": "finance",
-  "status": "claimed",
-  "summary": "Possible leak of some vehicle-loan customers' data through an outside software provider.",
+  "status": "confirmed",
+  "summary": "The microfinance lender told stock exchanges that unauthorised transfers left one of its bank accounts for 82 others on 1 November. It asked for the money to be frozen and reported the case.",
+  "loss": "₹7.8 crore",
   "aliases": [
-   "AU Small Finance Bank",
-   "AU Bank"
+   "Spandana"
   ],
   "sources": [
    {
-    "name": "Hello Banker running list",
-    "url": "https://hellobanker.in/list-of-cyber-attacks-on-banks-in-26-27/"
+    "name": "Moneylife",
+    "url": "https://www.moneylife.in/article/780-crore-cyber-fraud-at-spandana-sphoorty-shares-slip/82090.html"
+   },
+   {
+    "name": "New Kerala",
+    "url": "https://www.newkerala.com/news/a/spandana-sphoorty-reports-rs-78-crore-cyber-fraud-266.htm"
    }
   ],
   "region": "india",
-  "type": "data",
-  "entry": "supplier"
+  "type": "theft",
+  "entry": "unknown",
+  "crore": 7.8
  },
  {
-  "id": "2026-11-04-cr-dit-mutuel-ark-a",
-  "date": "2026-11-04",
+  "id": "2026-11-01-cr-dit-mutuel-ark-a",
+  "date": "2026-11-01",
   "org": "Crédit Mutuel Arkéa",
   "country": "France",
   "sector": "finance",
   "status": "confirmed",
-  "summary": "Fraudulent transfers were made through an outside supplier's platform. Early reports put the loss near €100 million.",
+  "summary": "Fraudulent transfers were made through an outside supplier's platform. The bank first put the loss near €100 million. Prosecutors later estimated up to €220 million.",
   "loss": "up to €220 million",
   "aliases": [
    "Crédit Mutuel Arkéa",
@@ -1489,37 +1078,20 @@
   ],
   "sources": [
    {
-    "name": "Hello Banker running list",
-    "url": "https://hellobanker.in/list-of-cyber-attacks-on-banks-in-26-27/"
+    "name": "BleepingComputer",
+    "url": "https://bleepingcomputer.com/news/security/hackers-pull-off-133-million-french-bank-heist-via-service-provider"
    },
    {
-    "name": "AccuKnox",
-    "url": "https://accuknox.com/blog/bank-cyber-attacks-2026-tier-list"
+    "name": "OCCRP",
+    "url": "https://www.occrp.org/en/news/hackers-steal-estimated-118-million-euros-in-cyberattack-on-french-bank"
+   },
+   {
+    "name": "Beinsure",
+    "url": "https://beinsure.com/news/credit-mutuel-arkea-cyberattack-losses-could-reach-e220-mn-as-probe-expands/"
    }
   ],
   "region": "world",
   "type": "theft",
-  "entry": "supplier"
- },
- {
-  "id": "2026-11-jpmorgan-chase-vendors",
-  "date": "2026-11",
-  "org": "JPMorgan Chase vendors",
-  "country": "United States",
-  "sector": "finance",
-  "status": "confirmed",
-  "summary": "Attackers targeted outside vendors and may have reached marketing data, including some customer names and emails.",
-  "aliases": [
-   "JPMorgan"
-  ],
-  "sources": [
-   {
-    "name": "Hello Banker running list",
-    "url": "https://hellobanker.in/list-of-cyber-attacks-on-banks-in-26-27/"
-   }
-  ],
-  "region": "world",
-  "type": "data",
   "entry": "supplier"
  },
  {
@@ -1542,6 +1114,32 @@
   "region": "apac",
   "type": "data",
   "entry": "unknown"
+ },
+ {
+  "id": "2026-10-29-au-small-finance-bank",
+  "date": "2026-10-29",
+  "org": "AU Small Finance Bank",
+  "country": "India",
+  "sector": "finance",
+  "status": "claimed",
+  "summary": "The bank said it was investigating a possible leak of some vehicle-loan customers' data from an outside software platform. It said its own systems were not affected.",
+  "aliases": [
+   "AU Small Finance Bank",
+   "AU Bank"
+  ],
+  "sources": [
+   {
+    "name": "PTI via ThePrint",
+    "url": "https://theprint.in/economy/au-small-finance-bank-probing-potential-data-leak-of-vehicle-loan-customers/3086435/"
+   },
+   {
+    "name": "Inc42",
+    "url": "https://inc42.com/buzz/au-sfb-probes-potential-data-leak-vijay-sales-admin-access-allegedly-listed-for-25k/"
+   }
+  ],
+  "region": "india",
+  "type": "data",
+  "entry": "supplier"
  },
  {
   "id": "2026-10-29-binance",
@@ -1625,31 +1223,6 @@
   }
  },
  {
-  "id": "2026-10-26-central-bank-of-india",
-  "date": "2026-10-26",
-  "org": "Central Bank of India",
-  "country": "India",
-  "sector": "finance",
-  "status": "claimed",
-  "summary": "Press reports say about ₹13.9 crore was moved without authorisation from the bank's settlement account at the RBI. The bank described a technical glitch, so it is unclear whether this was an attack.",
-  "aliases": [
-   "Central Bank of India"
-  ],
-  "sources": [
-   {
-    "name": "Hello Banker running list",
-    "url": "https://hellobanker.in/list-of-cyber-attacks-on-banks-in-26-27/"
-   },
-   {
-    "name": "CypherLab",
-    "url": "https://cypherlab.in/blog/indias-2026-banking-cyindia-banking-cyberattacks-2026-boi-sbi-kotak-full-analysisberattack-wave-full-breakdown"
-   }
-  ],
-  "region": "india",
-  "type": "undisclosed",
-  "entry": "unknown"
- },
- {
   "id": "2026-10-21-state-bank-of-india",
   "date": "2026-10-21",
   "org": "State Bank of India",
@@ -1677,27 +1250,6 @@
   ],
   "region": "india",
   "type": "data",
-  "entry": "unknown"
- },
- {
-  "id": "2026-10-21-emudhra",
-  "date": "2026-10-21",
-  "org": "eMudhra",
-  "country": "India",
-  "sector": "infrastructure",
-  "status": "confirmed",
-  "summary": "A security incident at the digital-certificate issuer led the IT Ministry to form a probe team. The ministry called the effect on Indian websites very limited.",
-  "aliases": [
-   "eMudhra"
-  ],
-  "sources": [
-   {
-    "name": "Deccan Chronicle",
-    "url": "https://www.deccanchronicle.com/nation/current-affairs/ai-driven-cyberattacks-cut-across-sectors-in-2026-govt-tightens-rules-2017802"
-   }
-  ],
-  "region": "india",
-  "type": "undisclosed",
   "entry": "unknown"
  },
  {
@@ -1731,27 +1283,35 @@
   "entry": "unknown"
  },
  {
-  "id": "2026-10-08-two-mumbai-lenders-nbfcs",
-  "date": "2026-10-08",
-  "org": "Two Mumbai lenders (NBFCs)",
+  "id": "2026-10-15-central-bank-of-india",
+  "date": "2026-10-15",
+  "org": "Central Bank of India",
   "country": "India",
   "sector": "finance",
   "status": "confirmed",
-  "summary": "More than 700 unauthorised transfers left the lenders' bank accounts, allegedly after a loan-payout connection was compromised.",
-  "loss": "₹18.4 crore",
+  "summary": "The bank told police that 187 unauthorised transfers were made from its settlement account at the RBI over three days. It told stock exchanges there had been a technical glitch and that no customer lost money.",
   "aliases": [
-   "Mumbai NBFC"
+   "Central Bank of India"
   ],
   "sources": [
    {
-    "name": "Hello Banker running list",
-    "url": "https://hellobanker.in/list-of-cyber-attacks-on-banks-in-26-27/"
+    "name": "Outlook Money",
+    "url": "https://www.outlookmoney.com/banking/central-bank-of-india-restores-rtgs-services-says-no-customer-accounts-affected"
+   },
+   {
+    "name": "Digit",
+    "url": "https://www.digit.in/news/general/central-bank-of-india-rtgs-glitch-is-your-money-safe-here-is-what-you-need-to-know.html"
+   },
+   {
+    "name": "NewsBytes",
+    "url": "https://www.newsbytesapp.com/news/business/central-bank-assures-account-safety-amid-rtgs-issue/story"
    }
   ],
   "region": "india",
   "type": "theft",
-  "entry": "process",
-  "crore": 18.4
+  "entry": "unknown",
+  "loss": "₹13.97 crore",
+  "crore": 13.97
  },
  {
   "id": "2026-10-16-south-korean-financial-institutions",
@@ -1833,27 +1393,6 @@
   "region": "apac",
   "type": "undisclosed",
   "entry": "unknown"
- },
- {
-  "id": "2026-09-20-datahub-which-hosts-72-brokers",
-  "date": "2026-09-20",
-  "org": "DataHub, which hosts 72 brokers",
-  "country": "Nepal",
-  "sector": "finance",
-  "status": "confirmed",
-  "summary": "Ransomware at the brokers' shared data centre led the Nepal Stock Exchange to halt trading for a day.",
-  "aliases": [
-   "DataHub"
-  ],
-  "sources": [
-   {
-    "name": "Matt Security: 25 incidents",
-    "url": "https://www.matt.security/blog/financial-institutions-cyberattacks-autumn-2026"
-   }
-  ],
-  "region": "apac",
-  "type": "ransom",
-  "entry": "supplier"
  },
  {
   "id": "2026-09-tokyo-metro",
@@ -2072,55 +1611,63 @@
   "entry": "unknown"
  },
  {
-  "id": "2026-07-kudankulam-nuclear-plant-files",
-  "date": "2026-07",
-  "org": "Kudankulam nuclear plant files",
+  "id": "2026-07-27-bank-of-baroda",
+  "date": "2026-07-27",
+  "org": "Bank of Baroda",
+  "country": "India",
+  "sector": "finance",
+  "status": "confirmed",
+  "summary": "The bank confirmed that a compromised staff email account gave outsiders access to certain data. It said core banking was not touched, and in December denied reports of a new, larger leak.",
+  "aliases": [
+   "Bank of Baroda"
+  ],
+  "sources": [
+   {
+    "name": "Business Today",
+    "url": "https://businesstoday.in/technology/news/story/bank-of-baroda-hit-by-cyberattack-1tb-of-sensitive-data-allegedly-leaked-545389-2026-07-27"
+   },
+   {
+    "name": "Outlook Money",
+    "url": "https://www.outlookmoney.com/news/bank-of-baroda-responds-to-5tb-data-leak-claims-says-no-fresh-incident-detected"
+   },
+   {
+    "name": "The Asian Banker",
+    "url": "https://theasianbanker.com/updates-and-articles/india-s-bank-of-baroda-data-breach-exposes-customer-records-after-employee-email-compromise"
+   }
+  ],
+  "region": "india",
+  "type": "data",
+  "entry": "creds"
+ },
+ {
+  "id": "2026-07-15-kudankulam-plant-files-from-a-contractor",
+  "date": "2026-07-15",
+  "org": "Kudankulam plant files, from a contractor",
   "country": "India",
   "sector": "infrastructure",
   "status": "confirmed",
-  "summary": "Files linked to the plant were leaked. The operator said they covered ordinary shared-service facilities, not nuclear safety or security systems.",
+  "summary": "A ransomware group published files taken from contractor Reliance Infrastructure. The plant's operator said they covered ordinary shared-service buildings, not nuclear safety or security systems.",
   "aliases": [
    "Kudankulam",
    "NPCIL"
   ],
   "sources": [
    {
-    "name": "Deccan Chronicle",
-    "url": "https://www.deccanchronicle.com/nation/current-affairs/ai-driven-cyberattacks-cut-across-sectors-in-2026-govt-tightens-rules-2017802"
+    "name": "ThePrint",
+    "url": "https://theprint.in/feature/19500-kudankulam-files-leaked-reliance-harmless-pipes-pumps-roads/2987843/"
    },
    {
-    "name": "Business Standard",
-    "url": "https://www.business-standard.com/amp/industry/news/ai-driven-cyber-threats-hit-multiple-sectors-in-2026-govt-tightens-rules-126122700275_1.html"
+    "name": "Business Today",
+    "url": "https://www.businesstoday.in/latest/corporate/story/npcil-denies-nuclear-safety-breach-after-reports-of-kudankulam-project-drawings-leak-543239-2026-07-15"
+   },
+   {
+    "name": "The News Minute",
+    "url": "https://www.thenewsminute.com/amp/story/tamil-nadu/npcil-cyber-attack-explained-what-was-leaked-in-the-kudankulam-data-breach"
    }
   ],
   "region": "india",
   "type": "data",
-  "entry": "unknown"
- },
- {
-  "id": "2026-07-bank-of-baroda",
-  "date": "2026-07",
-  "org": "Bank of Baroda",
-  "country": "India",
-  "sector": "finance",
-  "status": "claimed",
-  "summary": "Suspected misuse of staff credentials prompted an investigation. A separate claim that 5 TB of customer data was taken has not been confirmed by the bank.",
-  "aliases": [
-   "Bank of Baroda"
-  ],
-  "sources": [
-   {
-    "name": "Hello Banker running list",
-    "url": "https://hellobanker.in/list-of-cyber-attacks-on-banks-in-26-27/"
-   },
-   {
-    "name": "Outlook Money",
-    "url": "https://www.outlookmoney.com/banking/cyberattacks-hit-sbi-bank-of-india-and-six-other-banks-is-your-bank-among-them"
-   }
-  ],
-  "region": "india",
-  "type": "data",
-  "entry": "creds"
+  "entry": "supplier"
  },
  {
   "id": "2026-07-minnesota-municipal-water-systems",
@@ -2322,14 +1869,18 @@
   "sector": "finance",
   "status": "confirmed",
   "summary": "Money was moved out of 6,609 customer accounts and converted to cryptocurrency.",
-  "loss": "about $8 million",
+  "loss": "Rp144.82 billion (about $8.8 million)",
   "aliases": [
    "Bank Jambi"
   ],
   "sources": [
    {
-    "name": "The Real Analytics",
-    "url": "https://therealanalytics.substack.com/p/the-customer-didnt-send-the-money"
+    "name": "Antara",
+    "url": "https://en.antaranews.com/news/423375/indonesian-police-hunt-bulgarian-in-us88m-bank-jambi-cyber-theft"
+   },
+   {
+    "name": "Bisnis Indonesia",
+    "url": "https://finansial.bisnis.com/read/20261222/90/2031527/deretan-kasus-pembobolan-bank-terbesar-di-dunia-5-tahun-terakhir"
    }
   ],
   "region": "apac",

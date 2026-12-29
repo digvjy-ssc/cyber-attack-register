@@ -15,15 +15,15 @@ The address will be `https://YOUR-NAME.github.io/REPOSITORY-NAME/`. After that i
 `scripts/update.py` reads Google News searches and three security news feeds, then:
 
 - adds matching headlines to `data/news.json`
-- flags a possible incident in `data/auto.json` when two or more outlets name the same organisation. These show as hollow squares marked "not reviewed"
 - adds new models from the main AI labs to `data/models.json`, using the date OpenRouter listed them
 
-Stories about one organisation within 30 days count as one incident. The scanner matches words, so it will make mistakes. Review its flags.
+It never publishes an organisation as attacked. A person decides that.
 
-## Review a flagged incident
+## Review possible incidents
 
-- **Real:** add an entry to `data/incidents.json` in the same shape as the others. The flag disappears on the next run.
-- **Wrong:** add its `id` to the list in `data/rejected.json`.
+    python3 scripts/update.py --flags
+
+This lists organisations that two or more outlets named. If one is real, add it to `data/incidents.json` with proper sources. If not, add its id to `data/rejected.json`.
 
 `status` is `confirmed`, `attempted` or `claimed`. `date` can be `2026-12` when the day is unknown. `region` is `india`, `apac` or `world`. `sector` is `finance`, `government` or `infrastructure`.
 

@@ -29,6 +29,9 @@ class T(unittest.TestCase):
     def test_joined_headline_and_long_name(self):
         self.assertEqual(run([n("HDFC Bank opens branches; Yes Bank hacked", p) if p == "A" else n("HDFC Bank opens branches; Yes Bank data breach", p) for p in "AB"])[1][0]["org"], "Yes Bank")
         self.assertEqual(u.org_of("Orlando Health Believes Cyberattack That Disrupted Anniston Hospital Is Contained", []), "Anniston Hospital")
+    def test_bank_of_names(self):
+        for h in ("Bank of Cyprus suspends web banking after suspected cyberattack", "Bank of Cyprus Suspends Web Banking Over Suspected Cyberattack", "Cyberattack Hits Bank of Valletta"):
+            self.assertIn(u.org_of(h, []), ("Bank of Cyprus", "Bank of Valletta"), h)
     def test_rejected_stays_out(self):
         s = [n("HDFC Bank hit by cyberattack", "A"), n("HDFC Bank hacked", "B")]
         iid = run(s)[1][0]["id"]; self.assertEqual(run(s, rej=[iid])[1], [])

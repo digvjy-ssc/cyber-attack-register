@@ -27,6 +27,41 @@
   ]
  },
  {
+  "id": "auto-2026-12-27-3aefd21d",
+  "date": "2026-12-27",
+  "org": "Bank of Cyprus",
+  "sector": "finance",
+  "region": "world",
+  "country": "Country not checked",
+  "status": "unreviewed",
+  "type": "undisclosed",
+  "entry": "unknown",
+  "summary": "Bank of Cyprus suspends web banking after suspected cyberattack",
+  "auto": true,
+  "sources": [
+   {
+    "name": "Cryptonews.net",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE56c29qMXFVSVBJNGNXQWgxdnFGc193QURzSmdJZXhqamlkTzhCNEtGNlc5QV93RDZ3aE1RV2RDNjN1OVpwOUZ2OEhsN0E2X2tYY0NzbWt1eV9UQQ?oc=5"
+   },
+   {
+    "name": "GreekReporter.com",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOX2s0aFNHTEFFYTZ6NjVnTUxqRlpHeERyZkMxVG15dVFUZ3BsODBJTmduUDVCODNMbF9KeWExWXMtOFYxMW9yUVd0RmZ2VHoxWXFpcHlXTXRxUEVwdFlMZUVsalZoRkhVOVZLZDREVzZVQjVsaS1fUmVKb2YyZTNYVEtCaTZJZw?oc=5"
+   },
+   {
+    "name": "Gizmo Times",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMS0yRzctcnlOTmh6X3RweE5ub1NfQ1NNeFFfemFqVlA1QWRzUVRDdlo4VDFoNUM4RTlwRmw1aGxJYTJWUVpRTGJiZE1RM3NZQ0dSQk54ZXdZZU5Ed0lnaEdSazFacnpIUUhpYjhlZS0xZEtoWlNnYURac2hBQ2FZTHpoVlNjNW40a1B1UHczZ3R6Nm55YzJGaEFpZnh2dVc3Z3VoOTlRUXZsaDA?oc=5"
+   },
+   {
+    "name": "Cybernews",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNGl6VDBxTkdXc21YSlh0N29kUzZPRHltY1Z6RUJqZWxlNGs5MTJvQ2l3emZudXppWFZWZTVqZFVMOU9mNXQtQ3dPby1wdlhka0xhZlVDYUt6NXJGY3MyWi12UnRqam9ZVlJXa3d5QmdVdEg0dkVnMDA3NnZ1aThCQWlZd1BrZTc1ZGh1bVZR?oc=5"
+   },
+   {
+    "name": "FF News",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1lRHdJN3lfMG1ZQk1CZXR4bEp3VjlLeUU2WlZrQ2tQeko5U1Q1LW1sZV92OWdFR1BOeWlUSkt3MWgzejhQcGVEME5QYVJuTjU5WkIxVjFIX2Q1amNlREtiZURpaTA2Q0tMMEZVdjkyNENfdlg5RkhfZzV5aw?oc=5"
+   }
+  ]
+ },
+ {
   "id": "auto-2026-12-27-836b920e",
   "date": "2026-12-27",
   "org": "Anniston Hospital",

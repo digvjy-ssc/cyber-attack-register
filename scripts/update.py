@@ -63,7 +63,7 @@ ORG = re.compile(rf"\b(?:(?:Bank|Ministry|Department|City|University|State Bank|
 # Words that Title Case headlines glue onto the front of a name.
 LEAD = set("""a an the after amid as at by on in of for from hackers hacker hackers' attackers cyberattack cyberattacks cyber attack attacks attacked hit hits
 hitting ransomware data breach breaches breached hacked hacks targets target targeting disrupts disrupted major massive latest new india indian india's indian's us uk
-incident security leak leaks against forces cripples that believes confirms big another suspected alleged crore rs why now and""".split())
+incident security leak leaks against forces cripples suspends suspend restores confirms that believes confirms big another suspected alleged crore rs why now and""".split())
 GENERIC = {"central", "private", "public", "state", "local", "national", "several", "indian", "top", "major", "this", "your", "online", "internet",
            "mobile", "digital", "city", "government", "health", "largest", "international", "crypto", "investment", "cooperative", "co-operative"}
 
@@ -105,7 +105,8 @@ def org_of(title, known):
         if has(name, title): return name
     for m in ORG.finditer(title):
         words = m.group(0).split()
-        cut = max((i + 1 for i, w in enumerate(words) if w.lower().strip("',") in LEAD), default=0)
+        if len(words) > 3 and words[1] == "of" and words[-1].lower() in LEAD: words.pop()
+        cut = max((i + 1 for i, w in enumerate(words) if w.lower().strip("',") in LEAD - {"of", "the", "and"} or (i == 0 and w.lower() in LEAD)), default=0)
         words = words[cut:]
         if len(words) > 1 and words[0].lower() not in GENERIC: return " ".join(words)
     return None

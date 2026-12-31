@@ -1,5 +1,833 @@
 [
  {
+  "title": "Data breach at IT provider hits 30 Italian financial firms, including Deutsche Bank: Report",
+  "publisher": "Firstpost",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNc01QeDZfd0lFQlZxd0dtRWZMX1duQXlVSnRxQUtualpvUnZiNzRtMXVYVVZsWjFUSl91dDZ3ZDhPcXdTUGZNdV83UW9rS3hjSFRkSmhaUjBmTnJWU252NDdIdnFLZWdBQkdQY1hkSlJfOERHdVFwZkhnUTc2OUZ0ZlY2cEpkVFB0Z2RVMXJXeDNDbHZEaUZ2R1BhT3NzS3RqOVAxTEZ1RkIxZ9IBrwFBVV95cUxQOHdRcFlwZ2ItalRUa1FYU09ZSElRWjQyRU9mTXFyY3ZfTXRtdHJTY24xWkU0UTU2ZW9NdEd0NmRQdkFoT2ZLVy1iWVJVNGVuVlZXeFBOVTR4cW8xZ0IxU2pyZW1YbXE0QlZiMXJSdmEzcWgzd2lTek80OHRObmVhRERPYzRxTVcxLXBtZURKMEhfMERidFhTaHlaSzlDYnVxdTg4aEhoUC1CNGM3WGRN?oc=5",
+  "date": "2026-12-31"
+ },
+ {
+  "title": "70% Of Surveyed Banks, NBFCs Detect AI-Enabled Cyberattack Attempts: RBI",
+  "publisher": "BW Businessworld",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTEQ0RjJTQTFfd3JtLTNvODBIRU0wVnpRVDlxcWdneE1lNndaQWJfNjVzck1JWXVVSzkwNU9xa1daZldTNnAwRVQwMC1GMHRla1FjWU1Rc1Z0RnlWWEk1ZlJGbnRBWW5OQ1dvWEJWZDdqaDAtRlFVNVdKUlFDenVFLW9kb0I4UV8wU2ZtZXJ5eXdibGUzM0JteVpKd0RYLXpnbjY1WWdpZldPNl9hc3FLMWI4Zw?oc=5",
+  "date": "2026-12-31"
+ },
+ {
+  "title": "EXCLUSIVE: India asks banks to simulate cyberattacks as AI-powered threats mount, sources say",
+  "publisher": "Reuters",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRHJfTTlVbzFzRXJhN1dWVm1UVGd3enN4MVpFWlE0SUVjTmZCQTFfMDhfWlktUW9wT3R5MjNFTVRldVc5LXVfQnV5NVlZTjljRTE3b1Q1QXo3QkhBTXlNeWZCSkZGSEg4WTY2SWNrX3gwTFVkQ3I1aHBobWxsNmdpXzhFa2ZkcksydmkycHJ1RENWbkhkRldnS0JySHotT3JNcTFIbExPT09pVnktSktGZ0NSWG84Vmd3ZmJBa3FtNC0?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Bank Of India Hit By Cyberattack, Hackers Drain 67 Accounts Of Rs 5.22 Crore",
+  "publisher": "NDTV",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObU53R2FEQ0FJXzZsSjBNaUhKSkpVZlp5dHlxVjl5cEdMOHdyZmE3WUtueGhyN2RTd1ZtY29MaTBTNmFlX0ZGdV9sa0hnS2sxVnlLeXpqVW9IUlhuSnJZNmlsUEJWcVBLYURuNnhHM2xQalRCNjctZmowTmZPMDE5THBjZWxqcGJMeE9MeWtyNVZMdGhYZHpuUlBQVC1xWENkQ0RiYWFjMS10TUFEZ01HR3dNdVlqTWpLN0ZR0gHDAUFVX3lxTE91WVNaRi11ejdBMW9QNmhkMFhhUEV0b3RSZFEtYTY0R011a1VRNktxSF80VUVPRk5VR1habk9YSE02dVhlX1lYUmFiVHQ2R3RwSDZFTXh2aHJHZmthYkxGZVVxNkdNeUI0NjVycGs0LVhIZE5LMVRmLXlDakY1MzVvZ3JvMmlPMWJ0WnVvaHhleVA5b1dzQ0lib3dOcmtHb0lCSk5Cb1VRaTVsTUZCTHNEa3FYcDRZLWFWZ3Z3U05HZlhvYw?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Hackers steal Rs 3.63 crore from Jio Payments Bank: What happened and is your money safe?",
+  "publisher": "The Times of India",
+  "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQclZ5NFpkXzJHYkZGQWt0R0NNZENybU1KQ1pVUnQ3ZnEwN3RkRnFYV2hsOWZub1l5bHUyRlNoc051RDVZbE9VNV9FcGZ2bThuVE1uOVcyZEFSMzB3X0VuNEJaUkNETWZJc1Q5TGZpN1ZrbjlNSVhrTzhPZk5sZWxqcHN2d2g4dmpBdUJzZXRjdjZacmZ4OVRCTWdJclJBalBkSEc1aFFneW0zbm9wNmZVM2dQSkVpUEUtS09IMmtkcWdZTkFyTVROd3dmaXFrYndMaS1ta1ZFRUo3NWdZUUR4b0FOS0lRamUzOEtDS3V2TDZaRGp4REdxZEtqSC1yanN1LV9B0gGIAkFVX3lxTFBod0F2NVlYZFZzN3k1WEZHNzZyT2RYNVpBYlNFMjdPZ18wUHBNdVUtaUxtbkFHUDVCOU8yUXVUYTRNbzd3TGJ2dkdBV202bVNpeE5RT0ludXVQZExJN3dMMy1MM0VONWRfb0h3WmQxanJMUEtMdWFBMG1OLUUyRF9SUE1aYnE0Qml1RGM1anpDRl9maDRBSDQtTTFmNVZVRzNPWUFTZFdRWi1SM1FZTjQzamlaZzU2NGJzd0dSMHk3WVR2R0xuNzRWYlphME9fa1hKYkp0Wk5ac19hUUVIVWZYWUEyOWRPaXBmTG1jTkU2WFFmZnBVaFZVeEUzQ2d6ZndQV09Qa1R6Qg?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Jio Payments Bank reports cyber incident as RBI steps up security tests for lenders",
+  "publisher": "https://internationalfinance.com/",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWUxicndmbjZxR3JBbnJQVkx2UmpaM3VqV1Y4alllRkJTVGtCLW1oZWVBUllpMW5XVExMZkdXc3k4cW9zbko2RThxMVZBazFHUkxUaFJpVnpWUlFMZmItR1NGUTdHNXpwdDF2V2lKQlpRdjJRZVp4ZVBfdURfaWs3Uk1pdEdHdy14dVZ4UUlJRU9NbVI3MzREY2lkTGM3Yl9aNXhvdTJiVi1jU0VoNms5SVVpb0dHTms5ZG1TZTlDdGRrSTg?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Jio Payments Bank reports cyber incident involving vendor system; no material impact on company",
+  "publisher": "YourStory.com",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMUIteHg2QWowSUZTU0ViTFNXd2FXX1kydG5sbUNZZV9UZkNBY01rSGo1aF9yeTBtNDJJcVp6Slkwdi0wMXhPQnhUMURNbngwWHJmaVVqaTRDd2JnVXFSY2NnNjR2YXhJTEhoblZPVjI4Wm40U2o3bzlmWXEtSEFiTkkwUFFQd2NXNTcwcHpvaVE3Q2o5T2dETEIzQW5IYW9jVVNxMGJydnpMTmFfN1lZMzkxcWRBeFNqRlNlYkdHT3FLdw?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Jio Payments Bank cyberattack exposes vendor-risk gap amid alleged ₹3.63 crore fraud",
+  "publisher": "CEO Economy",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPX1JPTHk1YjNRaFlyNUtINllVeWRXOGhXTk81VDJYWVFVejJsbU9qU1JNSFVUeTVnQnRwSGw3a2pNRXVtWDVIMmdnNHg3OTFDdU0xaVhPYzktVEdsSXZlclNkcXRqbTZjTU5iMFZjanhTZDNJYWpzcHZlX000akg3UWp1dlpLVEJPRXczTGZycEdGa2FuVWsyeWxzaDJ2S0lLTnBr?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Jio Financial Services reports cyber incident at payments bank unit",
+  "publisher": "BusinessLine",
+  "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMkhPcVNZQWtYSmNDY29FMW81bFFWazJaZ2owMkNqUFk5VFNHR0VvWGFTWndWRVgwZVpiMFNXNWJRbGRhMDlRS1RPdzlYTkFmQktKbW82dHFiWWllQ0U4SnJrajc5RU5DMEJ6V3RPdmh3MkwwX2ZsNnlIaHhLRlcwT2pZRjkzemxaTUcybldqR2tSTXJpN2MxNkwzZTNzWTRZOHlWUFdCV2hKX194ZDhYYlotbUNHbWNLUDFhUmpUeDhsb3gzcUljUzRoUTVSMXJEUjJmc1hXX205d9IB4AFBVV95cUxQdXpONWVFb0t5YUJmdkNZM08yOXRCdVNhVENrMEkycE9JdC1uQ3hhZDFZSXpBMFZZYkR0Wi1qcWJaQk81aTlHQ25iRV9BZHQxVlRFRWZrNTdCZG5GR01MVXNmOXY0bktnWW52U2JOX2JZQmNGT25QVHFiM2lDenRzMml2ejl3dkZ4QVhPYkdvZlE4cXd1SkdfUjBmRVItdDRDSGNtb3NOTEdRcUpnaFZPV0VKMFdrbTJnQVlKM3hLa2xCN0NkQUQydG9yVlBKWjVDYWI2N2NGbTVrMG4xWmUycg?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Jio Payments Bank shuts affected system within 32 minutes after cyber incident",
+  "publisher": "Free Press Kashmir",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOU3RFaE1qU2l4S3FQYUVDczQ0bDhEU0l2Wmc2T2dKcHY5Yy1ScjVab09jaF9sNXRMazExUjYwR1RpSl9uUHNWTWZ3VXFIdXJFS0wyVGVsZnFXdTFnTXR0aGVYeWFjNEVESzFIcXBkYkJSTVc4SjlGLUZuTHdqOXAyOEtwVTFyUU1YZ2M4dk85a240TmJZeWtqRHdQQ2VzNV9HT3VHMmJqYlBJLXh2eGt4QWlhMXctN0xyZzhWWNIBwgFBVV95cUxQRUUwQW4tTmJINndLSldhM29JZDUwZ09hTm9GOTcxTlZBUk5YejhTMUNvOFhzc3dtbzJvOVQxRmtDdzEyRHBWbWJyM0kwSE5YZnNxYm13RFBkSkNiWjM4Vk1VMnVUdzZYd21UaXZWcFZhQU9saHhiTXN6ZlZsRVI0YnlfVnhzRDVWd2dveTk4QUt2QXItTUp2Y2RnQklvdFhKb2lmNTBjeGFHUEQ3UU0zVk9TRnJsdmdnQktBQ0FEcER5QQ?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Cyberattacks on banks: How to ensure safety while banking online? Here’s what you can do",
+  "publisher": "The Hindu",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZHVNUnVIVmRGa3ZzZkNvdWVDYVdhYmFGbDY1UEc2YVY0WlJBeXBTQ1lhckUwbjVEa3Q0elNKQy1DQ0JpSzhYdlBEOUEwMmRDZHh5b0F3M1MxSENSWHNXaG5oSjBmX1p3RlZPVWRYeFpaa2d0ZWdoOEtXd1hsYUN6SGEyMG1JU25SUHk0QU9nY2YtYWh2NWhCb3RQUHBwbXBzN0HSAagBQVVfeXFMTV9ZSHNfUlRIUGpoX283NDgtZVYyUGVPQzZBcnZlcXd0ZlRyTHVKZmhJaGNRWmRYcV9xbnV3UlBPQXdVZ1ctTkYyMVA2cS0tNmlRam9BUTZyNjRic1k0ZFg5ZWVwZGtWVlRZRm1DaThnUkpQRXI2di0yU3B6VHd5dmVsaGliQTQxdkhmZl9ySlJEbV80U285RXEzLUdGek15aWZSZnFYOXpj?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Cyberattack Hits Italian Financial Firms via IT Provider",
+  "publisher": "Global Banking & Finance Review",
+  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYlBNM3VaQnlacG04V1IySTl3aHh1Rm5EM0RaYnVkUjh1em9PbEJESksyNlhtQ0FJbWp1a09DSmdoM2kzd0NnMTZtMVFJT0YwNUlfZ1dPNUZlc29CaXRnSEhsdTI5Y2FSQ1JLMHlfYVBUOWxCbW5sZW9CanhNTTdRSnNZSXlsSU5nc004cEp0ejlOaVRKTEpKUm9R?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Jio Payments Bank reports cyber incident amid spate of attacks on lenders",
+  "publisher": "Business Standard",
+  "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQZzdKR244MllCN0E2Y1c1WUwydXVkOW53YXlLclR6WUVvTFNtNWV0dmp6U2hoSkpvNHRZZVIxalg5UlAxXzhpMHQyME1pX2xRSWFxdFJFZUZuUlp2NmlGS3c0NWRGYzlzZTFsTlhsUGtUbGhkU2lUTWxRdFJyOWlodTlmdHFucEE3OHF0aVZCeF9UN0VyVkJSYU5wNkN2LXFwNlI2RG5HQTF3UlFaLWJBempLejRhOWRUUlpqYlpSNEFjb3pVSnFmUERXeFZScTQwWTVCeW1WX1RWOTZRMGItLXF0ZHNNdk9Ddkc0eW5uSdIB9AFBVV95cUxPTW10U2dnT0VleGQwU2RlVEV4TUpiY2FQYzFJLVNsTW9GcnF5Y01VTWo3dG9CV1REY0NuaFRpT0Rtb0MzRGpzaWxNYXp6dnVKaEgzOF92RHBDMWRkRnB0VVM3RHR3S21NWmpTV2dDUFpBNGF3WXpLcThGTkVmMVdKNWxmQ0tPc2dLemwwczRQeUx5NXJpa1RlOFN1dDNYX0hQYWxrRjRvUmRRX01hV1h3WTN3NlZBNjhOOTFEcjNad0N0VEdCaDFjU3NtSi1HOWlydEthN2JJd2hMbnpQX0oxbXIxTnNCUjd6Y2lJRldsR2JMVjVY?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Jio Financial Services shares drop 4%, hit lifetime low after confirming cyber incident at Jio Payments Ba",
+  "publisher": "The Economic Times",
+  "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPSFJYV0ZLM1JKLWJmei0zaVF6X01UcFVXMlZqejN1bXBiTkU3U2lpbm4tWXZ6OGJ2WXVLbWE2ZUVvakFMWUhZOHNTeTFXVThObXhmRWpOSk9aX1M2RGdTN194UEZzbU9mWU9wVHlGLVZMM29MOUN1SGNTTEJ2Z0N0U0ZLQUpVSnNtNV9KVDlESl9UZ0RMMnFoOVY4TGJpVFEwX1Ezb1FPcUp4TEhVX1p3M25TV1BBaVBkd3FtU2pxdE4ycXhSOXBXNUdYa0wyRk5jZFhGcW9Td3VuNXYxMUc5VnpJRGZDUEhaSG16dlNQS1VNUm16ZmxXakZiYm1HaHJpWlExMHBsa3gwU2Vl0gGSAkFVX3lxTE96SXhtbWxyalkyVGVpZDZwQWdWSnZ4Tk9xb3ZZcmg3RnhMSURXeHhrMExXdlBKV1VNcDF6YjRZTHlyT01kVlVMblZDcXJxcTFlLXJ6VGlhXzBpa3hhVlVHZF9fWkJSOGhDcnJidXI0N3c4Snloby1sd0p2cC1YXzVYdVFQcWl2RDIwNkFYMkhzaklQWWVRLXNxOFl2cW1fbUVYTFdTU2dEdEVaOFluSTh4bTFyamthbGpRT3VkQXZKZThkT3dtZTIyamdheUhQMVhKdnA3dVpOVTNpMC0ydjR3TTF5WnFxNW5EUWc1RzBSTUNPdXFieGphRnVZOW1uRVk2UHNKdGRfczBRaW8zRGljVVE?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Malta's biggest bank partially resumes services after suspected cyber attack",
+  "publisher": "Reuters",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZmc5LS1HejRWeUxTbkF5VXdtMnNUVHJCOFRKbXJseFM3N01JQmVzN2kxTGFKd0lHQUh6U19GcTBsc2F4YmFRWFVMUE9rZHhaUDRNc0lHaHNlUXZMcm11Tmplb1ZhMGxkVE9odDM5NUR4bEFpMERhQ1hHdXM2M0tQaWplc01Xa1hOQ0cwMFVyX1M5TGcyeERMSUdDOWRkNWE1YnNVY1dwS1dLZEZCTURiU2tqNk5ZVGRxRGFldV9kZHdyZ3M?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Jio Financial flags cyber incident at payments bank amid rising security concerns across lenders",
+  "publisher": "bfsi.economictimes.indiatimes.com",
+  "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPajVFSTd2MjJVWW5GbXRVUHBKQ2hOQWlMeUtIeWJ6YjdubUtaUUx2TmFUNl9GeXRYSFFIUm9fRm9rc01ueUR6bXBPY3hmYnZhVktXQW51QUNSSkk1R1NubnBRbkJ5MzZ0T0x4R0ZMcUg4Z3k1UHE3TUxvZUxYdXVPWkt3Ukw1Zmh6SlhpMXJoMFNkVTRIcFpqSzJPNV9RZlNyZTlVZnROVmwyUnJPMUlCUGNnOTBFcGdmeW9OdzBYY3RrRzhnenFsaHlOa1lxMzRXXzdBejktLVp5UHdZRUF1SnVzVW95UHNTSnZwbS130gHzAUFVX3lxTFAyTlJ4RlVmRmd0anE0cVpKeS1IUlhOTDVORmpWNExCV0xrVThpdG5DU04ydlpLcWx0ZEZhMC1iYi1icE1TUFc2QXBUUnBzLUQ2aXZCd2tmeWJ5WWNJNUswcFV3Y0FJZEZLaGJUWUlocnNnWWluYk5rTlE1UFRwRkJsWTNTeEo3SVlnWlVlc2xNZXdDUERMWXpBdFZodWxTN19ET3FtRm5VZ1djcTBycmYtN1g5YzMxVldBNU13NmcyODJKTnlSSzloQmtVSjRxTVdXX1g4VXRfMGtVbnhOWEJXT1M2Z0VLS2J3bks2UVVUMWJMUQ?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Maybank Singapore cyberattack caused by authentication flaws, central bank says",
+  "publisher": "Reuters",
+  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPc0VYZENWNjNZRWUtalZIQXFyRHh1VGItZ0lhaDUyY2gxenE2QTJtOEV0UTYzOWVFc0swUGJOZmV2MEVSSDhlQldyVzdEdDRPWVlDRG9iY2dHaEp0OW54bWhmcVhaQm5WYS1SS21xWTlYQXczSTg3Y3BwSlpDZXBMay14dW1JRS1DdzN1S3RvVXo0UldmanE5TWgtZ1EydnZhc29RVVFFb21CSV9NSWdjLTNETkh4U0lIMVBWZ2c4SUl2T2Z2NWhfbmNtTQ?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "EXCLUSIVE: Cyberattack on IT provider affects dozens of Italian financial firms, sources say",
+  "publisher": "Reuters",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbWRHd0hjWlFKMHJtMVVlVl9QSUZtd29iX3BDSFZDYk9DWWt3TXNFZ1JKODA2NmdhQ0hxb21ITWhWYlktcW1LdjM5T19PQ2V5SmI5aGJ0Y2FOUlV5c2pOOW8yYVRxV0lEc2hDakJ2QnA0VVpuV1FyMjMzTU1welAtdXJGTWNwTWNuWGZwc2RSbEY1MmY0MkY1cnBJcDhfd3UtWHlZUUhYRkU0Znd0S3NjcVhmMjF6Vm8?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Jio Payments Bank reports cyber incident at vendor system as India's banking sector faces rising attacks",
+  "publisher": "Fortune India",
+  "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOYko0WXFycXgxcTNMejlZZmlQYkVFNVN1c3htLWgxd1pFOUEtV181WnNVeVF1UVp6WkhxVjVxQ0JqQmRYYVBWQVpldmNZNDNtYUVYUW9TMEZiR1FDZTUyWFJzU0NCWU8xaU5QRkU2Y1JxWlBhb0hoOTdmYU1WRDhadGxfMTBaZ0VMQ2x2TTdCRFJCaVZoOFk0a3ZIWkVfUlROb2tRQmU3SXR0SDZKOFJuOFN6dVg1V2NncmJKVDdiRmY5YU5nMFZBdVNZMWJXekx3cFY3WmhmQUlyQXdIQnQ0WU5SYlgtelFFTExvZXRrRC1NbS1rMWFZ0gGEAkFVX3lxTE1XNE55aGJMczdTZDdYSW5YY0FCMlJ2N1BnNlYwOEJqSlQ4aHpwaXZzWWFlNkhvVUlkWE9CdUN5dDFRQTloTmt4WFVUZ05CbklPYTBDNGUwcjZRdldwUjhod2tfWnBjc25KaHQ5cFg1TkRUd2s0Y2p5YWx4c2VJZGZ2SFlnTnJvZWNlS0RKTVVEOGtsaUczRkNPSUlZSTdIQ2ZOVUx4WDJMbTExQ09RYks1VGlSdGdld2JhakxhdTcwUVRNVUktX1p5clJ6RHhremN1MUJGMms5QjRIVldCN3Z6Z2ppOEtaQ1lEbU84dXJyZGVvWFFPMW5sbldIVk5TVFQzeGlz?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
+  "publisher": "CNBC",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPS1FaTV9BcWVBYmlFR3lmQ1BTUFRYVkNlNTQtNFpmb0p6WVl0MXBBN1FnMVMwendEenNxVUk3ckVwdlVnZ25SU0VyZGh6MGF3emFtS2Q4a09TblV5Um50WFdJSVNoVUVERGFOcEprRDc3TTNpUDRUMmE4NmpWaGxjLdIBhgFBVV95cUxNc0h1YWVhZmRHcHJ6WG5DUEJia3VRQVlvSXppVE9iNllPdXNBNUp1MXFkbmtsTDlEVEQyQkltVC1fWERja1JMQXFNVjltMGFpMXVJdVlZVlNWcGRrLVlHNFhzV2tsMzRBQ0F2Q1hxd3ltWklQNDNta2xEWWRzZUsxcVZ0ZGN0UQ?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "RBI asks banks to simulate over two dozen cyberattacks, fraud scenarios amid rising AI threats: Report",
+  "publisher": "The Times of India",
+  "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPdDVoOTNGVFY5ZVJsYVFUTFd6Ui1NWnBZeWVIMHp3LWFmQXhTR0ZYWWtUdzg2MDFDeXdmOWpVUXNRTmNrdFZxTmMzcGNGQmViRmszX1dZU19mVnVvOVVZVVJhcTMxY2YzQXZtSjZMSVZ2Z2xtOHNGeG5QbUhaX25TSjNkUUtxelp5SEF6ZzFEcmVPTllYcVRPZzJqY25oX3pxdkhXMmZhZ3lvQ053RmNBZTRZOEllSG5CR3RWVmFnV3N4OFdxcnM5QjBoeDJTUGd3eEk3QzZlOWtIV3k3cXJ0dG5uMDFVLXdta1FTQkNOb0FrNy1JTVlzX2RFYTdKcG9GT2NLLTJUVnFaNHhfZU9CMy1iQmfSAZoCQVVfeXFMT0QtaWV6YVplTE52eWRQdmVJaXU2RkZ0TEJNejFFMGpNMlEySEgwVHpNdnh2MmJ1UFdtY0Jxa0tyQko2NXVydHZUdWRwazNZZzJESTRkOVVka2NndjdmUDhzcGJlNEJyUG9GWEZqWDhXdXFxQ2dscE5YbEhuaTlKNWNjT1A5eTlvajRzemhxT2hsUmVKNVIxY010WmQtNHNZczF3M2pSWjl5Q1l3bThRMjZBbzV0QXRZOHF2SEVrM2dPc1RFOUJWeFRiWDVOdFctd202NzlVX0xVamR4ZV9UNlZUSmNXXzlxd1lBcXVaUHNJMFl2LXFUZmc4LVBFWGNDQV9rM3c1dHFEVU5YSUl1WlF2WThVWnRRRWJR?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "As cyberattacks go up, RBI issues 'urgent call' to banks on AI threats; announces new rules to protect cu",
+  "publisher": "The Times of India",
+  "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNQVRWeFJlejZ4dnRXSk45aTRYSTVyanRZRjI2QzhtX1VJRmg1MGVEVGVsT29ub1hhMTEyN181dWk5SFJmLUlGNnNQb1hzQWZwc0FNa01CYnJFdUM5TXpWT3RlLXBXUzBYTzNJZDJDcUpQcjZHYTR3RVAyN2ZjNzZrY2JOSzlaWXpJaFFXX2JVUnJybTFiNHEwT2V6bnVvQjY1WnRxU21VV29wdDBIZExULVpGTjR3Q1E4Zl9ybDJqVHNyM1pKLW0xWjJjOENUYXAwWUdxNTM1a3BVVHJIS1FUNi1nNWd3WXdCNUEwbldZX1VmNGF1UmVpT1FpMTJzbHJDbzlJejBnR2MwWGNWYXowYno4Umdzb0hJR09F0gGgAkFVX3lxTE51cV9DUE50MjluN2kzY1Y1UmoyME8tanJONHM1X1czMGYwVjVpTGpzakpfZEVrTDFHalVMeGJaeGtUeVFMNDBUMEx5d3hNRWFJaDdhXzRQTDNmdVo5enY3YU9fQ1hjejc3SDVYSUpSTFpvb3hhNzl1QVljQmdpRDlvT3N6bkhLTzlIblZkejd0SWNxOXVPZFVfZzM3YldObklrbnh4VGJldGp0VkdhdFRSY2NGaWZuY1VVdjRJeDU2dFdva1VISFkwNHZ4aEZGVlptYUJFRXZqeXcwTDRUVHcxNzR5dy1JcnVLTjlydDdlNFdLVmdweGd1Z3NuS0FQMmtlaWNHME9TVk11dGtKNDVScU5ieVNFZmtMWTFPV0YxdQ?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Bank of India cyberattack drains Rs 5.22 crore from 67 accounts",
+  "publisher": "Free Press Kashmir",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUUlmM1ZSZlNSMTVQR282cGY3MFM3X3dqVmZiOXZCbUJtRktDQnFGaGNpckx2T3VjVGdEVVZtR1MtLVAzUjVoR2R6amdOZkhQQ0MxT3ByTXQyY1h4UTJzQ1MwZGNFU1JmNlpWcU9zd09XZGk1Mk9NU0xBRUxsaEgxdXUwblJlYlQ1UnQ5WXVsZ0ZJZW1BVjdYSUhTWGdRaUJWcDY0U1VocTnSAa4BQVVfeXFMUDM5NkJhU1Baa0UyNVRKV0RyRk05SURtSmkybXAzc3htSGZJMUdpUmdPUGNyWi11ZmcwZjhDekticDZ4bk9mQ1ktUzNlY0VsV3BSUVlVR1FOTHhUV1VnaERYN0VMdjJDMmJLamFWVXBreXJpcmhmNkxQY1V2TWFjcDluWmlYblZvZ09aQlVibWlMcnlsT2ZjRkpSNkNGSEVFelZvZDNQUVV5VUgyc2p3?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Has your bank faced a cyberattack? Government reveals RBI rules on customer protection rights",
+  "publisher": "The Economic Times",
+  "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNRWtLMXJyVHBHck53c2o5YzZMVEhEc09jaFhDTEhJU3NObWhpOFdyaXBtLVIwOVJBUWhxR2ZJRGhvbU5Kc1htcUdZQkFsX2s3UG9OdWpqemN2R09lb3RadklwS01TX05iRWhRbVN3Z1RMT3g2NXFWTnc4SVV6UGtvN1ZEbGZMczZxRGRsR0JjeDRqZnV6cmpWc1cybEdwaG1KZGZvd1VueXd2RHJTR2lvMWdDNGpveWxBRkpQZUY1VEV2ZWd4ZjI1TTEzSE02TE1xdHVCMXNVQkM1WkFNV2VoMDFJc2liNEdscnloaEdTRdIB9AFBVV95cUxNNk4yaWlvMFc5R1dSWXZjVEhwb3hkOWxyRzhxZEZYWExtMm1LOExIVUpuaXo4b0xzTC1adFg5WTRRTHA5NVoyZ0tYdlB4N3VIa182ZmhJU2lHUVVTN1pYZllnODhmcFJWZVJreS1LR0NMZ09IckpMV29NU1JncWxwRHo1Z3RNQTFaVXF5dHkxU2hqeWN3Mmdla2RxWS1zZ2pXZXNkdVpqNkhjVzN3YklnTGFfNU5xbU80dHFvZnNWcXdoLXRERS1TWXRPWW5mTG94SlVlOWlQRXpOZDY1VWtkZ19HMkNaa2xQVGFPZXB1bWt5TElC?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Jio Payments Bank detects cyber incident at vendor system, says no material impact on operations",
+  "publisher": "Moneycontrol.com",
+  "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPc1lFcDNCX0pQS0ZTV1dwYXFWT1pVbHhrMnRSbkpHSFNuVDFiRWtMZXVmVXJiWHZ5R1R6RlA0V1otc2pvSmtjMEpBTGJGSHhMeDZ5TmZWUE96VXprbWVzNk9PQXZld0lfZlhCU3NZNEZVN3UyYTlQRXBDV1M5Z0FMaGdnNEkyeG5Bcmc4eDlWSWg0aUlqWGN3MEsxQVNzUDc1NHlyc0RfMWtOQ3o2UXlzRnM4cmQ4MXNQQ1QwVUMxaUNmVERsenBqRzd6R1ZfVXM2VGc3V0J6OFRIWjUwQnpMNDZOczR6V0JSNWNrUU1qdkM4QXFv0gH6AUFVX3lxTFBGeFBBVDNKYWxKeVdiNWlhWW9QWS1OM2lmSTBlNlJTaFRub0FUN21JZFRGaG91ekRWU3hMX3o3dWI0T0F1V19QOFFVZ2tXOVlqSDZZMzZsMzkybXJmSVNXOXlLMkJieDhQQkcwVWNwbHN1bDh3TlBWemFId3ZpemU4TnI2MUZ1Z2NfYzhXY0o3dXRCcXB4b1FIRHpFR0d4U2FON3NTQVloN1NSUGRhSVNYZkJFb3RxMHhUV1lZMEYxN1VsT2xOT3AwRzY3ajBSSndycjZRR0hwX0xvNlV3ZGRhSVhSaU5MamlCeUJvakd4b0E5SE5sUnN6Z3c?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "From Axis to Kotak: Indian banks that reported cyber incident in December",
+  "publisher": "Deccan Herald",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcDNqQUdzczIyaWx6czR5VGRrX0FMUFVPNFkxOHBDRko0N1g5TDZXemFZbmhVbFFDb3V3c3VHZmc4cldkNmlmeUJneUlpNHRQR1l1ZDNIWHVxdlRfdHRnNl9mVlYydkFNMXFOZ19DRVBoVkJCbWZaZzUwTXRJYzdpZjY4bVhEYlpwVUp3TkZVT3hQWmY2R0h3cDFnMWp2SmI1YzljekxEOWc4ajlpbmJLZlVKXzVBTkcxTFE?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "RBI Asks Banks To Simulate 25+ Cyberattacks Amid AI Threats",
+  "publisher": "BW Businessworld",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxON3N3VXk4TkNxRlEzdHJFQ19hajdaQVlKRjR5TDNFXzRUd1FXWGlxc2FTNVVtcFR2eDd0WDg5TkhSZ1gxYlJSUnZBekNlblRjYjg0TzFqSUxna3FkWW1oVXREb0VKWUlUQ2JxSld0aVlRd25UbmE4SGZyWHRqTHBvUjRHVkt1emVCSllud1ZHdkRNLUtJMkMzX2VXM3FVemtUX1d3UDZfTGNBR3NjRkNxOEpNRVE?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Jio Financial confirms Jio Payments Bank cyber incident on Dec 19; corrective action completed",
+  "publisher": "CNBC TV18",
+  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRnBpMUlCMTJRc0xuRWR2TVlFRXNCUWZkcXhHdGh3Q2VmOFdGZmlzeFJfaXVXa1NsSG14MThMSnZXZDlVNGl6bktyU3B1d1dpWVl6REJWaVdqSjdNUWNXYUZka0FpYlFtSFB6NkkyMlBIRENUU0lIWjZQX0hyX1FoZWZ2cGxMWmNnUzRfQ3o2VE5YQ0N5VjV6OWVKMF9sMFRoZkhQdzhpV1lfMWlRM09BWW5jdmNfTkRnTXVPVlVtTzRpc2FvZ2t6SDJpNnZuS2vSAdQBQVVfeXFMTXpqWlhRbUpFVHM2Tm94RHBGTlNNXzV6SDhiVnpLVkF0bnZsRHk1WGFMTWNnaFNab1dTeWMtdDRSb0lWYU9pSnZnc0ljeTBqQW4zY3djc0NBelYzYWdUeFdoSGN6Zl9ZTzBXTEUxY2dpUjBxRzE4Nl9QcnI2a3RaeFMwUHFETEZZMVNkUlljTW1PZkJDZks3eXZkbm01blQ5a3pTdUJ5LVdoWEZYTmtCcHB5bkJwWV92cXNlajZadVVyWVg3MXVnMUt3eXV6V0JoX0F4VmU?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Jio Financial confirms Jio Payments Bank cyber incident on Dec 19; corrective action completed - CNBC TV18",
+  "publisher": "LinkedIn",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWHU1dXYzZVlVa1gxc2oyZHRkMFlHVXowYmZWdmlkWFNmQVM5X0ktTm9ERWdSN2R1dWxsVGR6cl9MeHNsNjJDdEVjQUpneE9YSGc5b3NEc2dCR2pfRHBsSnljTmNoLTFxMXRNeUlXQXRrc2ZPY0FNaVdReUVKS1FUZlM0N05GZXQyc1RSNk9sdEtVUGY2aXBfQUhFYndQUENfOVlEY0ZEUzJmaGZac0dZeWY0TEhwQQ?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Jio Payments Bank reports cyber incident at vendor system, Rs 3.63 crore fraud alleged",
+  "publisher": "The Pioneer",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWXdxeTdIcjUxbFZLQmdZSlk5OGpCSnZXMTFfRmpPZUpiclZkeURSdUVNc2RVTGJMWl9uOFNSZ1JEQlVvR2VTZDRDLThOd2dRMjZuaDZjTGdGb3MxQ3QzOGM2N3F3MTRhajZSUXgwSFUwZ2tibnR4RXE2a2IwcHpHNzYyUFYtRXVaZjB1X3o4RC0xbnc3SDllb2hSa2N4eUdqNVU4cjBLTVNFaENTMmE2a2lHdzlqLWkzUGdna9IBygFBVV95cUxPWFZJa00xRGFZc1h4eFZwaTBMWC1aM2l5U2p5T09XQWMzTHUwQkg3UDJkVFNhRXBfUlNORENpc2hMdFZBS2lGMUVFbkJGWWNLWko0RWVQZ1k1SS02R095ODhvOFFocGw3azJpNnpwSlVnUlVJU2l5TThDN0R3RlVhekswdGpMTWtXVW5ualFEb3BGU0RmMG8xeWtMeHFESmEzalhiT0c4WnRPX29lMzNfVWNBRjFFM2ZSeERQbzZwMnJFekJicXAtWlB3?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "OPINION | Cyberattack wave exposes cracks in India’s banking infrastructure",
+  "publisher": "The Week",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOUhkZmFkYlZ4YWpjTXdza3VtdGR6SHFRSkJTN3BfeTE5cjFlRHJBOHRvYkg1S3VDUndmdm1Ya2tWYm1sWHY3YkVleTk2UmxQb1ZkZzFUQnZhVW9lZGtMWi1wWmRWbUtHZ0U5OUEtcWc2YTJIZDZVSWNMYl9KZXdMVlJ0bzVPZTZqYzNUMlRtdjJncUlJV3JKblZScFJORGZwNnBuaDM0Xy1IYXNZaTdtYnl5VkwzaHhLQnRGNWo1aEZoT3PSAcgBQVVfeXFMTzlkMnlDcFBGNXo3d1huYl9nSkl5VFZ4YUtUQTkyMzNyaDFGRHRudXNYYWZKNU9UR2lHRXlIT2ZMR1pMT1MzWUVXMklTZFc2UFd0MWQwaU9oLUowVUFSelNPUHNoWjlIaUYtYy1fLTMzcVNHS0dLa1VvSU1xcGlIUG43MGcxUDZZZURzd1RubXVHQlp5bWk3MWY1XzVjWS1TSTZHX0Q2UWdfTVZucjRqZUZKV05zZmQzZW1JUV9rUTFnZUVyR3pWMGU?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Explained: Why cyberattacks on Indian banks risen in December 2026",
+  "publisher": "bfsi.economictimes.indiatimes.com",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOU2JaTjlpUElFMGFGNXZtZVZvbmdyYy1fWUl0V0I3cEdMMkFRdU9Cc2xyakpGaTYtWmN2TG44b3RCOXExajlsTnBLUlNxdXVZX2tXYVdWYVI4b0xhZ1lEN1RxQzhNbzZ4VU9RUFQ1a0hWMFBmZDN0YXlaVEtsS2ZHR0k1eDB3UmJkWXc0N09oM0o3aDRLSUFJOVYxNkZxd2JzcGE3bjF4c3FVTjg2MFdTWDNkd2NSM2h5NTlCSWUtSFBJNzI20gHKAUFVX3lxTE5zZjY5LTlWMGRwcGhBQmpIdUhWeDB1UWtFUi0yblFySGJacVE2T191RG5TUk5KWXRyX19QY2tfQ3FrUnN4b2NiUmFlUXltODBUWkRMREhtWVE1ZlZ2cUNYcGJXRlo1RHU4WmNkUXhvZnI0TGlDUk9rWkxOMENfWEUwUTdIYS1EZTFMU0UtQ0UxTHktZ1ZMYlhleDBkMTZxTVpNbl9DT09USGl6X1NhSllRMmFsdjVERW1ybTl6eGVuT2g2TF9NWlZlV1E?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Around 70% of surveyed banks, NBFCs detect AI-enabled cyberattack attempts: RBI report",
+  "publisher": "ChiniMandi",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQM2hJb3d4ams3UEx5NHRWWUFhQmQxbXhiWEVuRjVXcDdYLUNRcDVhYzNXMW5Wa3lDYW02RWRkU28xdlUxYkJ3RHoxbTlYeURzVHU3QXZwdUstRUMzLUtlclRMaTIwdDNZVmJ0YlJOSWc0SUpNQ3BfTDVwdU15am91YXJCb1M2OHVtMHFFSU9Kb3JUekdLRlFIaHNHS21kYXdOZzJNRUZiMTRxcGlyT2Q4Nw?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "RBI Asks Banks to Simulate 25-Plus Cyberattack, Fraud Scenarios to Test Defences Amid Rising AI-Driven Threats: Report",
+  "publisher": "KNN India",
+  "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOQ2dpQVp6cm1QUm12VkpLZFd4V3FmUll1ZTJ0UVJCUGZlQnlmaDBHYng1TFR6ZFFqZExjUnpRa21QYk5qVWxVX0xsdFNvV2lraUFKb2NQQjdyMVJ5NDVzZTNsQmZmd2NXVExnbkF3a0ZIZjhSY0JUbV9fSk96bUt5MWVYcDhUOTdEVXFpQnNVODFvZ3l2TFNYU1hXckhyZ2NuLUp1UXotOG1UdWFkOXZsRXNvNG1RQkhuWU82VFVZbmEyOHlsS2V6Q1hGWXJSS3J1alpKU2YtTVpZelZxNEUtRVlONWx3eFhwLVpnN2p1a2lKc29VcUxB?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Vendor system shut within 32 minutes: What Jio Financial disclosed on cyber incident",
+  "publisher": "The Financial Express",
+  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOa3FvOHRDWHF1cEdwSTRZNXJUb19vU2JWSWRWU09Obk1teDRTM0kzOERMWEJGVE1WMldRQjIxWHVUemdaby1ZaktILU1MZ01oM01DRW5BUnFUZTRQa2t3OGlMZUU0WVlyU2VaTzVGTFgzS0U0RDNUMmRsQmVEemlPQXlub1hHajhXRXZsMTZiMW5Qb0xiRDhBN1FsbFRPVGZ0S1hJaENaRjdvS3FkaElJSmpmcFd3emZGZGpPYXphOENVRy1ZY3hGVnZhZF9aTmpxQ1dTVkh30gHcAUFVX3lxTE16aTMzS21MT3VMTkphWVdRUDhCaUVwVGk2TFhRYldvZ0ZHTGpsZXI2YTU2VnZiZl9iVzBxU3d6cHRsUGJJMnZidHFfMnZEQW5LVW11ZkN0Si05R1N1YVNkVVNtdms4ajN5bTZhQXBVQ0x0SHZWckVhSTVnZ0IxeXZlWEdGLWllVjVZTExPMFFrQnBoa05iZXNEeVhXemtyZ0xKSk9ZZ0pRclZVM0xYTVRqZmVxbm1fYlcxcE5nMklHaDlpb0pheC1LTjMtQmpnMEpwQjQwbFYtNjVCRHY?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Jio Payments Bank reports cyber incident involving third-party vendor system",
+  "publisher": "IBTimes India",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSEp6WldYaHBLMUtlbnM4cjAyR0hRYjVZZWZjdnR5NFQ5YzJNdkxVVU4zaU5BYWdSdWJmRHpMQWRBeV9lczBoWVVqSWN5Ry1CZVFhdld3Rm8yNFlubGJrdlg0YnM3aVJENG43YjA3TlVtWUdLN0gtWUdPZHVXaTBmRjNuNEVNS3JQMkQwbGJqcFFqc1VEd0lXekhSUWdMbTY4Y0oySmtLRWQtOGptbXc?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Jio Financial Services flags cyber incident at Jio Payments Bank",
+  "publisher": "The Economic Times",
+  "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOaGZHMFNKSnl6QmFhR0NPNUJ6amNfa01MbDNHYjFkSThQbGJGY0FqSlE5Qi1NczhDcWJyMDJhMmN2MkhuOW05OTdtR05NVHBrdkx4ZVY3cVZWVnNLNVdxYWVqZXllTEdRaVhRZkdEMy1sQzVGMmpuVmh4UlJOZnFCNjhQbDc2M3F0UUVqYkRLNDMxQkVFeDk1X3VrcTdXclViZXk0ZVN4UUNJQUZsZWpYV3pFOWhHTWQySl9fQ2xpQ2VCNnI2MHRDT1QxU0Y3aVo1WmRqN0hfWTFOLUNzeG5GZE4tc2Z4SXdOc3RkcXJSSlFlcnhBSmpCMGswUTBpRUk1emFPcUZaVm5hZ21JeHowSFl30gGXAkFVX3lxTFBzazI3THVwSGs4YXNjQS03M3p6RmswSXJnX3FkUUVtUTdCcGJhdmYzT0pETDhqNHNaVWFiTGt3OGVpcHk4SVUwV2ZQTFQ2VlZkS0VPYzV2SVMtZUdYTUZXcVhKUC1vR2ltdkxXR3YwYUl0WktOWmlGUlNTalF4SHEtdlA5RXZNWUE5OFNhSVY4eE95YnpMeGRPcEx4LW00MWxQTmppUlhweWd2d1UzUUUzazlRR1ROS2FsZzZ2MHA1TEdqaXl4SDRFelBQelA4dk56bEdFclV0Tk5ucmdVa1lPX2NKSzRDdWROWXBtRUxIUjlMXzJwN1BqYW5nbnV2eXZTcTNnS3NtanpFN24yVGlILS0zLTV5dw?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "RBI mandates cyberattack simulations for banks as AI threats grow",
+  "publisher": "Exchange4Media",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRmk0U0dBQlJ2QnRBU05fRVN5cnBZelQwZDRQZ2QwZC1hdHl6VUpCWTRSZTJYUnFDeTNsbEhaUUU1d2g1NWVxMHVXSzAwaWhpdk5JTkNMOVdHUHBNMm9uc1JLZFdxNm5yX3RGcUFIWXYxMWJfU3JMY3FOVGFaOHgxQTJjbnB6TEt4RW1rWmtWNGN6ODBYWWNnRFlKODZwb2ExMllQWlZXTl9sSTItV0V5RkNIVk5sX1Aya0ZhZzJhZ3BnX05w?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Jio Financial flags cyber incident at payments bank vendor",
+  "publisher": "Tech in Asia",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVkVtanZQTENlM2NiMHc0RUo4VGM4azZjYkJ0b3BKTUh1TmFYWEVRdGZOeUV5RmxEUTQ3MUpmSFZuNl9jYXUtWVhUUDZrY0dMVU9VODZidE1FNHRoQTdXMl9nMmpxTFFoVkZwcFh6QTlNRk9UUGpOUkZXbFBxSlNhS0lFbTNVcVpSWUtmY3ZobVY?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Bank cyber fraud wipes out your balance? Who is liable and can you get your money back?",
+  "publisher": "The Economic Times",
+  "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPaDRsVVl6YnZLZVEtSGFUYWtIODFHUmV5MmlBZVl3ZlhPY2JuS3VGdEdkZWZndXlWbDhhQ29fcnJDRlF6d1Q2WC1EWWZ5T3lkYU9JVDRuSHp1ekliZ1NlMEp1NmJhckFiUTFSYmJjX29VdWwzRGJHZE9PWkl2dEg5cUVkaFRqRWo0OVlib3pCQlpaMS1kVlEtdm5kQnI1RmE4Z1RNd3NBVFdaQ1JFWlV1WnZPN19oWjdXQWZGcFZYS194U3RSWVp3RG5PTmVTckpDVVVzR0xlb0pXemtlWFUtdEtQczFCMks1NWNkdlBPNFdEZXA1WmpOUDVaY2FLOEdqRWhGQmR5SW85Si1xdVBGMXdpbHA0SW9NaFZOZUZXZmVOcTJj?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "India's Jio Financial Services reports cyber incident at payments bank unit",
+  "publisher": "CNA",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeC1yUFB6RVZvODkyT0c4T0ExN0J0SjRQUlFnSVlXZGZKSTJfWGtseWV3TFlGaVJkMVhLUU1TZEhKaF9zeF9WM3VGM2d1anpRZGFyd1Z6TlZwMzFKaHhGVk4yUDJFMGNTU2R6d2tiVS1nVEloMVNEWk96TUI2RHN4WXNnSjVwMnJsQVFXOXlzZG9ZTzVmd2RVQjRZbTNCdGRDZzFOTzBDUFhTejQ?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Jio Financial Services shares hit 52-week low on confirming cyber incident at Jio Payments Bank",
+  "publisher": "Upstox",
+  "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOaHQ2clVZOTVoemFtandjR1VRV2J4SGFsaEFEYlBKU3hmTlh5ZHUwQUxJWWthZEZsVFZrMkNkQUpaa1ZwNE1mak90X244T09vQkd3LUk0bXRHbnBLbkp6VmQyU0d0OGR3d2xuX00tblI1NzNUX0ZvUWZUN3F0UGY0dl9kNzhrMlRLSmNwdXBwUEZHS2ZQR2FDV193SGg1cGo2bzZmTlQzazQ4UUlIdU1sb0N4Y3N6ZlFiTThWVmE5MkY0VFBaRTJBeVQ1dEhxWkplRlJmVkI3Y29aSXJ6VG9JOXU4SXJxSzB5VlE?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Pakistan banks face cyberattack threats: Are UAE expats’ savings and money transfers safe?",
+  "publisher": "Gulf News",
+  "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQaE9oZ0cyS2Z3MlJDcVZaSFkwVzZ3WlBySUJORTFKUEpfM3NHUVFLYXhoT2YtSHFNTHBVRU0wZFh5TVliQjVZM1pZcU43dkR5RXlMMmpDTkJxV3dwaEJhVkZiNGtmdy1NWGpjMFFfNFVrSTVIN3VqdnZ3YldJd2NUYnpqV3lqbHZfWm4tMFJ2b0tPcEp1TG1iaW9DUTdZbTdIVjdmbERrY3FSYURJdmVCVEtBWDZTMHUxVktWVnlFei1NUUR4UzJtZmRWRGNFSjJYMFVj0gHmAUFVX3lxTE5jQVpUV3BEQVdzR0hmcVVnNFBKbnUtWmJ5cHFYQ3FBa19DTGJqeHk0UFV0eTA3UFRBaWc1U1BnWEU3Vk9oR2pDWGNVUzRyeTBjdWZ1Y1p0N1ZuNEhsN3QtY3o3dFY1RFdXdmZLZ2hxQkR0SHpiSzk2Vlh2MEFMODlRckxkUnZTZ3VoLW5LVGZwdWRndTlsLVQ0V0NOVlY5QzRCVFpzYlU4RlJCMko3WjZOcnJBVzYwZUFaT05fczlxX2JVVERsdjlZQWZIdTVCSk5QamU5MmM3NGptNUdhSEdtY25GNlln?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "2026 IN REVIEW | Cyberattacks on India's Financial Firms Doubled. Why Did Losses Increase More Than Fivefold?",
+  "publisher": "Open Magazine",
+  "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPd01hTk9kQXNSTmVXRmZZSXg3eUtlSzRISHJaUlJsNEZPaTdSNW1SeVBZcTJTTXJwSVdmOV94elJmdHF4N1N1bENCX3NPNDBjTk1ydjhfcVRFYzJjdWh0dGh5MjJScUpETFJZZjcyX29oQXphY05FSnc4ZkVYaWhoRy1HenNTVk9VaGlieGpZaVVRYmlSVUpKYzhnX1N4dVNCMWlfdWIwUFVHcXNmUnNZWFFWMEJsOW5Pa29DVjl5TUF4enhIMDZHMDlkeUpDRmY0YmlGZWNNbE8?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Jio Financial flags cyber incident at Jio Payments Bank unit By Investing.com",
+  "publisher": "Investing.com India",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSFJEeFNjM2FuMkU3b1hnMElSMEFqckN2bHZOR2IteWZUY01HRHdQeDVYQ1QwZlcxUlY1RUtHeTRGdmdKMkItd09jc0d5NWw1alpPYTF2RzczbjMzUExiTEstQTN1cjlLWU80SEpsQXNWdk5INUlFaFRfV1dNU285SHp6b2tDVUxnMHdaaExmTFlhRDhMWlRTbGZ2aWxzM3VsRXdTSkNlOWNqTjFLT2tMVEw4dktwN0h2b090YWVn?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Bank of India Cyberattack Hits 67 Accounts, Steals ₹52.2 Million",
+  "publisher": "www.tokenpost.com",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBkMTdOX3JRUEQwRUE2dm5UWVc2RnZPVzJIeDE3VWZDWHN1bFBsRUFiYkxSa2ZTZDVjaDltSUw2U0ZsUXV2ZEdVd2FhYzRjelJBLWtSSUtYb29iYmc?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Jio Payments Bank Suffers Cyberattack, Hackers Reportedly Steal ₹3.63 Crore",
+  "publisher": "GBHackers News",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9XVWJFVUFuQkhNdjV1WWFPM3BJQ1BHeUQ0R2t0MmxWMzliMzNPNHp6bVVJOHRjNDF6ZkR4bzBNcVVyNWVuQVQ4UHFuR2h4UWs3dmxQUnRKQUJpR25nVE11Ui1GQnJYQzNXOTNoQtIBckFVX3lxTE5adGtKNUFUVUlTX0ZfbW5wamVISnNIWUtKb1d5SnotTkhBSHdKdGxMRFFwTDl1dnJZMHJuUE5iQmJBd1FKRnpsVFRaSGtYMllvNGhWdHp6a193elRQWVVVc3BiNExoNE1aLUlranRjT3NBQQ?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Jio Payments Bank Confirms Cyber Incident at Vendor System, Reports Unauthorized Fund Transfers",
+  "publisher": "Cyber Press",
+  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE41Qzh3NU81eXVnRmFESE52RGw0OGZOdWRWUHAyOGJseE5IRzNnbW5QQmVhQXNOOEgxdEk5QllJUjZXSFNGNEhjazRfOHktbEVnSU9sNkgwTXZYYmN5OHFsN1RKc05GTTVnbVpyeXczbEZ3TlnSAXNBVV95cUxONUM4dzVPNXl1Z0ZhREhOdkRsNDhmTnVkVlBwMjhibHhOSEczZ21uUEJlYUFzTjhIMXRJOUJZSVI2V0hTRjRIY2s0Xzh5LWxFZ0lPbDZIME12WGJjeThxbDdUSnNORk01Z21acnl3M2xGd05Z?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "After cyber attack, bomb threat email sent to Bank of Maharashtra headquarters in Pune",
+  "publisher": "Nagpur Today",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOLVpxRmxESnc5MXNXMDd5RTVibFllNlIxVnd4MG9jb0s4clFxYTFiOUNjU2hhMjVVSmdocXBxSjhLNXprV2oySzlMbDNKMmxUbEVidXJNV25ENFlDbUJUMm1KVHJNZUNCaVRLU0k1YnhOdHZLRGIySzR0blh5bXZvOTZENk9udkNRaVdURGlMOThZX3d6ZURkMlktX2RvQVBfTTJFVlpsZG5xUjVMQUEwUzRnYw?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Jio Financial flags cyber incident at Jio Payments Bank unit",
+  "publisher": "Investing.com",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOV2ctclAtdVBVdGR2WDBTelVyNmUzNldlcDBQVnpEZUtHY3FLdWFLZlA2aWdOTDVwbnlHRkRQUkFNTTFsR3k5UjNyaENiNGhYN3VIek5nZXA1WFJ0ZWFiNDVnQ0hJU3hIM29iVy14OTVwOEJZRU8tUUVOU0dGRkNBTTlEUHV3ckwySV81MWNLREprVzlxd0FMcklxaXJHYlZobXFKV1dwc2VwczdIZ1hKMDJSSUF2VVluelhqYjh4MA?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "CaravanCrawler: AI agents refused banks, then hacked Exchange",
+  "publisher": "OrcaRouter",
+  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNaVRwSG81dGxWejRLYlpaX01VOWJfV09LTUR3TkVzbWExVU5mU0dZdlN0QndPYWtnMWpCNHV4eWpJckpVZThiM2Q2TUtkeVM0b1VnUDhVTHN4RERiNUJuUDdQU1pwVVF0bXJENTBBazdJNHIwZFd4eGVlYldqZ0IyOWFBYUNudw?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Bandhan Bank Cybersecurity Incident: Lenders Face Rising Cyber Attacks In 2026",
+  "publisher": "Rediff.com",
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTEswLUdiX0VsbkFxMmdYX01fcUZmeUJGUkVTYkhUb3pyX0V6a0ZDRG5pVzEwd0ppenRJald2UDhQV0ZnbDluR2s1N2ZpNjRJaHhBQnVWUXhGc1pFVDBvbGI0ZmVvTU51WGJOMlExUm13V0d4dlB5ZUo4MmhBN0pZOHl4a1ozb0RqRWpydkkybzMyTV9oUjNQNDh3ZHU2STRZYlZINkNVNU9TTGh6SVdkTS1odUJiV1R0S09Bczh1MlJkdE5ubHNkTg?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Jio Payments Bank Confirms Cyber Incident After Reports of ₹3.63 Crore Stolen in 17 Minutes",
+  "publisher": "CyberSecurityNews",
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9XcDFDY0hvTGFpalhLRHZYVVI1LTRiTEkzOVRic0NWR29CajZLU3d3VlVTWGx5Q0hNNG50dnpZZ0FYRkplM2phRXgyLUJ1T1l0Nmx2dXR6dS1aZ0VRSEhOZ25Jb2NYcmUxM2VzOF9hc3fSAXZBVV95cUxPMF9lUWxZS3RHbWhIczdEbHVPaFRmZEh5YVROV0tOOHdVTFNIRy0zbldsb3pja1RfeHk2VlR3NG5IcXpkakhTVDRfbFYwRXJzSnlQOUxLQ2xrOGxuRXp2a2dVb2V3ZFZNcEJEYkNHSzZYZFNYcU9R?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Business News Audio Briefing | 30 Dec, 5 PM: Yes Bank, RBI Forex & Jio Cyberattack",
+  "publisher": "The Times of India",
+  "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPOWJSbHRtWXktQWktcWY0SUpZY0RnZ3gtSGRYdHU0UHgxYUdiZjVMSjdOMWVkY3RNWDZJa0pTR2FYcFdRT3B5T2o3QTRrX1JFOFZZOThTMjEyekpyQXhrR2tISVgxYmIwZTNQdjRQa3ZGTTNWNnh0NkgyQ1VJQWZMRUFhQWp0eC12S1ZuLVpob0hvV3dyaUhrbGZvd2RJMl9WT01tRFBWb1BfZmdPTjJ4Z1NUWE9YWmJrM1g5eGtsMjMxRVZvMENCYUhELW9KWHFOeG1BY3J5RndrRnk0c2lUSXdYNE9MazJ6MnBIY2JXMEtocjlEVFhUYXY3dEPSAYICQVVfeXFMUG9WWHZaS29iR3dQSEFwUDZLTjJySHFBUEd4cjc2U0JQUjh2bDJKWFdqVF85OEdiVHZ0NDF6ckNsZ0NsWGJaNFZwVlZDVFd2ZElOUl9ZRnNUWDhxNG1zZlY5T1UxM3RlSXN3QkNWUnplVWFNc1RMYW1Cc210UFowZHluWmxpaFMxRHdEYm96cjd1QW0yXzFGXzRUbzhiR1BwalhaSm15djRhLV9pZzJOTzFmZmIxZGtOZlZrcktXVU94MTk2bXJobHdOVzgxRnlWc1BEc1QwcFJ2SHNBS2d0X3N6ZDZWNVpvd2V6NUwyX1hoa2R6YTE1VUlDLU9EZUR1dWd3?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Bandhan Bank joins list of cyberattack targets | The Pioneer Dehradun - newspaper",
+  "publisher": "Magzter",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUkJHc3E3ZWlncENsYk91UzNicC1pcXdPaWl3MWNyTHUwekRTSEtjeGhodmdsbDBXNlhlQktfRFluOVZmRkctcHlodGJ1MHQzUDd0djIydXJZLXdBTGRGcEVWanFIY1J2c3lFcWlEeDBPLWhIZFEwbTZISl91TzhmMnRjTlJhNVNQamZoMGl4dDdkNDhaVUpLM1NfaVp5VFZraFZjQk44NzdpMlVBMkE?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Cyberattack at Jio Payments Bank; vendor system shut down in 32 minutes",
+  "publisher": "DhanamOnline",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZW9uNEZmcHVTMFo2ZUV6Rk9zcHlsdzNLcFlwdnJqdlVIRWJmd0hKcW9JTTM0OVJOWmEtUmVDWEJQNThmZFltRW9SWWRaWFlQb3NPeGVfNlZoTEhXcnlGc042N0FvOVV3ZjZ2ZHJIcEl5cEhfMEZSTkZwRi1vdk8zMy1DSHpYd25Vdk0xRlRTZkZnYXlHUGc1RHZtMzcxaGNyckwzajlUTzZVRlpjOGxqZkF6U0ZyNUXSAcQBQVVfeXFMTUxnck9KVFFIWkVHTGxBV0JJa3JMcVFGOU91d214eWlfWTFSLTZqTF9rQmRQSFZwN2s4Slo2QW5Lelh4ZXdSMjNtYmdjZEMyUHNXc1BpZXlRTjl3amFycFdTakEwbUNsOWNjOEhrcFpRczVyX2ZCczQxMzduZUw2bWx6NGgtcGMtOWJ3T01YeWh5TjNocGl1UzhUZUJuWjY2OUtwVHdfNjlMR2ZzcFVEeXRnQ0toZ241cjZOZ3B0X2ZnODVLbw?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Jio reports Payments Bank vendor cyberattack, says system was shut down in 32 minutes",
+  "publisher": "India Today",
+  "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOZElwNUUxMS1GRTB6VE83UTVtdzlpZFI3OUd0OWUyTGc0cUpHR0hRQ0JjcGtPcVBTb3FZbF9yNXdTLXF4WEg4dDFKSjRpdS1VRllkcnFjcl9US1NuenhSS2pzQmRVQlBOemNyX3RodV9lOURNdnl6RWpaU2ljVXlzRGQxcWlabHU2S2VrUlpHQzR2ckROR1dwb3hWdk5aMjJteDhsc2RKZ1hwd04xX2pmMU1Xd3VlRHBzNGVaZW1SR1p1Y3c2QjlvSS1pZkVwd0ItbUZMVUd4WEJxOTNtUkdwSXJLZXBFQdIB6wFBVV95cUxPS3gzT3B3WFdNeHFOdlpCT3dtcjNWVEZ4UzhYVktuSlEzY2RyUkRiYUJsNGZpVWZiY05PNUtqZWlCdUUzbk1FNTFKeHVuNzg3VW1sa2o5VDcyN3VGSkhwM25HTzJkS1RZRVhUUXRPTjQ4MUtaQVdESE5VaFdXRWYyM2RoWnVCVHdFcEZvZkVSRnZDSGItaWtPSkh2TXltM1lGQW5KdWpJTXRxMVVETzN6RExZR1JFN1ZaUFhTa2FpOW5rNFZnandRaVgwcHFKSURtTFF6a1pWQjZiUzRDM0kydE9lSGkySzRyYjgw?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "₹3.63 Cr Gone in 17 Mins: Jio Payments Bank Hit by Cyberattack",
+  "publisher": "Analytics India Magazine",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbkpWNjliR056cDlYbkh4RmV5MzFQOTJ4WFVjWW5IRWg3R09zeDI5X053N1lJZXEycl9aRGJ2a2xFa3RpMjBtNS0yMndjU21uYXpzX1VjRExKTWRqLUt4TGw3aEJ2UUllT2staG11ZFplUWhZTWp3UVF0cjJYQWJVQ2p4Mk1LQklSd2RzOVR5MGVfQWJSbGhOSGRXaV9Fd0FxeUpKNmNVUVZTNVU?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Could the Next Financial Crisis Start With a Cyberattack? | by Hidden Macro | Dec, 2026",
+  "publisher": "DataDrivenInvestor",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeDc2SEp5OF92UHZmQzYxS0diMVZCRm1pa2k3ZDEtcHZfanNfbEQzNjFhV193Sk5yZmxSR3FXNG1pMnZaLWRSdXg0OG15UU9NMUU1RDlaaTNhT01yeHMxOUxkSHpYLXVOeEtuTTByZkFGUy14Mkd2a051V2NxR2VyVVIxUnpVVTBMaS1NWVMwVmllNzNjQTI2LXZoWTNGWWE5eE1uUFh4T1F4Rms?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Singapore Banks Will Compensate Cyberattack Losses: What ABS Promised, and the Limits That May Change",
+  "publisher": "https://www.misslobang.com/",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZ0tLdVZZUHNQbkV4bm5tRHMya2NGQXVYRC1YUVhBMFEyRHhaMWpyUlFNbFFjaERiaHB1RDRGWmE0MXl1S0FFVGJ6cVRFNnFoUDlSQXN4bEt3TUtTSmxqX2NvcFQ1NjloVThaeHVjdmsyeHYwcFMtUzRfcFJ4ZF9UOGg4bXhUYmo5S1lib3E1cjg1QU9fbDBNRw?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Neoness: cyberattack and leak of customers' bank data",
+  "publisher": "FrenchBreaches",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaFRmZEIxZmFTa3lvb1lUOWVEZ1h5dkZBTllibTFPVUJrQWQ4bFh6bjlmOVVXbWl1ZXVMZ3FwV3h2Wm1sOXdyaGJEeV9rVWdjc3hkR3AzYm1HUkJMczNSeTJsMWplVUI1Yk12amx4WE5LN0NZS0tFRkVmTHNpc1J6aG1WVjUwWWZrVU1hSTdqTGx4cktTNng0?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Bank Cyber Incident Reports Surge, 80% Directly Target Systems; HKMA: Services May Need to Be Suspended When Necessary",
+  "publisher": "BigGo Finance",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1fbWgtRmZlRkdkdkhPS01naFUzVzRYWkl4NUp4c29RVERvdFp2VmVpMThEMmpFbTE1SW1JSTBWQVVBcHYtY0N2QkgxZEtmUGxhVGtQdGlucXJfS0VvdkNpNDNMWVFyeDh6SEx6TEJpSVd4enh1Vmc?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Jio Payments Bank suffered a cyberattack on December 19",
+  "publisher": "NewsBytes",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeks5STZjLVFaU2diLUswXzNoaEVWV091NHV5WEc1d3JsenFTa3dNUkRRVm00YUx3MmYwNWNWeFFvWmFIdmpEY1FLM1Ewa19PMEJ5RE9KaDd6Z3RFaURMaWNNY3RQcU9FQXo0V29yTWVDek5Ybk43aEkwSGZtaGJzc0ZlMXFrcFY3eEVxMFZCN2JPSWtTMmgyOVI1MEk3dl9BT2Y1MzNKM0lPX2VxenBBaWJiSmV3dw?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Top News Audio Briefing | 30 Dec, 9 PM: Indian Banks Cyberattack, AI Job Fears & Tata Row",
+  "publisher": "The Times of India",
+  "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOS3lIVU94NkF2cHNDU0l5Q1ZFWU9wemJCbTFvcC1UT1NPdEQwbVdWWUctU3Y4NnEzVm9yVmVjalBFdXRrNU5sZ0VrSDA3blliMUQ5MWpMaTUwWWt5TEU0Y045UEsxVjZZcjNrN2dWR2tNLXl4NjJRajJ1MjBreGlmNnhRV1pGTlItWEpkU0NTT0lSSzNFc0NFalFrM1dJbGtsVUJyQkNxNkF1MkFkZ2tqeDBwRFBNb05NaVRYTTZJd1dCLWdtN1NsWGFxUm5mZVVIMnhIeEZJOVNPVWRzbTJ1Zldsc0RnWFpyTVN30gHwAUFVX3lxTE5namhJdk5jUzdaZTlneXcxRDJQMTJUVUd5SnVFeWdZRV9SelFqQTJVWW9GSTJwSEpPdnUtRkNNTzlfT3lEU28ySl9EeElweUxzOVA5aFJlLWllb2J4WHp2N0hrOXhrTWQ4SVlpanZ1eVk2OEZ3cXJJWWJrRFBTd3Y3eGZJU2NSOC1fZEo1NHhuaUVsVWlOcDRvZlJHWUdtNlVFQ0Z6eC1rQnkwdE0yRG5DZ25FeFFIOVZPZmFqc2g5NDRUeUdpUzJyNUhaVVB5RWZqRUJpTkVvbzVhTF9HODZrTUFlLXI1ZGJtbk5iSXJyRg?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Banks Must Cover Cyberattack Loses When at Fault, NBC Says",
+  "publisher": "CamboJA News",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOVFKV1F2T3RZQ043VFFwdnpaQ0xoVER3MnJQNVZLdHR3WW5SV3Vsc3N3ZGtDX1h1WnV6OGdTMUlSUFIyNTMwYWVfTWZ6elBoTklvS2dUZG1yaEVmNHZtVUM1MnJkWnBfSGt5U1ZuSEJfOUQ0QjZ1UlVJRFJXTE9WMGwyVXpGckVrZkE?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Jio Financial Says Cyber Incident at Payments Bank Unit Had No Material Impact",
+  "publisher": "www.marketscreener.com",
+  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPM01kV1l2VTNaZXpKbHhReWI5T2RGNG4zZ1VWT2NSR2tBMDFCWUhveW82bWdzcTdOdlNiYXFkekE3OGR6S2I1MDFzNVM4RWJCMzJDbmJVc2FxYUl0VXl1TEFxdFZDRXowZktNNHFOS2pQLVlKR2czQ01ZYUI2bnhIN1AxeHh1QnUtRWJPc3FYSDBncUFieV9Fc2N1cWxQUFc3MVRtZlc0WXk5MENBTmprTVV2WmY5bzBMNklUNUtBTmdmTnlSMjFGRlF3NA?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Cyber attacks on Rajasthan government portals foiled, data theft prevented: Minister",
+  "publisher": "The Statesman",
+  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNYXZUVGxjT1lIUGpFc1hBVmRVSEJTY0dsVDBOTEw3UHB6Q1lUQVRFM1dqRE04WGJ5NjJCTUFEeHlaX2lreEZOUUZaRnUwRHJYRy1IdC1HZXp5b3lWZGpWTFhpRGxUdzVaN215OVpjZElQNmdiNC1hbXlKQ2hoZU52c0dOQXROOVFxUEJsYVFEengzODR1Z1pqVV9yQTVyTVVabjNOU1I3ODQ0aTV2eTJQYkhzTVpDZ09yaVltZG8wVUFXcjJmdjIyV3lqOWxqd9IB0wFBVV95cUxOMGk4RHpIOWZ3RDJFU3NoUlVCVmVseU9TUC1pT3FRa19uakM3aHdMeXloWk5tOF9iRkFhQktoV3BWWDJJZVNWUEJlT09sc1ZYX1hmNXFPYzNXY0R4S2t1WmRvQjlYOGx3NkpHNWo0QWhpM2tRb3k4WUlaOHI1dW5DY2dpa2pDSDI4TmtMUVFxalhTSEhlVEhvOHIwcHFMbW9PVU1IeG96SmM1X3pEbmVkYlhjZEVLYzUxck1Cb2VUNzhZRUozaU44eUtvaGhTQm1TN0Fn?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Maharashtra IPS officer highlights rise in cyberattacks on banks and evolving security measures - India Today",
+  "publisher": "India Today",
+  "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOMDFEZGltNXc3QUFtaFhFdnU0Nm5DS2s1NTAxamp5LUFQYTZRVURqM3JfVnFTSmJBMWZjbnFPS1pfdDRKYXlJeTNWQ1JUS3Q0Z194YWhOWUQ3M19vSWVleDJZVEUtTG05ODlCalNXRzJweExZMG5Xdy1kTHRKNmdwRS14b1lPOTRBNDRQZEg2clRtWnBVT19lMU9GamMyOXFhbFh0MFA1RWR4SDVscW85SW9RVC1GMl91VnJXN2FtcEhFblBtTS1MbS1QMmpoMV9kRl9rZGYxZWJPamJkQjBEMDVTc9IB6AFBVV95cUxPSURzeU1tT1plOE0zb3lZMjhqSnkxMUdEaVVYcDlWS3Nyc2ktTkhpVE8ta245YURza0RXSmNrMXFnVjFHMVAzVEsweE1Ib2pfQTFSRXprRjE0TjZzQ01UMXdBSjhIQTRPOF80enlKYVVpN3lSMWlQMHdRR3hWdHlqUGE4NEJzcnRhTXNXdnp2Nk96cmVrblViZ0JkNGpYXzNLempKc0RmSzlhdVRMcldjYVB1T2R3LWpvUHdrcUdVdlF6Y1NwSWZDMFFBZXpCZW1VUDQxYW4yaTZBYnlLNjBncHN0UTBJLWRu?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "RBI asks banks to simulate over two dozen cyberattack scenarios amid rising AI-led threats: Report",
+  "publisher": "The Tribune",
+  "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPeVhOOFZPYnRzSWQtcUtCdTFJcEd5Y3hUbTZFM2VqREh5OXZfcHJPMkIyYldXakFHR0RtdDNTLWN4aG1UdGlwMWtLSkw3SzA0X1RMb0NVbVZxVU54ckZpaWRPd0hsVGp1TjFJTFp0MmFiUHpRUW5DQ1FCTjJSWGViWjRFVVpvaUtKQURGRnFnbEd2bUlmMXl2ZmthNkVqUXVxUzlBVFZrc1hLVlJxWlBndEpvZFgyd1ZGUmpXVGJ5MWs0akpnRDZwb2dkVnlNNzFGZUUtUmJBVVbSAdwBQVVfeXFMT3FlX2FSOUVjUmY4a19ONm9fdFdaUko3elFNVzVPdEZsVk5kdWUydlpBSUtHNC05VV83NzlkY09qei0zNWsxeWF0OU1RZ1EzRU9JdlBkQU0yVERtZmhfYWk4ZGlhTnlDUDRZMHdjWlgwaDFuZjdZd0Y0OFhJeGREbnFWNHN4eU5oSy13bWR1eFF3MjRXZUswTFVSUTE2X0t1TWtVdHgzWnYtNEZBR3VEZ1N6SGg3YUR6Uk0wYTZNSWE3eHRyaHhsQVlPLTl0WFBoejFKWTlyd0NOTE9qTQ?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Cyberattacks hit banks, Rs 419 cr lost: Is your money safe in banks and what happens to your savings when hackers strike?",
+  "publisher": "India Today",
+  "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxObEEtSDc4Y3plMWVvc1RFMUxTdlBkZUNEODJZWmpoOE1pQ0kxQ2hCWFJoemxNb3dkZzJacExWbzlURlV4NzByWFZaWWlKZmhqMzFQbnBaZFU3N3l1Y1pwWjhXZG9mMTZuSnNGd21lVXJQYTJmWGFXRU9PZ095OG5IdnJTRGxXZ2hQVFNWT3IwUVNEenNqRHBHTkRxWldHWkNiZFlyakJXT3JGV1RXMUluTFktUEJIbHNMNlFvak51ZEZpYkVwUUVaNVZBZFhfTWFRS0JzX3drUkJaWktOaFo5YnM4SnJoZTF4SGhMRUgxMHhEd0FRNFpBclpiRG5pSkJFTXNpdnBSNmp6dzMwTnQ4NEtoektNbHk10gGeAkFVX3lxTE1MOXF1cExlRDF5ZnUyMkNKNGRNMnQxVktDUTdobGVKbUtDUFdpX1gzOHlpdEZFWG9yX1JTZW91U21mUUt0RGYzblRQVnZ2TEMzT0Z0Sk1tOVlXYy0yc3FkaC1BMjc1WHdRMnM1SzhpeWp0UUtQLVZxZEtvUVU0aHpjLWFEcmViZm1BUXdGcUxOdGFWZjg4UTMzWlBPN2dlbUVNQ0lEUHZpTllxUHJDTXZHWlBhajdIbWFSUllpYnFLczlLQlotZmh0djhtOVdHWUc5UHJzbmlVYUdvdzMzMWMyaTBNVy01dTF6bjJ6dlMyaFc0QmVBMnltSVBfWWk0VlJqM2RZY3lrczh3a2pXclRhS19tdWRFTkJVR2NHT3c?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Singapore banks to compensate customers for cyberattack losses",
+  "publisher": "China Labour Bulletin",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVmVacmE1bk5KS2htdzBfNUQ1c1ZIVFdwNGJ5eEJRNHRZZjBpdDRKNi1yTzE1VXM3b0dTT1NpLXFBam5RVkNRU1dEbUhZcFdCU2pHaTZYRE1RczlKbjZhMlMxVnJIZE51R3hlc3RDc3p1elBHWWM1Z2ZUU2ZOODJVYXZ6cE03NGppdkIwLU81ZVJBWTQzZ09UbGU0cFBSU3M?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Alberta Brings Half of Suspended Government Services Back Online After Cyberattack",
+  "publisher": "RED FM Canada",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNTFQV0FESXB4aFJwWGRqRU1DU1FwMHhXaFpXTDFkMTh3bEdSSksxUkI0MkZLZzRib2NwVHpaZ1pqNEZKR2tjZFdGOUpQSzNGay1hZmxQbkUtZlZlLWlETkFFLVdQT3VfNC1CMUJNRDM1cUpqdXJJTk5uOHpXRnktMlJiQ2lEUUtPa25VSDBqeml5blg0ZU1YbWRXOW04OG1ydkhQTUpnZWFIeDJaZjBKRW1IUTRxRWd4UUJZNzRFREQwamJrNWc?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Shades of India, Episode-105: Pakistan's Nuclear Capability, Facebook Data Breach and More",
+  "publisher": "News18",
+  "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNdm9GRVZYamppQTlpWWQ0Vl9hNXpfOHg3ZWRKX3AxZGJ2cHJ0VXFGYTBlZ3M3NmZ6VUNJZTVoSVRwczVlU1QzR3BYQzZ1djdQcmpsOWgzNUdMVllYN1lDNVZJc01RbDR2cnBqbUtkRG1vanJXTFBtc2hkN3dTZnAzWW9JZ0xXbmxFN2tFd0o5Z3BoeUtEeDV0OGpnSGg1Z1NoVXZHVkFxN3pXOXRMeUcxZ2VaVzlZR0JIZkoyLXp6c1lYYkZBSUFtSHVsUmdaMmV2bHBOUng1dFEwSURSR3IxMnQ0RjBwOVg4QWR3eHdKMi1MSUhoRVFnQl8zbzZ2R0ds0gGAAkFVX3lxTE12b0ZFVlhqamlBOWlZZDRWX2E1el84eDdlZEpfcDFkYnZwcnRVcUZhMGVnczc2ZnpVQ0llNWhJVHBzNWVTVDNHcFhDNnV2N1Byamw5aDM1R0xWWVg3WUM1VklzTVFsNHZycGptS2REbW9qcldMUG1zaGQ3d1NmcDNZb0lnTFdubEU3a0V3SjlncGh5S0R4NXQ4amdIaDVnU2hVdkdWQXE3elc5dEx5RzFnZVpXOVlHQkhmSjItenpzWVhiRkFJQW1IdWxSZ1oyZXZscE5SeDV0UTBJRFJHcjEydDRGMHA5WDhBZHd4d0oyLUxJSGhFUWdCXzNvNnZHR2w?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "India’s central bank orders banks to conduct AI-era cyberattack stress tests after surge in financial breaches",
+  "publisher": "Tekedia",
+  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVWhRNXV2Wk5mbXpNd0VJQ2hVamYxUDhtS25wOGcwRUk1Z1lKeW5vMjBaY3gxU05ubFVkNmh5ajZHRHc3TGlCQjV2OG5VSG9EN0VuVkROMUtpeGZ2TlFzZmdJaVRFTGJVaW5oQXVTR29XWGJLa1ZYQ21iZ0VqT1VTQnVQWVVRNkIwYjdoVkU5dnJ3NlBTZVU0dDR0UHduVk5oTkJFd2VaNHVKejlzQlRXdTgyZ0ZVZGs1Vk92N0RhUVpsR1d3LXNWNVJuZUdQM0k?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "67 Bank of India customers affected by cyberattack, complaint reveals",
+  "publisher": "Minute Mirror",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTUF4bEg0b2RCQmVhODFhWGpRX0RFcGJKelRRbm1xRUF3VTFiRHVfdWFqUjB1UGVvdm1GTG5TTVBmV0xhS0tQdXFmekdyUU13T29kcUxjaUc3eVpkaTJidUVlMi14NlowYjRPMlctUjctbFcwYUJPNDJLSUFZSVBDczFYQUtHeUhNT1NpQkVDd1BlOVZoMjdVMVpkZTF6WjdySndVZVo5cw?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "How Hackers Used AI To Attack This US State, Steal Personal Data And Forced Govt To Call National Guard",
+  "publisher": "Times Now",
+  "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPdGNZd0g2bnBDR1luNFNtVnR4aEEyWm8zc1ZXOGVDOXRNdU9BT0JUa0dfQ05lM0NyMDhxSTZEQTNLU01rNVlQSXFQdWE3Uzh5RS1zQjBGX21zMmFCQlZxczU3YlFITDVWUTJrb1YwRU92ZDN1c2ZYenRDbDdrbWdiVHZhZG9Qdm5JT3UxRXktTkpheC1vTGVWb3o0aEppem1LcFMtNHZLdXRFM0x1c29aUWRCU3JHdVNKMGJfb193NWFtLVBuaWlSRnpfd0w0VDA4ZTdLYzZTTGVWZ19hOGFlbC1oRHBPcVQxWm83LUZEaFlEMkxiby1lTUNfQXnSAYICQVVfeXFMT0ZuRzdNaUtzRVVSYk1TY25tQ2lldy1mMUhtcnJqM0xpQURZc01fWTM5VURjWkZRLWZVRENCc29wTHcteEh0ZXBmSmxkN3BDM1lrVmtTVmxEem1mUm5lSzM0WnJ5SEkxS1FoOXBzVUxOTHZlU2w4TVRrSmN2aGlRYWpSbUJpWk94MW50OTVYM2xaTVQyNnBnWC1RTXVkMEt3SHBFeVlpSnJ1MG0tOXVWaWs0Z19aNW5CRFlNU25kT0VEb1d5Z3dnTHhGSG1CNEZnOW50OWgycktwTFo4bjNERmVyMEl2OWp4bGs2eVN5b1JBOEdtZXJNX0l0X0R0anFIZTBR?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Cyberattack Forces Wyoming Government to Take Multiple Services Offline",
+  "publisher": "The 420.in",
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFByN1d0d3ZseG11bkI1TVBUUER4TEpmMXZNVWswUklmT1hnaTJmMzNRa05pa0M1bjJ1aUpNd3ZoZHRiaDY5aEg5OEZwNzFoWkk0MGVoLXpUTE1wUFhfWTUwcHRQSUhOV2dQR1BiWXNSbG1teVgxUFVyWGdOYjY?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "\"वो नज़र छुप के मुझे देख रही हो जैसे\": Just 100 metres from his Chikkagollarahatti home, Bengaluru RTI activist Naveen Kumar hacked to death by four men as police hunt relative Nagaraj amid a Kunigal land feud and Kachohalli encroachment cl",
+  "publisher": "Satyaagrah",
+  "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1MaEpaTVFOWGpZenhGbFZWUHZQTlJDQU84aFlQWHQzd1dLc1MzQTU0MlJOYXRWRVF6ZllTM1dmaDN2TjdWVzE2SnZXdDNJaGY4d0ZmME9YTENwdGpuZU9ic0tR?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "37-year-old RTI activist hacked to death by 4 men, head smashed with stone in Madanayakanahalli; police suspect family land dispute",
+  "publisher": "India.com",
+  "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNUk1Sb0ljWDVGZUFDLVJWaWZ2bnZPN09HZ3doalBNZlJnamw0R1poQ2trNy0xMmQ4Q1pKb3pmdjljZG9OMUhQM1otUGVpMm5YR2RTX01TT21BZmR6d3I2Nkw4ekwyckh4YXV0czlGX3MyTDl1blBFR2EzM3EtNXBhd1E3TUdNZ05MYWlMejhxYjNTaUhiQVVoV1FlUUJsZUtKMUZpVTV4ejFjbU4wR3RQVkh0MGNvMXYyTmFleTVrQ0F5U0xNbWg4RzB0eXRGa1VDOXY2N3ZYcm94RHhwcEdLbmFJT0RMemFGRXRBSWxLS0lQLTFvM3plZ3poSWlKLTd2?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Banks face cyberattack storm in December, yet 123456 remains India's favourite password - how to make yours foolproof",
+  "publisher": "Livemint",
+  "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPS09HS3JTT1VrVmwyN2ZTZ2ZCREZvVHV6cV9jUkk3OXRSQVhtN2d2WmdXN0MtWm5FSkMzTEhYeXZxUHg2dXA1Uy1BY3dpblR4NmJ2RWZpSG5PeVBhWE5BVmJhTkJPdTRFR0otN3Z4VEtfc081bHZ0cUxVLTRuZHpNaDdKLXVzd04wOTM1aEpEbHBVVlY3Z2FwaEJxYTFDbFJPVC1GNk1qZHUwNHVtMVdielZRQ3ZCRjhzdDVaMWp3ODFnYlpZZm9Nd3kySUxrQ2tkWEtNd0VHdW9HWElPbzB0OVJ6YWgtcjA1WnZYamxTbFlUM2VXc3NWS2Zqd0dGd9IBgwJBVV95cUxOd2VnWGlZLVNIMlZPMjZvLVEzdE40Qno1bkUyNkw1TDZITTl4TENkZDl2TmxUWi0yQ3g4Qk9sTXRIT0tuLWhrM3h3WC1oVG5wTWdhSndtRzZyUU5qallRMVQ0X293TFFrWHY2Q2FvRm5pajJiNl9xdHp3LTB4T3dNTjRLbVc1WThHRmpUVW9ud3ZYWlVhRy14UGdlSkkyR2d2LTNRT2Mya1BfbkxLTWt4bE5ZUUF6c2FCb3lvNnN1RWJIVGRZRTJXSlgxelRGek5GVXQ0WU4yaGhuV3kzakY5dXFwZU5VMFJzWG9fOUtTN2VqdWNqeUU3X2x5TTdkaDdMTFV3?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "RBI Directs Banks To Run Cyberattack Simulations As AI-Driven Threats Escalate",
+  "publisher": "Odisha Bytes",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQzNWX21lTFRsdmYxTzFnOXV6RDZaZG1kcGVVQVFpWUpmd2cxSjZId1VNSmgzTmVLUU1DN29BQjRZUWlxc09PdWFzT1lIWW8zSS1iX1BYaW9fT09oSzNkTWxIdkY0QUN6SXhQNnVRTldJZGxlX3JEY0MzcnZ0ZnBmM3ZkRV85QWhEa095NXBiTFlYY095TDA2QnVyQUprc0VNSFRwRWlB0gGrAUFVX3lxTFA4dTU5bGI2cUFXdXViLXA4OHVJQV9HQ2dtTS04ZVo1ZnJENERjTzBGQzFxelkyOU85b0FTUTVZNFFWd2dOWHJ2VjFONEV0Z1pucHl0bzVFYmpYWlRjZEV1NHI2OVJtRGJTLU9FVTZudlVkMVFMa3laTDQzLWxkR0Z3d19hZ1VobWs0emJYUWtuQ1ZrcHpOMjk5T3NoaGdHdWRzeHkxblRIeXM3aw?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "RTI activist hacked to death near house in Bengaluru; police probe land dispute, RTI work angle",
+  "publisher": "Dailyhunt",
+  "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNYzZndEZpSzZVbkloZ1BSQ2Y1anZBSDYwX0FsSy1mVjVpQWxleWEya1JHZE94N1RHa05ZWnZlUVExcU1GdHNHbm5NcFZ5cjRVMmRpaVoxZkw4eE5qeHA4TExCV21ZZFdQWXVhcjZNR3FuaUhwODZDMkpZVmJsOGFBMktybncweEpSVVdBWG5ieklLVVBzLW1EN2lwcEtjUWFwajhWMVRHSXI4Q0Z4WFNrTW9WZTE2bHFvVnF0YmVBVk5aV29NZnJxejc1WUNfM1EtOEVlejVsWXlEYVJhS0hoeGNDS1E5SXdUc3RmM2U5NUF1OUdJTWNmN25PNUFQemF0ekxEckpqeUtBQ1U?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Govt asks banks to simulate over 24 cyberattack scenarios amid rising AI powered threats: Report",
+  "publisher": "Digit",
+  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRXM3c01icnhJREJkYkM4X2FKWXhsTlZESzVtSzl2Sjh3bnRQOF9wM0ZhdVp4YnhHLWlycGFpcjlDdmduRTNIWnJyZFFLdW5HdHlocFo1VE8tS0hZNDQ5SEpaM29ITW83RjB6WWhmTW1iX2k2dGFzYUd6YXdvVFllM0lkNkVpT3FyemQwTWNKTWF3dlZWUUFpQ3pTZU9uLU0zN0pDTHVZU1hVSDBTTnNkLXJHS1dVSjBBaXFnWnhSRFpXZGQtdVpRNVhrbVQ2TEXSAdYBQVVfeXFMTWRLdlhEaGJORHpfclhyYjJmbVNxZklSRUUwMWpwbkctaXZPRzJ4RXA4X21vSUZuUkpweUxHVXpnTWJDVThxbE8zN0JDX1BIS3poM2ppSHpXOXdTbFQ0aUgzLTl2X3RUQm5JeU5jYW94ZE5aOVhyTDlnOEJWcFAzMGVYSk11eEdtZUV5TFdQcDAxMDdydTctRUNWWVQwTWpsV3BiUDVEajJRQnBwMEY5MkJnSWQ0NjRFT1h1eFNqckliTDRUYlBaOFpib1l5dnlveDBGSG5UUQ?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Nearly 7 in 10 banks, NBFCs encounter AI-enabled cyberattack attempts: RBI survey",
+  "publisher": "The Statesman",
+  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSTg5Q3JtN3Rqa0I5SE54NFdtd0w5UjB6dFhFenkxanZPZVlfcHVJX1BzMjAtRTNfcFpYLWd2ZjhMX1NNLVdvc2dlSHY2R0dLUFplUDZVd29QaDhURlZlRUtFcmtqX1lpelRBaFd5eHJRcDZmdElxbEJkbjZObmh3eldLWWxIeVpDcGNuWm1Za2RKZWxoWmUtNmRGV1JQek5rTENUVGRmc2xnNXhVdzNkdWMtTUM4NUQxQ3VOVENnbkZQYTV0MVhSOW9B0gHPAUFVX3lxTFB5N1ZqdURwTGoyQThaTUsybzVES0tzZzF0WC1LaC1XdzdBQzJFTVV5TDBJVElabWxtLTdGUnpsSE5FY3NqNERwM2FSb21rYTZ0X05Na2lKMVRTWjFLenBDV09Sd1o5N3BDX21ucU55YjFqcGJBY050OXNxcmtFa0c0RlVzLTdrM1VqLXowYmdZbTJzcTRWdF8yZUFLbDVERkYtSjNUUFRuT3p0SWZvNDlZbDM4XzJqQURrZ2psWGtweXhJV0VlNDQycGFWaVNQMA?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Cyberattacks, AI funding boom threaten financial stability: RBI",
+  "publisher": "The Financial Express",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbl9sOWpvcHlBbktjNzJRV29qdHF4YTV4UExoSXpOV2ZWQ01zMnEtdUw3TDItUndBbDJ0a2lPemZ5VVZydDdHSGhwanJzYjBzLWpuRVgwM2pWQm9pT0tWRG5GQTQ0UFhpQk01QWJDQWh6RHpkcXZHR2pveE1BLS1vRnJXNUNXS0lUMC1PMG5SR2VWSnRyMWMxcVRUT29wcjBXVmZxMmltVEg3eENkbWd5bzZsT1NZaTJz0gG_AUFVX3lxTE13OXBDMTRNRjVRVFU0eVRicEVSZDlnenlfNmY4SUZRTE03V3dlQlg1Q1RRakZQRDNJNlNvbWM1S2RKQ0FQOEpWN1plVU5xNFp3cUExV2UyTS1DR01NWEw4Q2JUcVVudGxidGZTV2Y5dGxuZFdEdTlKbUZVNjdsYjhLM01HMWxFWHh3RFp5cks1UEtDSjBTTWFUTG1ZSVZWUk1KNkFIdlB4dzRaVWphWmdkQnU3SVJaSFRibXNlVldn?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "RBI directs banks to simulate cyberattacks amid rising AI-powered threats",
+  "publisher": "Free Press Kashmir",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYkpxT3lramdWdmhLZGQyZ1lYRmFxcTVnMGtzVVZoaEtPU2p0dHVMdDhNZW5ibFhEb2Vid2RRbnowU2s5X0RWY2Q3YWJqMXFXQ2RHYktqZHF4VV9ZbjE0R3pKaXQzbld5ZHVzUjJKcXdDUzU1a1BvTzE5cldXcEUzQjZsRjdxaGsxa2VUX185VERqVzZxaTczeFM1YWtIbkc5ejN1eFN3SUJBYXkxeUltNkFQdEl3QdIBuwFBVV95cUxOQU1UT0gxVHBQZGQ2RFZ1b29PTjhObTBfeS13MEVNSjhLNW9JdnpJdzJkLW4yMGp1UURQNzAzTDFTNHk1X2N5QnRkNlZkQnk3c1paNDY2d1RMN2hfWFVndHNheGZkTTZ3M3p1VEsxeFNEbGpmT1J1b1FSTEVtSHFfcHBrYkJjM2V3ZVBfdTRkVlMtRzBsYlZyUUYxVWFTMWVGLU9ENUNCeDhhZkxtMzBIdDRNV3hNSlViUkpV?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "70% of banks, NBFCs face attempted AI cyberattacks, RBI report finds",
+  "publisher": "CNBC TV18",
+  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTl9SeF9Hdkg1SmlFZGY1UkxOY0lLazVoQXV2YjZsWExoLW5zVENGZkYxRkwwYVZPOUlWcGtmWEw3Q0t0RFRuLXNqQmx3REtDNlFiWHJ0WUQ5aFhvc1U1VFVXYlQ5ODlxUzI5YWdYdk9GQ3VhR0ZuQVRzb0VoTFZnQ0tqODloRXp3RVA3amwwLUE5NU5IM2hsa3NIbUwtcWU5YW1yRzVjMUdQYkVNSFlUTW1LUS1DSmRsMnRpMlN0QzVUQkxERkhqeVNkX3bSAdIBQVVfeXFMT0dTQ29iTXMyZUk1dE45cUx6MVI5ZWo4MVFITkRiRUlFVUtFdG5KeTZnVkhPOXRRYnhWWGpXbTNfWGdiclJLT1FTYTJfVzB6Mm9zZzhHaXVGTUxzNlJiem9NLUczbEN1RzVPUDJuQWpoZjdKbkFhaFV0dTRlSkhBVzBTZ092MThPb2FvWUhrR2xldlVpNngzQ3RDRUhtUTZ5R1ozWDFTSGJZeHFJeU51VDZiNEZCb3ZIWmFEMnpLdjZ2dnduRi1XR0VwU00tWVlETjVR?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "RBI asks banks to fight fire with fire, simulate cyberattacks on themselves for stronger defences",
+  "publisher": "India Today",
+  "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQTlN6UnpRSEcwd0plTGh0dGpKdnlyZjRXR3FUbk1pTDdFdXpfenZzSnYwUl9mSWRJSmpkeHB3WVdQcWcya3llTUxBU2VjNmtaRGsyRzJKMWdFRUFnUkQzTHZJbkZLMVZHcHVSZndjM1VqNUxfTWVpNTlZMmV2aTJCR1MzTWZDQW1XOUx5anV1WE84ckctaHlMSEprYTdKTkRTS2tGR1Y5QldDXzFERHNvNmZXN2tGRHRDT2p5LWR2UGhKeW0zaGlOcXVBQXByc0lDNzBGRzFoUjNjZE1aZXFLV1pWRDQtUDNNaXFwdktLMXg1TjBLVGfSAfsBQVVfeXFMUDdQREs5MGNxRm1IMWhqLTJDdUN1bDZFMlY0TUh0TlFERkNqVXd4WGp4UFd4V2VaTXptQW52dWR4N1AxdEsybGMxdGszRVg5LWtEZVE1VHBHa1Y0T1ZhZ0FhQmM3VGQybEU5dzlUWFpoc3lCVS16TVJhTlUybmN2WERpcE01dno0NHBSZGdhRElFRkRSSXNWRDJXX3dTVURQckt3N2I5UU5MdTNlVEs2SENWOW91SXJFYWtvTmxVVC1kUGZscjh5b0dKQWltbExMVHMtRnZNUVppYi10UW5nSHpZb0RTU25kQzRPLWJxTENMcXltemxwWi1FUjQ?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "RBI cyberattack rehearsals for Indian banks",
+  "publisher": "Startup Fortune",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPN2UzRWhGekY3bFVLOWFmdjIyUWNqbUdrTjRMdHV0R2F1RE5oa3psdXVsLUQxOUtEdk9XaEtZT053QUxtbFVycTN0QURROVVQSExZRzFGNDN6TmxGc3c1UHJXS0ZERUVRYkxuMm9MSkI5a05IYTJkbzhoOEtsdlBUdw?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "RBI flags cyberattacks, AI and geopolitical risks despite resilient Indian banks",
+  "publisher": "India Today",
+  "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQbUNWYWpXU0p3elFHLVZOWjkxLUNzVWhjTVpodmdJQ05tRmVUZ2REVnlyaGxCVTF4RFN0WjIwWWp6MUhXMkFQYkJMbFgyMl9jWjFDYUZnVWJwdm1XRzJUc2JicS1oWUhPWm8xZU53UkU1ZGZtek43QW5vNUFJODI3NmdoWF85Qlo1d2R1ZXFVVzVUQUlFMjlseHNsRGFjbUVadmVIUmRhcXJRbVFQY0VncGRmYnJrcDVIUkRMS1lXajF3SG95T25qSl9GdFdZT1A3cUd0V19SVXEtbndMZnFOYVZYSFNkUXZKVHZvbzFndGZXSVdIMk5WV2ZPbU9CMEhqMjg2Tndsa9IBjAJBVV95cUxPejJlZjIxenVKakwwZzR3SjBwd25ZelFxWjBzbVlJNUVvOTN3UDRpVWs0WWVNVTJRUFVJTGY1UC1VTG0zQTAtczJpeHAzM3U2SWJwcnk4Yy0tMWpXX0pLeFRrNXhRa0hZTzRBeHN1VWpQM2pjT0JnQVhCYjhOMVJaZ0JEWjlxcXJoc1FrWmdlRDJQUUdzQWFpUmw0ckVIY3J3VEszY2pETFhsd3VXUm9hOVU1WGVjR1lrWkc5V2ZuLURHNW5RNWFaRWV3bHVtX0pCa195U1BSQ0M2X01XVURmbWVHRHdXMmppQ3JjaWlvZVNEOGdhVHlRTnRLc1M0ME5FNFhqVlJUWWdXV1Ji?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "rbi warns of sharp rise in cyber attacks targeting indian banks with ai advanced threats - India Today",
+  "publisher": "India Today",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPY2FidlFqWWx0QkNTY1Vxc0tTUzRTVzF4MFZGMHhCblpISzY3MWQ3VHExRDNENXNzQWpMLW9DenNPeG9mdlMtOFpaZHVfUTlZTEJwbFltTTZxUXVpR05wMHFHdTV5cU5nX0dybGxVSEc3b1d4RDBQcjdaUTIxRFFGRm9CT05vM2lvbm1ZeWc4SVVDc2ZzOUM0S1dVVFJTbW1kVmFKRVZQUFZNWU9OR1N4a1QzYk00ZmV6SXdUQmZoa3TSAcYBQVVfeXFMUFhQMGpZTk9XNEQ4N2ZSUldkeGduZWJMbEtNcHJyLWZvdDk1RXRWR3FQUjNCdWJ4V2swazNkbUtqeW03OW9BTHAxajFDcFZLcm5BN2JNMEVQeGhXbHRDbEozdHVGbDJaUFdCQTdISVB6UnJVN19COWNTeVM3cEpfa1NrcERzSGQ1STdSSkhEZ3ZGUTRsaG4tMzFvUDJ0R1RJdnJRSzBQaEFDdlRqQ1RhYkZMd1lGYmdaZzEyamZiVjdJa0Y1LWtR?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Cyber attacks on Indian banks surge with rising AI threats, RBI steps up security measures - India Today",
+  "publisher": "India Today",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeGZ0YXNFR21RQVlKQ2hZNEV0YXZYam1wd0pjOW1DUlRLREpadGc5MUVmZndHY0U2TnJ1Nl9wRUxhNTUwUjV6SVZKVE9zUzlhT3FqMGJyUVM4aC1qbDctcVc1OFhiYThTd2d4NHlfcGpuTFVxclBZUm96c3A3YjN0c2xYdFZjTm1adGxHM3pGeDJJMGtnLXFadEhHWXhBc042OE1vcXpSYkpmcHB2V3dncWtVVWZVYjFRbUlMdUg5MNIBxAFBVV95cUxPdWhMVFdvTmtHTkV1SXktd2VNVEdObHNNV1ZFQXloem5BcnpNN18wYXZOT29IQlRQSXJlVU8tcXpiM1JzcjREajdwTWJRQzVYbjAtbmkyQ2dSRlg3UTlhaVBiUzhmZTNRdzhuOTI0Z2h3NzNFSkZuYkJRVlphQ0diUnhzbWVLaVFvTFFWbDJVbmxSUVpqLXlvQVdIeXJ3VUtSLXZobV9PT3YtSkFuaC1LQjhuWkdKSTRpQWI2MHp0V1JHZXpx?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "RBI mandates banks to run over 2 dozen cyberattack drills",
+  "publisher": "NewsBytes",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaHdzYXR5cEplOG9uVFU1UzJWNkk4TXpmTjBuRlMzNTNzeVBDRUVoblhacEpUcHNyX3dhcmJjbkp3eV9mZll6UTZkbVVhNGZvRVNNSlVWdWNITkRDQlA2Tk0wQ1VJb3JzeGp0MHU5R1lNMlU0amtBY3REMWdkeUR6a1JKTklrNW8zOE9DZDFqYmxIdkg0NGV4eThWNWYyelRPVG9FcndCZV8?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "RBI asks banks to simulate cyberattacks to test their defences | This month alone, 5 banks have reported attacks, | Inshorts",
+  "publisher": "Inshorts",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUkQzekdYcG5oZWdvaHByUTQ3LW1xTkQ3bnJSUFlQQ296eFJVVkxjQkhfdzdTYVVockFzSC1ZMDdJdFM4X3dleDhIR0pFdDZtUmZpdzFkN2xGeVpQTnAxZmM1aXo2WnQ1T25qeTQ3NG1FRTB1WEdnV3B2NFdpRjZyMGNvUl9tYXdxS0tYSVozZ3NKRUNmUFlPdDVHWmU1bXpHc1ZVX1ZjazPSAa4BQVVfeXFMUDN2Y1dVRnRQQ1lZbzQ1VE1yS2VqbU5UNk9qM1ZsMlNoLW5ZRFM3Qm02bHAxd0VmRVFtd01sR1F1YWNiSVhWY3ZhbFgyQ1lPcTBOaHFfRW5TTWI1aGdiVXVmT2F0cUdRRDJxLXE3S2JuVGMwTEdhdW9HRzg5bVh4d25KX0NiTVJMWkY4bkh2RzJWZTFXUHc5ektpTFdaUzVzcnNxUjJFNW9QOVBYbjZR?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "RBI reportedly wants banks to rehearse cyberattacks as AI threats grow",
+  "publisher": "Startup Fortune",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdThUcnpSMl8ycVhYTy1mQkxrQzlobHUzektMR25jWjR0WHRxc3pEWHhqTEYyUGRMVWNJdzEybE0zdjBPRXhhejlWVVljdmFCVV9FakVKcUw2NU51ZVBnYUhEY2tiWlNyV0ZNSkpZenduaGltVmxzRW4tamZUeFN4d3FCa29mMjhXQjIwejhKVWE0dzl3c2Y3Y2ROSmFMdUE?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "RBI Orders Banks to Brace for AI Cyberattacks, Test Defences Against 25+ Threat Scenarios",
+  "publisher": "News18",
+  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbFVUYkIyYlYwUWhTLWhlMlFjN2lZUFk2NTYxY1VYc2JqTWVlSWV1OEdqRGVGVXRZSDNtV0Q0Yk5LM1lzOWRkMGlXbHpFaWhLSUtLY2lZRG9xMEF5NkRFUHhxLW4yU1Nfd1BYYWNfS3gweThhVFh2WTltUXZ1M2pwbGtrbnIzbHdmSG12UlctNkFubWFCdERPd19pdXdfcGZBUkpfRmJ6WkZLS1A3UGR0a0YyZmplZjEyb18wTjZyQkZLblYzUXpmdmgtV3V0d9IBzgFBVV95cUxPbFVUYkIyYlYwUWhTLWhlMlFjN2lZUFk2NTYxY1VYc2JqTWVlSWV1OEdqRGVGVXRZSDNtV0Q0Yk5LM1lzOWRkMGlXbHpFaWhLSUtLY2lZRG9xMEF5NkRFUHhxLW4yU1Nfd1BYYWNfS3gweThhVFh2WTltUXZ1M2pwbGtrbnIzbHdmSG12UlctNkFubWFCdERPd19pdXdfcGZBUkpfRmJ6WkZLS1A3UGR0a0YyZmplZjEyb18wTjZyQkZLblYzUXpmdmgtV3V0dw?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "RBI brings strict new digital fraud rules for Indian banks after cyberattacks double in 2026",
+  "publisher": "India Today",
+  "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPTFJ3cjhvNjZhMWtJYjYyaGlGLUpoM19KbENzWXVucURtWmJhajZuMTJJUEF4REFlWU5XUGZ2RzZ0eHdCNFRQMGZLRzh4dHlYOVhweDJ2bUV6R0dGdVdKUl9oVmU2Y0RKN04yaFZ5VDlaYS1nX3JpMnBKNjVYNlc1dlFYaS1fNFVqYWtjMll5RTFnTm9rU180cC1TSWFncWxUREZGYWhZUU9obUNqYnFMNUVIV2EwZXQ5cnlUM19fM2g2VFFReVJxbVEwY01lc0xLR1FDMUhWNFptMFhrQ05PeTRQTXFqa3Zua3dtS3pMaTfSAfYBQVVfeXFMTmVwZEFWeWZJTXRGN0JEdlhKMmVyRWJPMnkwNUhrUGw5RFZxZUs0aVNSQ21TZWlTV0VYOUVyY2pnblBmeXRXbGoxeFF0czB4Y0VUY2lFYnMzbU5vd1R2R2dJWk0tLXhpSTd0emZJRGdWM2tnQncxY2xkU0JfM0M1NGZ3eWtSOHBRX0NOSzZiYTExUjZJcWhiT1JSQndqLUVDVy1ZVXNmVVhSd0sxcTlxTEZ3VlZDWTBvS1BjZDkwZlpFZzB3WVJUZWVGMUE0TlI4QllwRnluaUpFNkl1dGVBTDRQRHA2SnBQbGRWZ2o5cS1sczBXcU1B?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "RBI reportedly wants banks to rehearse cyberattacks, then show their work",
+  "publisher": "Digg",
+  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBrbl9salpCMWJjYkVWaDlRMFM1a2Y5d09INnh1OUh1UkdrQUdoaW5JVGJiWmE2SjhQanlxdENNalNjWDhXSjdiUTlrbm54bXFVeVE?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "RBI Makes Cyberattack Simulations Mandatory For Banks After Rs 419 Cr Losses",
+  "publisher": "TechStory",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWGpQUk9ReTlQak5XVnZBSTZqWUdlVFFOUEZGbTZtS1E5RGJTN1hIOEhEZThTMl9JSmZ3amNIV1E2WU9WMGlkN1RRTFFQTmVROWxKSzRrdGJ2Rlo2NWJzTFcwWXd4Y0ktVXNuSmlQZjE0SGRGd3VicUloWXpFcm1ma1FVYVU0c1BHMG43aFl0dEVfclBNLUR2V19STjVxZG8?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "RBI Reportedly Asks Banks to Simulate Over Two Dozen Cyberattack Scenarios",
+  "publisher": "The 420.in",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1SU0xjRDFnZDdKZktPS3FtVlZuSzdaZ3ZtWnR3TVFCWHluUmFqRVd4Zk9Qd1pSaHZrTlI5SnFuUTBRVkdRc1VBb0ExaWtrMFRNLUx5NFZRV2pCRS1TRHo0WjlKQTlrTGx6Z2ItUkQ5WXlxN2hhb3Z6QzQyRDBJNWs?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "RBI Mandates Strict Cyberattack Simulations for Indian Banking Firms",
+  "publisher": "Asianet Newsable",
+  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSkZfTmhpZldpU0xuYmZGSGdjMjU0NXBDMXh4NzdIMk5ZbW9hQVpUU09mN0Y4bzZXSGkwUTZrOFpHNG80aE94NTZIV2o2MzZHMTY3dkJDVldXTlZhZFhtaUNDQUtkV1p2Q1AxUl9wVEhGZVA1SFE2Ukl4cFhNUVhCTVdWZEZVSlR6Vl9xME04cVlHYThjVnM0S0dfZVhnNFByMUNxTlJrYkdnd2JHNGFjajc0YXQ3bnpwM21JTHo0VE9uYUhNUkhWVF9n0gHPAUFVX3lxTE5tYW1VMElELVRoLVgzcWJyeERqNTR5clp6bGNtSEJweDFNbl8wTFF5TDFVT0w1VFNWS2ZfMHRWeHhycmNvd0V5aDJNN0w5bGQ0dzZnanVvUU9ZdW00MTY4R2FyaXVMUzZreHJVdi04UjAyUkhtZUdlNHdYY1V4WTZuRXpSTkhRVEhVQzlYd3p0amRzRmszMXNYTjgwOGw5d2NDN25QMDhtTThvclNOZVNkMnFBX18zc2V0UjVFQ3FKV3dkZkdGelB2NVViblNQdw?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Jio Payments Bank Hit By Cyberattack, Rs 3.63 Crore Theft Reported",
+  "publisher": "News Mobile",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTmdoaXdEUzNUelAzVlJWRk9yV0FlTFpMeUU0cXcwTlVKQm9NT2lFN2xvQnBNQk5Oc216MHF2cXJ6aTdfMGkzYkc4bzlxanltS0FNR2lVMUVhekYxYi1Ib2htLWhTcENxVlgzOTZvQXVtSDB1bFJwSlUtY2J4VzFSSzZ1WkROUF9EZk8weTkzQm9IeG9pNTdnQjdSRExmUDg2b0ttUE5WRWhhdnBPNzhXMHJzNWpxQ0JGUGFV?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "RBI Warns AI-Driven Cyberattacks Are Emerging as a Major Financial Stability Risk",
+  "publisher": "The 420.in",
+  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYjduNkJCb2FqNzdRSEVENVFDWndXS0JpNU5uRmRGNHBad1hXRkFROGZkZi1aX0pkZlYyQ0V3cmFDVVNqZERHWExUODNfeS1QNTZJQXdIOXRrWXhCbjlBWTN6R3psbVhRZk9SY2pISUJwYVhzRmwyMy1McVFNeWlPeXFHTGlQdw?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Amid Rising AI Cyberattacks, RBI Tells Banks To Prepare For Possible Attacks",
+  "publisher": "Times Now",
+  "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPa3pIME9vbGttX2RZOHR0blM4Vnc0Q29sNmVjbmFTRnQ2RmJ4TV9mampkbjdOaDRWbGZETE1hUVJCU2N1MVI1SnVtSUVmUnBVbFZQY2pzSDFZa0RtSWw3cFlJU3lWcVN6UGdIQzVnWDBRQ0I4dzNHdVVycFJYWTdYVFh4MENPQ2VyNF8tdVpzTmxVZ3FqVTYwQVhkQ1gtbEFRUi1oYzBfc1J1ejItS25tVVhEYktsTFNLTlZRSHljZmhYdjZZU3VZRnB2bGdCZXJobU90azRvMWfSAd4BQVVfeXFMTjZoUGxSa1FPZ1FkeFM0Z1djMEpnUmg3emp4STBCM3h1cFBnUzJBTjZRdVhyNWFhbno1cnV6OXNrMEE2bEp4cV9sc0pJM0F2c2VPUDZEQmJJQ1Z5OWptY0tpQklzaU9laHZrLTdTTXJtLU52SDY0alRoOW1LWmZsNDJZdDFSMmtRZzEtMFY3N0NIa2FGR2t1ZlV3dURDR3YzdXUtS3lnSjJfRms5eThyWDhwX3ZNQlNaZEJRYVVsMmUzcEFEYmRtaXpISWNoUF9pZ2VIRHFEbmt6WWpkVkFn?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "RBI survey flags AI-powered cyberattacks on banks, warns of rising threats",
+  "publisher": "ET Now",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPak0tQ3p5RjUxY3UwakxNdWZUaTgxWkdMNi1UcDRKd2ZXbC1aSWFBM1NmXzVLUG9SVnF2WEFUa2VpcnY5VndUR3ZIU1JQQXY5X3hoLTlIX005WjdpaUE0Yl8xNEFKcnZ3RjNvY1pHdFBIYTFQcmtlT2UzT21hRVFfMlFmaUJGVkFGbUxwTkxyeS01N21JZU84ODRxZFdKRmVaeUprcjFvb3ZtZDZHZnEyYWR1eFNSRnYwbWJsTWdxMlhKcmvSAcgBQVVfeXFMUHN5UktvS1QxcnlsS2NpQklrTE9GRjM5dnNZT19RR2R6cU9Yei1pR1NLdWZHZ2pmQnhNb1kwWnl3a0dsY1NKRGpkc2hTdkxsRXNxajdDUnJUc1poUXh4VHphcWs4U0x1V0NtRzltWjFCUWVQVi03bzcxcktaTTNmODA2N01tdnMzbTB4ckVoSF95YVoyZnBQLXhBRGhNdWVKNlU5eTNCSVEyMHJPeG9zT2Fna3NxdVdpZllzaGxxNUdYSUlBZWtQZDg?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Can Indian banks withstand AI-powered cyberattacks? RBI seeks stress tests: Report",
+  "publisher": "ET Now",
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRE9Nb0Fzdl9RR3ZiUXJWVHhrSmE0YUNGUXE4ckE2N0xaS241bTJhVUFrWUhnclhROG9sS1N3U0lCbUR1elJoTGJvTGJQVFk5dW1CdnpaZnBZOTVTWDJqbWhnbXQ3Qk1QTV9lOUhpM0FIYTlmbThxT2NoeFVMOEo3ZU9Fcm8wMUZYMldiWEVLa0lhc3dQb19hU3lWRl9HS2U5SjZ4TjNEb2ZRM014UjJRVC0xSnhkZ05MYlpuempuQ3NqYnJSRUd0UNIBzgFBVV95cUxPdFRkZTlYaE0wRGRRc3BIMmNPREttdXBDZXFsb250dkdIR0JobVpvai16bHIwdG52Mk9mVk9yNVJ2dmJFblNnQUNVb0JvUjZXZFdtM25wcGJPTXJSU3pjazJQSl85VUpteFRrRDFBaGROMkRxNnZKUUhITlF0QnR3R3JWQlNIVHIzLUxSOW5MamZEOFB6N3ktRGU2eVQwQnY5THdZalUwYTZsd0duVkVUZzZpb3loNUM1TmFtSlE1MkJxSXVhemJWN3l3LXpLZw?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "RBI Cyberattack Simulation Ordered for Banks Over AI Risk",
+  "publisher": "TechnoSports Media Group",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTWVfbTBBN1pFV2dZVXk0RDFWTURldjI5bVdFM1I1ZHg3MC16a3drdDh1SU0tU0o5ZTFxbTdsdU5LVEpjazJkNldDN0hjM1FBQjRXUjh2eGlPV1VnV1FnTEFIVGVPQVlib3VBWnNFNkgtdnhianhQU3otQXlMbXd0eE0xMEFGc2lCdC1Z?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "RBI Mandates Cyberattack Simulations for Banks Amid AI Threats",
+  "publisher": "The Cliff News",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeVZqS0ZvdjZoRWwtcGRSamN3VFBPOFB0c2ZiTnBxMFVhQTNTUXpXV004Tmh4a1JxQW9ITTcwems3R1hyMTNxS04zbjZod2YxeTZlY1FzUlV0eC1pbE5BQ3E3cjhmYVFrdXZkcWtPNk5mQ256aFhpYUhPMFBpVk1iZU5rZzN1alpNNmRVZmpSMUo3Qm4zU3pxZF9TUFpQOVE3VXpF?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Mizuho Bank cyberattack precaution New Year closure",
+  "publisher": "Startup Fortune",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQU005bk1oSnM1bURtNHExckdaWHJjMXVTRlR6QVRPNkRwY1dzUFlaR05fZ0RZekIwWVMxWVJMdjF1QU1RY3ZWbXdnVERhMjZrYy1CRHhURzZ5eHpySTJDWmdMWE80OGpjeTVpZDkzUDhhMFdwRnYzUkxiVkVKTHg4Uk9rak9xMDZJbmFV?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Maybank cyberattack arose from weaknesses specific to bank app's authentication process: MAS, CSA",
+  "publisher": "The Business Times",
+  "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOQWRfTEJtLVVoOXVLanlSZk9LeFNxYkR6YUVxM1BIQ3pXb1ZOVHR1TnlxNGFHU1JqMkpFWGxPdm1pd2J3T2ZjRjF4Q3k4NWZ2NWswZkFsYXJQVE5ha3NVelUwZmFlN2Fmc0FwTHFRUFQycHlHdEl2aS1nRkJPTTZQamNsTTV4NEhWQWpRaEExckFBenUtVHV1T2E5aV9TU09leHljaXkyZDl2ZjBrMHlPZ29OeWlXcUdWWl8tS3NGdVdrcEt3bWxZU25VNzdHS0s5M1NIOGVkQnR4UnRwMTZ4Ty01OENuVmtE?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Mizuho Bank to suspend online services to lessen cyberattack risk",
+  "publisher": "朝日新聞",
+  "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9OdG90MDhGRHp1M3c4c0FIQmI4SUtVeGFIWTVfNVh4cHZWbnllUkdld0lrLXVLYTBaSVJLVl9EaDBhVUxBd3N5LXNLMlp6d0pmTWZRWlBn?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Keepcool hacked: members' banking data compromised",
+  "publisher": "FrenchBreaches",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcVQ1TVVXYnh6b3llT0xJM1Y2RkN6Sk1LMjBtQ1JidFRfNS1DR0lNV0NYMW9CdU52bWIzZGF0MEVubGxVclREZmtZWmtuQzNQMDhsLTVLbnF4d1owQXZFbS1BRHlGdHpOeXViMUxHWmNQNHMzSDlOQS1QNzVNN1pmREM5azdlMVBZRGJXZDN1Y1J3N2RRbUgxa1J2SmFjcnZyQXA0aEhIbw?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Residents’ bank details exposed in Camden Council data breach",
+  "publisher": "Yahoo News UK",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUUt1Vkl4QlY4TjlxRGFaUlBqbkM0V1JORlpMVU8tS0ZIU0pGZnRjMXYwWkloUjVmN3RDR3NuR21BSUstWkVmTmQtMVdnVGNHM1B6andWdV9NQUd2VXh1cDZmeWRYMV9TWWFZQkMzYldtb3ZIV2NWZ0RDVkVGS2pGQXRyMm4?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "BOAD confirms ransomware attack as West African banking regulator tightens cybersecurity rules",
+  "publisher": "Africa Sustainability Matters",
+  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVVBSTzA1VDdycUs2Wk9vbDllTVBTVEJpZU81Zmx5Tmp4d2twclRvNW9IR19sNFN3cTdoOGdNN3ppOHVyVWNHUjFKOUNlRWpyTEE3dXdtRkpGZzBMelhMOHNVUzNHTHVVMV9xUDBjTUdfTnBUNllNUUs3X2FtUllqLWFxb0tvT2FrUnY1WkNCd093WFF0LWhQUzFNSTU2TlV4VVdpT19raGEyeVdLanRaRVdyd1hyTUdWTFBTYlNoV28xRm16T2Q0aTVaQlBxN01L?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Mizuho to pull online banking offline for 54 hours as a cyberattack precaution",
+  "publisher": "Crypto Briefing",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9HOGlsUUZfSWZBN190azNHcm9mWVRfeWowUFBfVW5qVXlYUkxpRVRBY2JsWU5XRWt0QmdsZi1RRDA3RlEyWjZuX0xzdDlWUWpxM0NmQ3BzamczOTNMWnhudDJEckxYdDB0ZHB5YTN1NDlyM0tV?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Asian Banks Hit by $20M Cyberattack Wave as 2027 Looms",
+  "publisher": "The Tech Buzz",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVWc1NjhTdWJSeGRoeERzR1hrMXM1SW5fa3Frbk1fM2FGWmkyOVlCRFdaREd0b28yTWJSaEpUMW8yeDdBeVpjbjZ0dzJzY3dodTUzQmZBMlhRVGs3QW10VWFOdDZqcVdhT3Rha3J3NFVxRjN1dUxiY3pzV01TNjVfM3dYUzQ4RjhPRFhvZngzNA?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Maybank Singapore’s cyberattack exploited two flaws in web banking security",
+  "publisher": "The Edge Singapore",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYUxfUl9yTHFjd0RYYl9aRFlVaFRkR0dNOE5icWdKRjNMSjJlVTEtWFhXa2F0SVFTVzhrQ3Y0bDNoamtIaHhkelhrRnB6ZENDOTc3TklGTWlkSW96Vmd1M0xyT3ItSzJ2dmtUb050ckJwNk1yVGNqOEpXcGRVaHhSZVh2Z2FyQXJZX0s0akV2dGNvR3FwSlZpQzBua0F6MTFjeER6a1UxTzltM3FTX1RSSldGMUh0Wno2UG5wZ0xnTFQ?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Reserve Bank of India reportedly orders banks to simulate more than 24 cyberattack scenarios",
+  "publisher": "Crypto Briefing",
+  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1nMEYtU3pJVlZ3SUlUR2pyOHd0X2dyTjJZd25RYjY5Um9ndWlMV2RvdGRhZkRINW5RVlYyaGNhWUNQQ2QtSnEyN2FNeWxoakxjZDc4SXJJbWwwNFdQVEFiUC1mYWhtNUVZX0FtRTQteTA1OWZPMjdv?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Singapore banks pledge compensation for losses from cyberattacks",
+  "publisher": "The Standard (HK)",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNamQwMjFjcHlseHVQVUJtMENVa00xbmIwWmRKOW9MUEhsUkotZUoxcjVDamNmRDFlb3RCSzBBX0lwOG9CVlp6TU5wV1ZvcE9kUlN0QkRFM2VZWUtySHJlZFlfZHpBQlZoSG1PeW1hM0pHWS1mZHZGOGZOSGVhM3hzcjlxUHQxUzg0SlNVYW5ZZzVLbUFJZWhnRGFUbzhQV1EyN2IxVnMzZ1RQWmlHWHpmTnZPa05LUTgwMWc?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Bank of India Cyberattack: 67 Accounts Compromised",
+  "publisher": "KarloBag.eu",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUHFwNllNZVlCbk5OeENVdEhCS3pTdnBFYTNjRXRrdGFWaW1RTVRjbm1KSEllOHF1Umo5TFRFckZvbld2V29wYjM1bUl6RlpqM0ZqLTNvdFVmd2huMjlQNEtCMTZic2tXNzF6alQtTWdyWDY2RGF4LVFWZXJVNjJDejZVbWtrcE44MW4zLXhXeU1PejU2R0piSTZyRUlvcUN5M05rM2J5WEFZeHR2akpzODNiRQ?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "European banks suspend online services over AI cyberattack fears",
+  "publisher": "Philenews",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZ2lWMmh6VmlOVXdyTUpwVnRsclF4TVJta241SWFXa19DZk5YSVBhYTZQSXFtcHRfeEphTW5OQ1A2MlVOYXg4UmhDamRmU3BoM2dFWU1iRlJkYkhtMkhDVHpKZllwOVlFT3FZT2x4NWE1QUdFajdwbUE5ODRjZUtySEFENDVMSFdickxwSkh6UUQwV2RpZnotS181VFQxQXpf?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Singapore banks may lower transaction limits, will compensate for cyberattack-linked losses: ABS",
+  "publisher": "The Business Times",
+  "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPemVGcHpVR0J5MmU1UHpDS08yQ1U2NFBLMDlEOHcxVjFSYnlnTmdEZUxFaFh2YXBxZG1LblQ5VHh0SnRibG5Na2VwQnhUaXczZEIwVWdfcS1tSzR6MnpBdHMzMVdoOW1CLUpBaTRmYjVGSVFJNUEzYk1KZ2FxUUNCQ1ZtSXFNRWVYTFF1TDhGT0ttNWlINURHSEc4VkRjN045Zl8tbEJUMkp0SHRicTRrZGJEZllOd09od2xtSF85U3c2YzNiOGhJOE5idHVRcXZXQTJGVTMtVHlZRVU1R29kZkVUT0xkUUw3cGdaXzFR?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Maybank cyberbreach stemmed from weakness in bank’s authentication process: MAS, CSA",
+  "publisher": "The Straits Times",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOX09OUE1xdzVHdVkxV3hhdlBJUWw1d2wwREtRNFJNTTR1OHVNUXZGOTZwYk5vejliZmtBQmVoRGx6VmdaVEhoNTFseWlfT0Zodkk5QkJRQW1zU3hINEV5SGVUeWpTMFc1dzNrTUU1SFFuM3F4UlVOWnBMX2RhLXBaaUNqazA2c0R5MUh4MlpzRTY4MWE5Rkcyc3poSkUyaUV2VUROY3VQcnhyMTJnMVNRSEU5UmkyeG5LQ1B2OA?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Why Are Banks in 21 Countries Limiting Online Banking Over Cyberattack Fears?",
+  "publisher": "kalkine.com",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOa0lKYTBNS3NLWExCSjZlem4zYk8wcWc2R3g2RHlUUUc0N295dDBjZUtyUE51bGhoVHY4RlRwYkYyRi1ja1kyeWdSTldFRXlUekgzS1lSclBCaVlMSWF3Wll2cDhfQTdwTDc5cjdzOTlnWFZrUkdSbWlBSFBFSWJ5RFp5RENSOWN2ZDFDdThfR2NJR0paQnpkbnNQQUdzV25GV3VOcU9Ub0VIS3NGX290NA?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Singapore banks may lower transaction limits, will compensate customers for cyberattack-related losses: ABS",
+  "publisher": "The Business Times",
+  "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPemhhQU1MRlFzVXRvY1dfT2RIdXhsMzNSRUVWRGhZS1h2Z1B6aVdJX2tpRVloUF92SmZOZEtJdnVNT3BMNjNZOVZvZ3FDcmtqUlhBUjlFbnZYUUNqczFsbzU2WGJpSDVqdzd0Z0RWMl9NWEVHWFVDeGduNDc2ZUszcGlWMlBEX193Yk10Nmd4d0NoY1Yza2RtclJfSEJHTl9qMktkZkdEREFwTGY1MkFOQXVmZ3hFOW9kRGJSMUJGdGxrZ18zYlB3M18zT0ZHSWFkRGljT1o0X1FoR252TTlLbDNXbnFmb0x2NlZMSG1wRE1fZ2VvTkJZ?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Singapore banks to compensate customers for losses from cyberattacks: ABS",
+  "publisher": "The Straits Times",
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQ0hIRVRHM011clo2TjhyUmd0N0JQRTFmTjNuVFc2bTJCYUlkZ1BZeUplTm1zTmdrM3Z5U0ppVzJpOURqTEFlS3ZQeWlnVXBLMm95N2dBVHZMc2hqU1Fwb0hibHZJSHpHOHYyU2duS0ZGbkg4WWFSNE4tMkVOWkRTYVRzTU5hTlFzb3RxTllOZTlta0trRjZ5UlRmWVd0ZURkTmZDM1BKWU1mZWFBSTB3enAwYkxSTzhtNTdXdTdXRkJZenhmalQxZg?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Reports of cyberattacks raise concerns over digital banking services in Pakistan",
+  "publisher": "The Nation (Pakistan )",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPX001RkliNGI1UlBlSXBMRXVoeWRLWTBlckRrN0hsNDBMdVVWTS1xSVNpUEVoVmZ4OEpWYTMyXzhxZ3VTWFZ2WmhyVVNhYWgzU2RMVVRkMkYxb0ZrdTRMTlk4b2dMcEQzMjlyWlh1T1l0WWRKaWxLNzZzeDFsWFJyUVJqU3JFRUdVLUpycWRwT1FBdEc3R0NTejJRVnRRZDFBR25KblZfcm1hcDg?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Slovakia confirms cyberattack on government systems",
+  "publisher": "The Record from Recorded Future News",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB3OE1nMDhFeE5wVnY4SDEtTHRyc3NuaEN1QW9zNUtKMzZqTkxiSTgwRElFYkpiQ01rdTJxeHJNdUpxS3N3eFNrbER6YWNNWGNmQXR2LTZsZVhBcnI0SDJOblprVWh0V0RiYmYwU1FyRQ?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Social Security Data Government Data Breach: What Was Impacted",
+  "publisher": "Newsweek",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMFRmYk5pU2lHOUxPX3hJaUQxMVFyMEFoVjVsdkdWUXlydzdPdEU0OVZRZkJGdUhVSGVORzhwUklTOU8yYlpiUXR6cVBYcFZjbVpKaHZhWG1Lc3pmUHBVVzRWaXFjX0lEWTVXRmZ5WEhtb2tnTW5nbG0tOVQyMHpNUlJCYzdaQlc3LS16YUdfdWJkRzJrR3k5MTVpNA?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Slovakia's Government Office takes services offline after cyberattack",
+  "publisher": "MLQ.ai",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdFZjLUg4aXVjUnZybXljUDFwVnBXZXJlaTFMN2d5OF95OVhRZVhJSXhNTUhfY2NPei1FOEhTb0NTN2NlQVg0d29MMU9BSnIzNTRueWRjdUM2MWRfdkt2Yks2SXZmR1pMb3lVSVhwOHhNU0xnaDVQZ2hMV0dwNk1SVjMxM2k4YjNFbGNXbHB4c1VmNTA?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Slovakia’s Government Office confirms cyberattack, takes some services offline",
+  "publisher": "Crypto Briefing",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOW1MOWVUcG9ldGxJZjBJOUgyT1VCRnQ0bEVHamo0Sjdac3U2MTFMdTAzUlpkQ0REOHRDeThjY1lyVjBuWWFidzZZR0ZpT2dzNnJpWnU2UU9TREduREF4bWctaEdzT3kwMGVyMC11SDBrSi1KQ09XWjM0cnl1UHVmcm41S2xvaU4tSllV?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Government Assures Customers' Funds Are Safe Amid Cyberattack Threats",
+  "publisher": "Kompas.com",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYzItR0tDdWE4SmZIVGRTTmFyanpEOUI2eTNjNnc0Z1ZuWkc4OUNTWmJYd3c4bHFfczk3S0wzTTlydTEtV1hZcUVSSlFEYzF5UVAzZ0hub0RQMGdJYS1KMlpaQjY0VUM3dUxkajZXRlM5ckx2a2kwNjRDcU5oNVhYRmRfYnJuYVcyMVVlQjBOdjdMdkMwa3ZrT2xlVW8yby00TDZtblhGb1VCdnFKdzNsMzhTS0ZLdHM?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Penang government confirms data breach, MyKad data of over 100,000 people feared stolen",
+  "publisher": "联合早报",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNY0hrTlpIQ2ZiQkZOU2RkVlFSQ2NwNzNxb1VTV1RaM2JTSnlSQm1lMHgzTEFkcF9UZVQ0RUdNV0lhdFE2Q21vQ0ZQVDFjRG96ZHozQjY4c2doQU5qMEZlNlZTTUFkMEg2NW5ydXpUZ1BXUGNTZzRZZWRkdC10S0hsODRiMVFEV1V5WE9IeWJ2eDU5WVAwT2puM2swdjRyVnFOajRxSHNXUnU?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Bloomberg: Singapore Cyberattack Wave Exposes Millions, Including 1.7M Changi Airport Passport Records, as CSA Pins Surge on AI",
+  "publisher": "AI Weekly",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUEFlYktubG5kdEZNVHBVUU1oTWwtUno5Qjg5UlZTVFdUMmFOWmhlTDRRM3BYckpvT081VGpvYUpsUVFVQ011WjVBdHJJUW1jX0l0LUJrWHBqUFl5Y29nRFdxN0hoZ0RKR2RDbUtUTzlHSTFtSWVrajI1QWtUWEVzbkg0U3NvcXcwVnp1U1cxSlNrRHNYY3ZwcjRxa1gzNE80VGdJ?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Osceola Water Works experiences online payment outages related to cyberattack",
+  "publisher": "weareiowa.com",
+  "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQbTZKVl96aldmdldxN3plY0NqZTg1NHpyUXRLMG9DdDkwQUUxQlc2ZHpVVmJjVHlFVkVYdXNyMXowcWtuWlNjTHJHVWdrUl9FenVCLTRxZ3lOS1JBTE9XWkZTY3doV2k2T2xzRHlZR21kYTZZeWNFbGZaRzByWktBemIxazl5RDNIQmZmcGJodEtiRS1EaW9WUTREUjRsZlBXQ1FTUjYyVkcyOXZBLUE5UlEtLTlxcnlpeFBpdVFTRVJZdGtxWERIZ0czczdjeWRVMXc3cldVRDl1QmtVM2Q4Sk0xTHhSY2FFbkZqaXZBSzJmNWJRT3c?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Bergen County town takes municipal network offline after cyberattack",
+  "publisher": "NJBIZ",
+  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4wTzNQaFlGVEFEbWQzaDhjVVNxOHBXekZ5U0dHb0VwZVdPdTU1UlQ0NG02cXRObl9jczZrOE9hS3J5ek41RV9tc0xKS3dmMHVQaW1KLVZUQzJaZFAtM0tiYVNKOA?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Cyberattack Warning! Pakistani Bank Customers Told to Check Balances at ATMs",
+  "publisher": "Bloom Pakistan",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONzBaNHZGOFNHa2laVS1VMzhJa0tJRlZUTEZNVlZ2SmswMkVyYjNMMUx4QW1UZjJPVm9tX1UtaHFlY0ctc2tBOFZUU1JRYTVJYV94dkxyNHdxSjFNTVhac0w4ck5UQWhLSDJHSFFFSGtBcmxoOFE4RkM3bU8tWGJRNV9hS2ZpUVA3bWNaRW5RTldwUQ?oc=5",
+  "date": "2026-12-30"
+ },
+ {
+  "title": "Rhode Island cancels New Year court dates after cyberattack",
+  "publisher": "therecord.media",
+  "url": "https://therecord.media/rhode-island-cancels-court-dates-after-incident",
+  "date": "2026-12-30"
+ },
+ {
   "title": "Bank of Valletta Data Breach and BOV App Outage",
   "publisher": "Gridinsoft",
   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkb2pPRkloZjVPbzRKRlZVQ3FNZVNsOVB2T2g1U21pLXNXZ0drcWMzSTY5WjFZX1hjaWpMaENjaVJLZVVncmpBRnJmaWMwWGlqTmJWbG05RUpzazU2emtBNVFBLUY2OU4t?oc=5",
@@ -10,6 +838,54 @@
   "publisher": "Traders Union",
   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOa2lVd0NkaFlzN2RoTWh2U0sxWFM0VGt6dzFKbkZCWXhHRDlNc2RJUjFCcXlCcUU4TGY5N3JFS21KOVlnUExhcTUzQndzTVNMdVRGT1pIVGNWRzBiR2hOaFQ5aVA4dTIxbmFSaUlfdV9OdmY2MGhkd3hDM3RqQ1BFajNWblBIelRlVkhDZ0hB?oc=5",
   "date": "2026-12-30"
+ },
+ {
+  "title": "Bank of Maharashtra cyber heist: 19 accounts that received Rs 54 crore; USDT conversion focus of probe",
+  "publisher": "The Indian Express",
+  "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPa0IzV1MyY2xNeEFabEZDYVRUUlRjZVJGNzlDUjhpcUluMnJRR1drdlkzVG1VLVpCbXNCSkEwVEp5c21TWEdXVFVydEEwQlVncERqMWppYkNXanpydGtzVDIySGI3bUdicHJ4S0tUaXBHbDRaSDR1T2Nsb1lMWEZ0Qy14YzlrYWlwZGhlOVFNZ2JTRlFSWnRGOFV2MlpmeWY0a0NLcklfUTVxdHZfeXBsbHVZYy01YXhiNWc4VlREdU9fbDJSQ3lMMHp3TWpWaHRPUU9lNV81X2pEYzFhOWdzeVktVmZtLTRBSDgzMNIB8wFBVV95cUxOUXBNM1BIX3J1ekFhREVzYlJKeDQtZFhUME1OZlJFLUFpQV8wSlY2VFllaGhGVU92VmN5U3hCNE5uMVIxUzRTaHZwMXRWcVB1eDZQaEZ1aE1kbHFCRXlvYUdIdVljbGxHaUdwdU5Eb3dGNXJIcVh5VUZ4RnVDTjJKYmpJR00xLUMyWW9WV3lUeWt6SWgtbHBhWXJ5QzhnZzFybGlKaWtvLWlibjdzMU1zTnFtd19DWXE0U2pfanhJMTg3WC00NmUwa2pZSWhDcmNCMWNnbk9NbjdjOTBEUmFQeVBQd0hFVktJRW9Lclk2dndEbDQ?oc=5",
+  "date": "2026-12-29"
+ },
+ {
+  "title": "Axis Bank reports cybersecurity incident with operations and services unaffected",
+  "publisher": "TechGig",
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcDVUTThTa1dRajJjczhfYV9ndzRtbG4wZHRfLXRPbE1SSEhEMF9GY093MUlFbkRsWDV5eEl0VlNKY005NE5DMnhvM0k4UmJaNVl4WUJKMWZTd1FxdVRDX09xd25fNl9lc0JxakVnekpLZTFhaWI1UkZJTFppS2J1a0pfNUhOVG11VUFKTWRzcjk1NEVpZnRfcHRqU3pGZjRHSWZXc0FIUnJqT2lSNk1WRmFGT0hrb05BVGQ1WXdvZ3k3anNNODlHetIBzgFBVV95cUxQbU9yVy0yVGtxNDBNRS1ZMVlTSm9qWUhRZk5MLU9SWDJzUmFJbEVXb0JCUkRPdDBVbFpOYmIwVmN6X01qaXhESWNzR1Ixb3NXTEZZTFExVm9hcWpsYWJvQjluc1lQZkFHalc1dy1lS3pRMDBVLU1fUUl1STFHS0JwZTFTbEROT1k4bUttY0NKZ3FNLUYwMnNkbktrYWU3dk1UcnRlTHZ5MklNOF9CVjVWSlQwMG1qUEI4dFkzOElVYUNpTlBvcXhoZW9DbFQydw?oc=5",
+  "date": "2026-12-29"
+ },
+ {
+  "title": "Pune Police Website Hacked? Betting App Link Displayed",
+  "publisher": "Free Press Journal",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeTh6RTZyX0FFSExtbDVNbGx6WjRFV0I2UUIza0VWam1PcWUyZlJKTmVLOEdlYnU3VGJUamhpdjBpWm9VWklQLVIzZXp2V3F2Vm5QOF9MY3Bnd2swQkVva016RGx2UEpfcms0d00wUlFrYVBibDhmemJCdUFPcWJxSVdpcWtiYkc5RlZ6VXJ3bkFVcnZj0gGaAUFVX3lxTE5DbkVqSEswVTkzcklwU3l5bWtPcENOSXN5XzRqOVlVTTlad1FYUzV2LVZ2WV83MVp0RVh3M2lhdjJTeWVtQVhENGhfX1lBdFJyazVGYm55d0dsTFJWMDNkRUNfM3NjOWpZWDg1UGJ1czZrd05tYTJnX3pQcjhMZmhlY1R2aDBNcTM5TDRnaDN5bnNIQXVEbXU4TEE?oc=5",
+  "date": "2026-12-29"
+ },
+ {
+  "title": "Amazon India suffers data breach; sellers’ financial information exposed",
+  "publisher": "CISO Mag",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPN3RsSEhrSlFaTUZ1WmdGUnd6MU9ZdEtoVzEydFdFaDNVUzA0TTdES2pWSW9CMzN1empNTElYNXVVa2R1YTljUUNWcXJ4b3ZfdWMxSFZnM2ZobF9mRkpVdno0TFVwaUhYSVNTdGJHZmpRUEpKVFBWZEItQWRCdGRfVUFpMDdLZDYyTkpWcFhGQWZmSXR2ZFHSAZYBQVVfeXFMTzd0bEhIa0pRWk1GdVpnRlJ3ejFPWXRLaFcxMnRXRWgzVVMwNE03REtqVklvQjMzdXpqTUxJWDV1VWtkdWE5Y1FDVnFyeG92X3VjMUhWZzNmaGxfZkZKVXZ6NExVcGlIWElTU3RiR2ZqUVBKSlRQVmRCLUFkQnRkX1VBaTA3S2Q2Mk5KVnBYRkFmZkl0dmRR?oc=5",
+  "date": "2026-12-29"
+ },
+ {
+  "title": "Singapore’s top private hospitals restrict online access as cyberattacks mount",
+  "publisher": "KLSE Screener",
+  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPblhRNzlhSHV4U0J5c2Viek9GVENmNXRSWklZZjRwYUU2eUpiMXFpQlMxLTBqOHp2aXRDYl83Yk4yakxfdDBTMDQzTjBhbVhvc1F0anBnclM2RElFN0Q5RmF0bEtSUm9PUVpqUTRydVVRYTRDNlZtSW1XZlNrWE9SWUFqal9kcVQ3azV2eDN0VER4UmRwRGprR292Wjc3cXdTVmFzV0t6UDBMa1pHWTFsMnRWOHo4WW1WbWlrQld5b1F4MndkdUc4?oc=5",
+  "date": "2026-12-29"
+ },
+ {
+  "title": "Global finance industry grapples with surge in cyberattacks",
+  "publisher": "Reuters",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdzNwRmV3RUxmbEdPdXlQZzQ3a3MycVNPb1dQNmludFN4RTlqN3Qwb3RpQ0JMa0xLWU91d0ktZWpOSFZMLVJjblg1M25RQUhvZ2FPdHg4NjNkQWxydmlmR2tLMVA3bVp1OUNRVzRTOXdDZUZDTF95bldnalVFVnFyeHl1WURlNnB5ek00cXdpcWFiUFhfSkNBcGl3Wi1xOGttaUtIYnJvZzBRMVM1RWc?oc=5",
+  "date": "2026-12-29"
+ },
+ {
+  "title": "IHH sites breached: Websites of Mount Elizabeth and sister hospitals taken offline as precaution",
+  "publisher": "Stomp Singapore",
+  "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQanFUeC1sQ3Q0R2cya0txUjJ3YmdTeGVzWno0elprYWVWNjFkN1I3X1dTaWVpdm5QLVJPWGJjRGRCMjZzdl92WmFOS0licUN0RFFzaS1hZFdadmFaUndaTmZYeTgtbG5jM3dnSDJoci0wOThGSWQ5N2NKMGVSZEw0RnpJUTRIU05BRWJfdmczVXRsMEVQOWZvb0V4MXl3QTFvejVhWjE1VnQ5OVdlTFpnUk5fdHNYcTh3MjRfb1k4M1Rib3M2UE9YLWJjb1Fna0RRQUVWQ3d5ZlBOQzBfa296X3F3?oc=5",
+  "date": "2026-12-29"
+ },
+ {
+  "title": "DIAS: AI-assisted cyberattack leaves payment services unaffected",
+  "publisher": "Μακεδονικό Πρακτορείο Ειδήσεων",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZDBaNzBRQkZfTm1CWTVSNkpVaWk4Zy1jaXBwcy1kVXBLRUFTUGczb05QUlNxNF9KSlFaRDJfNUozenFNTi1pNFRpRzVjYTgzclZMYW9LZWttcDFrZWRvbE9DelNsX3FWeWg3NUNMa3dPSWZReDdhNVItODZWeTF2bFNmTU9TcDFGN1Z2QXBEenYwMUpsWVEtZEVDS0pzbzdjRURkSTloSERkQQ?oc=5",
+  "date": "2026-12-29"
  },
  {
   "title": "Dutch Bank Cyberattack Threat Pulls Three Lenders Partly Offline",
@@ -1522,65 +2398,5 @@
   "publisher": "Around Prague",
   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdFdBSlZkYVB6aGNpMEp2bmxaRTFYVHphaXM3NzVtckl1c01FZ2lFYzVBUm1NNTEtX0dVWGk1cnlIR1pFWS0zYm1sdk1MLUh4LW8zTTBuZ0NWVVFzY29MbGZ1SFk5NExmUHN3OV9SLXQ3WXNJSVZPZ1dzc1pqS0kwWUhHYzRxbmxSVHVhcUkwcDI5OGd1aFR2VU9oMlM1djQtdHhLMFlCU0VVcFZ4dGlZaw?oc=5",
   "date": "2026-12-27"
- },
- {
-  "title": "Vodafone hacked: bank details of thousands of customers potentially compromised",
-  "publisher": "French Breaches",
-  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbWFqeFVfR1c5WnhMb3NiMmRVRzdwaC16dG80ZHF3d1ZMT2RwRkg1WlBweURCbmdFLV90cTBCTnk3NG44SWhtdVpWaE5rU3VqdnY0T0hIb0Q2SkNkZG1SM0ZkaVhobnFfaHU3dW10U3FsYmJnenU5U3hMYWRyOUw5LTZFWHY?oc=5",
-  "date": "2026-12-27"
- },
- {
-  "title": "Binance Cyberattack: How North Korean Hackers Exploited Employees to Steal Over $400 Million in Crypto",
-  "publisher": "Tekedia",
-  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOWtXU1dBNzY2NmMwVjJGeXNrWHVwWnY1ek0yd2xBcGdLYTkyU2ZZRktaWmxDcEdRUzQ2VWxtV3dGeWlEeE5ubHFZZ29sS095Z2h3azJoZVFRdFZ3d2laNnhNVTZzX29RUDJ5Z1BXRXpoUUFYQlRnck1jTldUY1lBN0RkcGFIdEhsUDZZaFdHOGdLX0FNQVhqZmEyZTdod2EzRFRTSVVheV9QNmsxUGJsWml3eWxlV2xsVzQ2X0NqZlN2Wmc?oc=5",
-  "date": "2026-12-27"
- },
- {
-  "title": "Hackers Target New Zealand Police System in Christmas Eve Cyberattack",
-  "publisher": "The 420.in",
-  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObDBidi1BTmVCR3ZfNC0wOTRjYmY4RmZldVp6WmQ5ZXVxcjNFR0g5bGdyTmFCSHhlUk5fZTBpU29rRnJtSWRORW02Z3BzUm5tdjk4WElIV21YM3lSZFBZZ005MUp6QnVRbVRkazc5bUw0aWJaTk1YM1hnSDdESkJRMg?oc=5",
-  "date": "2026-12-27"
- },
- {
-  "title": "U.K. telecom company Vodafone hit by cyberattack before Christmas",
-  "publisher": "The Globe and Mail",
-  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOalhHN0FhNGtIUE1hb195a180MTUzenl2V0RhVzNlZmliNC1LaTAzVTh3OGljb2l5YlFEeFhfdHhjbmdiTmprRzhRaDNPeEN6dUVld1JIN2tZMTd2b1QtalpZMDktaEIyanppQTBLZHlrQlVKVmdnQ05rUzV3Qkh2R3B3NUNtZXdhYVV1d3FWTQ?oc=5",
-  "date": "2026-12-27"
- },
- {
-  "title": "Cyberattack on Orlando Health: hospital temporarily switches to paper records",
-  "publisher": "HiTech.Expert",
-  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBValJwb2ctU21Hdm8xdHpjR3A4ckk0LUlBeV9kUjJ1QXV2dWJ3ZEJoQUIwaDY0bnJCX0NqbHZoNW5JbHFodTZIam5qUXA2SDJBYmRMbVFSZlo0RzNyVWs1YktHeV9sRExpU20xTm04ZG1YMTQ?oc=5",
-  "date": "2026-12-27"
- },
- {
-  "title": "Nice Airport Data Breach: Is Your Personal Data at Risk?",
-  "publisher": "KarloBag.eu",
-  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY3daWHZRMTROOUdpUlJaV0VRNlh6cmFEMjFtSWNMVmstWVdFdWp0anYxQUZ5bU5wRFk3YW82dWExM244ekFhZG9JbWM1LTBCdU9WOWM1MG9ucUFzSm01SHJHTWlSNU5DNFItcFFqOENSSG82bkxDbzRqZVpfcHZwdlVVZ3hMZjdHQ3NNM1dGb0hfS21JUkQ1TUVfUnZEU2M3RU1HbzlCNG8yRkRiZUZyMkRjNFpvMnNo?oc=5",
-  "date": "2026-12-27"
- },
- {
-  "title": "Orlando Health Believes Cyberattack That Disrupted Anniston Hospital Is Contained – WEIS",
-  "publisher": "cedarnews.net",
-  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbHo1NEtpLTFHaURtS0FNVjhoNjlzckhvUW1Ua2Uyb0N2WnViWFZURGota3BodEcyal9nbmQ4ckdlTVIzUTdGel9YZ3BwMFRONXExQUIyR2VtZVF1VzlqdmNjeTBzeERIZklDOUpVOE5SLVhBSU1kbTI0Qk5aUXNubnA0ZkR2NjhaZWxfd2hObHQ5SEtPclpITXFpMC1nQ3l0ajZCNEFtcw?oc=5",
-  "date": "2026-12-27"
- },
- {
-  "title": "AI-driven cyber threats hit multiple sectors in 2026, govt tightens rules",
-  "publisher": "Business Standard",
-  "url": "https://www.business-standard.com/amp/industry/news/ai-driven-cyber-threats-hit-multiple-sectors-in-2026-govt-tightens-rules-126122700275_1.html",
-  "date": "2026-12-27"
- },
- {
-  "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
-  "publisher": "thehackernews.com",
-  "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
-  "date": "2026-12-24"
- },
- {
-  "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
-  "publisher": "thehackernews.com",
-  "url": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
-  "date": "2026-12-23"
  }
 ]

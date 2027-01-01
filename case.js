@@ -2,7 +2,7 @@
 (async () => {
   const id = window.CASE_ID || new URLSearchParams(location.search).get("id");
   let x; try { x = (await get("incidents")).find((i) => i.id === id); } catch {}
-  if (!x) { $("#head").textContent = "This incident was not found"; $("#lede").textContent = "Go back to the register and pick one from the list."; return; }
+  if (!x) { $("#head").textContent = "This incident was not found"; $("#lede").textContent = "Go back to the casebook and pick one from the list."; return; }
   document.title = x.org + ", " + nice(x.date);
   $("#head").textContent = x.org; $("#lede").textContent = nice(x.date) + ", " + x.country + ". " + SECTORS[x.sector] + ".";
   const c = x.case, b = $("#body"), ul = (a) => el("ul", {}, ...a.map((t) => el("li", { text: t })));

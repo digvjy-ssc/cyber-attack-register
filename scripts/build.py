@@ -112,7 +112,7 @@ HEAD = '''<!doctype html>
 '''
 def bar(here=""):
     links = [("index.html", "Stories"), ("checklist.html", "Checklist"), ("data.html", "Data"), ("lost-money-online.html", "Lost money?"), ("about.html", "About")]
-    return '<nav class="bar-top" aria-label="Site"><div class="wrap"><a class="name" href="index.html">Cyber Attack Register</a><div class="site">' + "".join(f'<a href="{u}"{" aria-current=" + chr(34) + "page" + chr(34) if u == here else ""}>{t}</a>' for u, t in links) + "</div></div></nav>"
+    return '<nav class="bar-top" aria-label="Site"><div class="wrap"><a class="name" href="index.html">India Cyber Incident Casebook</a><div class="site">' + "".join(f'<a href="{u}"{" aria-current=" + chr(34) + "page" + chr(34) if u == here else ""}>{t}</a>' for u, t in links) + "</div></div></nav>"
 FOOT = '''<footer><div class="wrap">
 <p><strong>Independent project by Digvijay Chouhan.</strong> Not an official site of the RBI, CERT-In, the police, any bank or any AI company.</p>
 <p>Researched, written and built with Claude, an AI model made by Anthropic. Claude is also named in two of the attacks listed here. Entries can contain mistakes.</p>
@@ -142,7 +142,7 @@ def build(out=ROOT):
 <section class="wrap more"><h2>Read next</h2><ul class="stories">{"".join(teaser(x) for x in more)}</ul></section></main>
 ''' + FOOT + ('<script src="check.js"></script>\n' if "{{checklist}}" in m["body"] else "") + "</body></html>\n"
         open(os.path.join(out, m["slug"] + ".html"), "w", encoding="utf-8").write(page)
-    home = HEAD.format(title="Cyber Attack Register: how attacks on India happen", dek="Plain-language stories on cyber attacks on Indian banks and public services: how they were done, whether AI is behind them, and how to stop them.", type="website", url=SITE, image=SITE + "share.png") + "<body class=\"home\">\n" + bar("index.html") + f'''
+    home = HEAD.format(title="India Cyber Incident Casebook: how attacks on India happen", dek="Plain-language stories on cyber attacks on Indian banks and public services: how they were done, whether AI is behind them, and how to stop them.", type="website", url=SITE, image=SITE + "share.png") + "<body class=\"home\">\n" + bar("index.html") + f'''
 <header><div class="wrap"><h1>How cyber attacks on India happen, and how to stop them</h1>
 <p class="lede">Real cases from Indian banks, lenders and public services, explained in plain language. Every one links to its sources.</p></div></header>
 <main class="wrap">

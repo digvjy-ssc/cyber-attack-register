@@ -1,4 +1,4 @@
-# Cyber Attack Register
+# India Cyber Incident Casebook
 
 A blog about cyber attacks on Indian banks and public services: how they were done, whether AI is behind them, and how to stop them. `data.html` holds the charts and the full list, with other countries for comparison.
 

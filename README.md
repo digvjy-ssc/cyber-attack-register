@@ -1,6 +1,6 @@
 # India Cyber Incident Casebook
 
-A blog about cyber attacks on Indian banks and public services: how they were done, whether AI is behind them, and how to stop them. `data.html` holds the charts and the full list, with other countries for comparison.
+A blog about cyber attacks on Indian banks and public services: how they were done, whether AI is behind them, and how to stop them. `data.html` holds the charts and the full list of Indian incidents, with a brief look abroad for comparison.
 
 ## Put it online
 
